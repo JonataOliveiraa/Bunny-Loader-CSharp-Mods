@@ -1584,6 +1584,64 @@
       "publishedAt": "2026-11-16T09:07:38Z"
     },
     {
+      "uid": "014c5e14-f5fb-4bba-af24-10221cb54e80",
+      "version": "1.0.8",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MEACWeapons-v1.0.8/MEACWeapons.bl",
+        "sha256": "ad54cf1b2ca31adeadc807fff2619f80cb66f389fd3b896d2132cae70780f83d",
+        "size": 267722257
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "changelog_en-US.md",
+        "changelog_pt-BR.md",
+        "description_en-US.md",
+        "description_pt-BR.md",
+        "authors/white_light_fairy.png"
+      ],
+      "manifest": {
+        "uid": "014c5e14-f5fb-4bba-af24-10221cb54e80",
+        "id": "MEACWeapons",
+        "name": "MEAC_原版内容重置",
+        "localizedNames": {
+          "en-US": "MEAC — Vanilla Content Overhaul",
+          "pt-BR": "MEAC — Reformulação de Conteúdo Vanilla"
+        },
+        "version": "1.0.8",
+        "authors": [
+          {
+            "name": "yiyang233",
+            "role": "MEAC 原作者"
+          },
+          {
+            "name": "白色灯泡小精灵",
+            "role": "移植与移动端适配",
+            "avatar": "white_light_fairy.png",
+            "color": "#88B8E6"
+          }
+        ],
+        "category": "Armas",
+        "summary": "原版内容重置",
+        "localizedSummaries": {
+          "en-US": "Vanilla weapon & boss overhaul with new bosses, skills, and Boss Rush.",
+          "pt-BR": "Reformulação de armas e chefes vanilla com novos chefes, habilidades e Boss Rush."
+        },
+        "updated": "2026-11-08",
+        "blVersion": 3,
+        "license": "All rights reserved",
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "notes": "本移植已取得原作者授权。未经允许不得擅自公开二改或在其他渠道分发。仅支持单人。"
+      },
+      "publishedAt": "2026-11-30T22:27:18Z"
+    },
+    {
       "uid": "7c1e9b52-3f0a-4d8e-9a64-5b2d8c6e1f47",
       "version": "2.1.0",
       "download": {
