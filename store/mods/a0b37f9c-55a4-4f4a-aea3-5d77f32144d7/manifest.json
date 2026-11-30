@@ -1,0 +1,27 @@
+{
+  "uid": "a0b37f9c-55a4-4f4a-aea3-5d77f32144d7",
+  "id": "FoxyJumpscareCSharp",
+  "name": "Foxy Jumpscare C#",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "yonmaruyon",
+      "role": "Original Creator Of The Mod",
+      "avatar": "yonmaruyon.png",
+      "color": "#E8C170",
+      "link": "https://steamcommunity.com/id/yonmaruyon"
+    },
+    {
+      "name": "Tue_",
+      "role": "Bunny Loader Port",
+      "avatar": "tue.png",
+      "color": "#FFFFFF",
+      "link": "https://www.youtube.com/@TueOfficials"
+    }
+  ],
+  "category": "Miscellaneous",
+  "summary": "A configurable chance for Withered Foxy to jumpscare you. C# port for Bunny Loader.",
+  "blVersion": 3,
+  "gameVersion": [301720, 301720],
+  "dependencies": []
+}

@@ -1,0 +1,24 @@
+{
+  "uid": "66fe0c38-fc1d-4bbb-8e08-0d849c25ce91",
+  "id": "alchemistnpc",
+  "name": "AlchemistNPC Lite (8 NPC)",
+  "version": "0.4.8",
+  "authors": [
+    {
+      "name": "Gregg/VVV101",
+      "role": "Original mod (tModLoader)"
+    },
+    "b2mauler",
+    "Rockman Zeta",
+    "somebody0214",
+    "RebooT",
+    "drh",
+    "Max"
+  ],
+  "category": "Gameplay",
+  "summary": "Eight town NPCs with vanilla shops: Alchemist, Brewer, Jeweler, Young Brewer, Operator, Architect, Musician and Tinkerer. Combination potions, biome teleport potions and Paper Tubes included.",
+  "license": "Personal use",
+  "updated": "2026-11-30",
+  "blVersion": 3,
+  "dependencies": []
+}

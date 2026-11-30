@@ -1,0 +1,35 @@
+{
+  "uid": "fe66a581-bf10-4528-926c-d2db93ff2b11",
+  "id": "MoreWorldSizes",
+  "name": "More World Sizes",
+  "version": "1.2",
+  "type": "mod",
+  "authors": [
+    {
+      "name": "Vastastic",
+      "role": "Re-Ported",
+      "avatar": "Vastastic.jpg",
+      "color": "#ff8080",
+      "link": "https://youtube.com/@gdvastastic?si=3DZsVhzovK6qaTtU"
+    },
+    {
+      "name": "Animatak_",
+      "role": "Autor original",
+      "avatar": "Animatak_.webp",
+      "color": "#ff841f",
+      "link": "https://discord.com/invite/tl-pro-402880167737032705"
+    },
+    {
+      "name": "GST378",
+      "role": "Autor original",
+      "avatar": "GST378.webp",
+      "color": "#ffffff",
+      "link": "https://youtube.com/@gst_378?si=JKTCYfgbnC8r1DYP"
+    }
+  ],
+  "category": "Gameplay",
+  "summary": "Adds Tiny and Titanic world sizes.",
+  "blVersion": 3,
+  "gameVersion": [301720, 301720],
+  "dependencies": []
+}

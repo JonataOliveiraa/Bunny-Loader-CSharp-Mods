@@ -1,0 +1,1 @@
+Added the in-game touch button setup guide.

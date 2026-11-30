@@ -1,0 +1,43 @@
+{
+  "uid": "d3c1b7e2-5a0f-4c6e-9d41-7b3a1f0e2c55",
+  "id": "NewHorizons",
+  "name": "Horizon Mod",
+  "localizedSummaries": {
+    "en-US": "Bunny Loader port of Horizon Mod: the Thrower class with 49 new weapons, accessories, armor sets, food and the Ninja town NPC."
+  },
+  "version": "1.0.1.5",
+  "authors": [
+    {
+      "name": "Maxwell",
+      "role": "Horizon Mod: lead dev, spriter",
+      "color": "#E8A33D"
+    },
+    {
+      "name": "lavit Scarlet",
+      "role": "Horizon Mod: co-dev, coder",
+      "color": "#C1121F"
+    },
+    {
+      "name": "likethescarletnight",
+      "role": "Bunny Loader port",
+      "color": "#7FC8FF",
+      "avatar": "likethescarletnight.png"
+    }
+  ],
+  "category": "Itens",
+  "summary": "Bunny Loader port of Horizon Mod: the Thrower class with new weapons, accessories, armor sets, food and the Ninja town NPC.",
+  "license": "Published with permission of the original authors",
+  "updated": "2026-11-09",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": [],
+  "links": [
+    {
+      "title": "Horizon Mod on the Steam Workshop",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3293774268"
+    }
+  ]
+}

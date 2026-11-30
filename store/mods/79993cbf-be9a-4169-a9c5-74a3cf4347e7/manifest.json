@@ -1,0 +1,14 @@
+{
+  "uid": "79993cbf-be9a-4169-a9c5-74a3cf4347e7",
+  "id": "ItemDurability",
+  "name": "Item Durability",
+  "version": "1.0.4",
+  "authors": [
+    { "name": "amogus" , "role":"Dev" ,"color":"#FFFFFF","avatar":"amogus.png" }
+  ],
+  "category": "Content",
+  "summary": "Every weapon, tool, armor piece and accessory gets durability, and the amount depends on its rarity.",
+  "license": "MIT",
+  "updated": "2026-11-14",
+  "blVersion": 3
+}

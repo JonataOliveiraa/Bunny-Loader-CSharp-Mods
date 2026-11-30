@@ -1,0 +1,15 @@
+{
+  "uid": "7b0d1f3c-5a2e-4c6e-9d11-3a8e5c0f2b71",
+  "id": "novaremnant",
+  "name": "Nova Remnant",
+  "version": "0.93.0",
+  "authors": [ { "name": "kanevoid20", "role": "Creator" } ],
+  "category": "Itens",
+  "summary": "A celestial pre-Hardmode mod: the Fallen Expanse biome, the Hollow Star boss and four Starforged weapons.",
+  "license": "Original (beam assets used with permission, see Credits.txt)",
+  "updated": "2026-11-13",
+  "blVersion": 3,
+  "gameVersion": [301720, 301720],
+  "entry": "novaremnant.cs",
+  "dependencies": ["SubworldAPI"]
+}

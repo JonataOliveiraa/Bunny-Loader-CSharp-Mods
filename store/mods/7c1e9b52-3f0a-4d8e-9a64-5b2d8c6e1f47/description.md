@@ -50,7 +50,7 @@ It writes `my-video.gif` and, **if the video has sound**, `my-video.mp3`. Put bo
 
 ## The first time with a GIF
 
-The GIF is decoded inside the game in small slices spread over many game frames (so the menu stays smooth), and saved as PNGs in the `cache/` folder inside the installed mod. The first time, the background shows up when preparation finishes (the game may stutter a little); after that it opens instantly. Importing the mod again prepares the GIF again. `/menumedia` shows the state of every theme.
+The GIF is decoded inside the game in small slices spread over many game frames (so the menu stays smooth), and saved as PNGs in `cache/` (in the mod's data folder, outside the package). The first time, the background shows up when preparation finishes (the game may stutter a little); after that it opens instantly. `/menumedia` shows the state of every theme.
 
 ## config.json (optional, in the themes folder)
 
