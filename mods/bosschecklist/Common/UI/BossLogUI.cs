@@ -1145,19 +1145,23 @@ public class BossLogUI : UIState
             RightPage.Append(next);
         }
 
+        float center = spawnSlot.Left.Pixels + spawnSlot.Width.Pixels / 2;
+
         List<RecipeInfo> recipes = Recipes(itemType);
         if (recipes.Count > 0 && RecipeSelected >= recipes.Count)
             RecipeSelected = 0;
         if (recipes.Count == 0)
         {
             var text = new PageText(L("Log.SpawnInfo.Noncraftable"), C.White, 0.8f);
-            Place(text, 10, 205);
+            Place(text, null, 205);
+            text.Left.Set(center - text.Width.Pixels / 2, 0);
             RightPage.Append(text);
             return;
         }
         RecipeInfo recipe = recipes[RecipeSelected];
         var from = new PageText(L("Log.SpawnInfo.RecipeFrom", "Terraria"), C.White, 0.8f);
-        Place(from, 10, 205);
+        Place(from, null, 205);
+        from.Left.Set(center - from.Width.Pixels / 2, 0);
         RightPage.Append(from);
         if (recipes.Count > 1)
         {
@@ -1173,47 +1177,33 @@ public class BossLogUI : UIState
         }
 
         Player p = Util.Local;
-        int row = 0, col = 0;
-        foreach (IngredientInfo ing in recipe.items)
+        var ingredients = new List<LogItemSlot>();
+        foreach (IngredientInfo ing in recipe.items.Take(RecipeColumns * 2))
         {
-            var slot = new LogItemSlot(ing.type, SlotContext.GuideItem, 0.85f)
+            ingredients.Add(new LogItemSlot(ing.type, SlotContext.GuideItem, 0.85f)
             {
                 Id = LogItemSlot.SpawnItemCraftingSlot,
                 stack = ing.stack,
                 nameOverride = ing.group,
                 hasItem = !p.IsNull && HasItem(p, ing),
-            };
-            Place(slot, 20 + 48 * col, 240 + 48 * (row + 1));
-            RightPage.Append(slot);
-            col++;
-            if (col == 7)
-            {
-                col = 0;
-                row++;
-                if (row == 2)
-                    break;
-            }
+            });
         }
-        if (col != 0)
-        {
-            col = 0;
-            row++;
-        }
+        int row = 0;
+        for (int start = 0; start < ingredients.Count; start += RecipeColumns, row++)
+            PlaceRecipeRow(ingredients.Skip(start).Take(RecipeColumns).ToList(), center, row);
+
+        var stations = new List<LogItemSlot>();
         if (recipe.tiles.Count == 0)
         {
-            var hand = new LogItemSlot(HandOfCreation, SlotContext.EquipArmorVanity, 0.85f)
+            stations.Add(new LogItemSlot(HandOfCreation, SlotContext.EquipArmorVanity, 0.85f)
             {
                 Id = LogItemSlot.SpawnItemCraftingSlot,
                 hoverText = "Log.SpawnInfo.ByHand",
                 hasItem = true,
-            };
-            Place(hand, 20, 240 + 48 * (row + 1));
-            RightPage.Append(hand);
-            return;
+            });
         }
-        for (int i = 0; i < recipe.tiles.Count; i++)
+        foreach (int tile in recipe.tiles)
         {
-            int tile = recipe.tiles[i];
             var slot = new LogItemSlot(Stations.TryGetValue(tile, out int station) ? station : 0, SlotContext.EquipArmorVanity, 0.85f)
             {
                 Id = LogItemSlot.SpawnItemCraftingSlot,
@@ -1222,8 +1212,27 @@ public class BossLogUI : UIState
             string tileName = TileName(tile);
             slot.hoverText = tileName.Length > 0 ? tileName : null;
             slot.hasItem = !p.IsNull && tile < p.adjTile.Length && p.adjTile[tile];
-            Place(slot, 20 + 48 * i, 240 + 48 * (row + 1));
-            RightPage.Append(slot);
+            stations.Add(slot);
+        }
+        for (int start = 0; start < stations.Count; start += RecipeColumns, row++)
+            PlaceRecipeRow(stations.Skip(start).Take(RecipeColumns).ToList(), center, row);
+    }
+
+    const int RecipeColumns = 7;
+
+    void PlaceRecipeRow(List<LogItemSlot> slots, float center, int row)
+    {
+        if (slots.Count == 0)
+            return;
+
+        float step = P(48);
+        float width = step * (slots.Count - 1) + slots[0].Width.Pixels;
+        float left = center - width / 2;
+        for (int i = 0; i < slots.Count; i++)
+        {
+            Place(slots[i], null, 240 + 48 * (row + 1));
+            slots[i].Left.Set(left + step * i, 0);
+            RightPage.Append(slots[i]);
         }
     }
 
@@ -1394,12 +1403,13 @@ public class BossLogUI : UIState
             if (Gesture.IsTap(evt))
                 DisablePromptMessage(check);
         };
-        var options = new FittedTextPanel("ProgressionMode.DisablePrompt");
+        var options = new FittedTextPanel("ProgressionMode.DisablePrompt", 1, true, true);
         options.Width.Set(toggle.Width.Pixels - (box.Left.Pixels + box.Width.Pixels + P(15)), 0);
-        options.Height.Set(toggle.Height.Pixels / 2, 0);
+        options.Height.Set(toggle.Height.Pixels - P(8), 0);
         options.Left.Set(box.Left.Pixels + box.Width.Pixels, 0);
-        options.Top.Set(P(5), 0);
+        options.Top.Set(P(4), 0);
         options.PaddingTop = 0;
+        options.PaddingBottom = 0;
         options.PaddingLeft = P(15);
         options.IgnoresMouseInteraction = true;
         toggle.Append(options);

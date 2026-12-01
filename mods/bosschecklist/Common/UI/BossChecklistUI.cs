@@ -70,9 +70,10 @@ public class BossChecklistUI : UIState
         var panel = checklistPanel = new UIPanel();
         panel.SetPadding(10 * q);
         panel.HAlign = 1;
-        panel.Top.Set(50, 0);
+        panel.Left.Set(-12, 0);
+        panel.Top.Set(72, 0);
         panel.Width.Set(250 * q, 0);
-        panel.Height.Set(-100, 1);
+        panel.Height.Set(-122, 1);
         panel.BackgroundColor = new Color(73, 94, 171);
 
         var buttons = new UIPanel { BackgroundColor = new Color(240, 248, 255) };

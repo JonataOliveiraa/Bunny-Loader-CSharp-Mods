@@ -50,7 +50,7 @@ public static class D
                     depth = sb._depthStencilState,
                     raster = sb._rasterizerState,
                     effect = sb._effect,
-                    matrix = sb._hasMatrix ? new GameNullable<Matrix>(sb._renderMatrix) : default,
+                    matrix = sb._hasMatrix && sb._renderMatrix.M44 != 0 ? new GameNullable<Matrix>(sb._renderMatrix) : default,
                     deferred = sb.BatchDeffered,
                 };
                 sb.End();

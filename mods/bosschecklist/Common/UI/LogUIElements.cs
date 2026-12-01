@@ -453,8 +453,11 @@ public class SubPageButton : LogUIElement
         EntryInfo? entry = log.GetLogEntryInfo;
         bool useKillCount = subPageType == LogPages.SUB_RECORDS && entry != null && entry.type != Data.BOSS;
         string text = useKillCount ? Hover.Resolve("LegacyInterface.101") : L(buttonKey);
-        float scale = FitScale(text, d.Width - P(20), 0.9f * View.K);
-        D.Text(text, d.X + (d.Width - D.Measure(text, scale).X) / 2, d.Y + P(5), C.Gold, scale);
+        float full = 0.9f * View.K;
+        float scale = FitScale(text, d.Width - P(20), full);
+        Vector2 size = D.Measure(text, scale);
+        float shrink = D.Measure(text, full).Y - size.Y;
+        D.Text(text, d.X + (d.Width - size.X) / 2, d.Y + P(5) + shrink / 2, C.Gold, scale);
     }
 }
 
@@ -1526,16 +1529,20 @@ public class FittedTextPanel : LogUIElement
     readonly string key;
     readonly float textScale;
     readonly bool fit;
+    readonly bool centered;
     RichLayout? layout;
     float layoutScale;
     string layoutKey = "";
 
-    public FittedTextPanel(string localizationKey, float textScale = 1, bool fit = false)
+    public FittedTextPanel(string localizationKey, float textScale = 1, bool fit = false, bool centered = false)
     {
         key = localizationKey;
         this.textScale = textScale;
         this.fit = fit;
+        this.centered = centered;
     }
+
+    float TopGap => centered ? 0 : P(15 + 3);
 
     RichLayout Layout(CalculatedStyle d)
     {
@@ -1546,7 +1553,7 @@ public class FittedTextPanel : LogUIElement
             return layout;
         float scale = textScale * View.K;
         RichLayout built = Rich.Layout(text, w, scale);
-        while (fit && built.height + P(18) > d.Height && scale > 0.5f * View.K)
+        while (fit && built.height + TopGap > d.Height && scale > 0.5f * View.K)
         {
             scale *= 0.95f;
             built = Rich.Layout(text, w, scale);
@@ -1562,6 +1569,7 @@ public class FittedTextPanel : LogUIElement
         base.Draw(spriteBatch);
         CalculatedStyle d = GetInnerDimensions();
         RichLayout current = Layout(d);
-        Rich.Draw(current, d.X + P(2), d.Y + P(15 + 3), layoutScale, true);
+        float y = centered ? d.Y + (d.Height - current.height) / 2 : d.Y + TopGap;
+        Rich.Draw(current, d.X + P(2), y, layoutScale, true);
     }
 }
