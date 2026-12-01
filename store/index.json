@@ -308,11 +308,11 @@
     },
     {
       "uid": "5bd9553e-8439-4ddb-a12c-805b34b855e8",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-bosschecklist-v2.0.2/bosschecklist.bl",
-        "sha256": "47d18b44e8c8814dd72eb57742d87a284f8888c6cb9b430cd6eca966ad61ce41",
-        "size": 960353
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-bosschecklist-v2.0.3/bosschecklist.bl",
+        "sha256": "3cd8f446253195debaa930966b1563b7ff2df3ac9555751caa5c126f9c172d2e",
+        "size": 961348
       },
       "files": [
         "manifest.json",
@@ -328,7 +328,7 @@
         "uid": "5bd9553e-8439-4ddb-a12c-805b34b855e8",
         "id": "bosschecklist",
         "name": "Boss Checklist",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "jopojelly",
@@ -363,7 +363,7 @@
           }
         ],
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:58:21Z"

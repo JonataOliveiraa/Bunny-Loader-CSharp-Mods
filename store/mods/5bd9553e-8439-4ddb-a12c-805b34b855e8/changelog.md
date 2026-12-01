@@ -1,3 +1,7 @@
+## 2.0.3
+
+The Boss Log and the checklist are drawn again on recent Bunny Loader versions: restarting the sprite batch passed the game's empty transform matrix back to SpriteBatch.Begin, and the loader now applies that matrix, so everything was drawn at a single point. Long spawn conditions shrink to fit their box and scroll with a visible bar instead of being cut mid-line. Recipe ingredients and crafting stations are centered under the spawn item. The first-use prompt keeps its "do not show this again" text inside the panel. Tab titles that shrink to fit are centered vertically. The checklist panel keeps a margin from the screen edge and starts below the top-right buttons.
+
 ## 2.0.1
 
 WorldFileData.UniqueId and PlayerFileData.GetPlayTime are read through the loader's typed API instead of by name at run time.
