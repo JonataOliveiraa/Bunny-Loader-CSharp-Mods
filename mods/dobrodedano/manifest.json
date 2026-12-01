@@ -2,7 +2,7 @@
   "uid": "95728a1c-1fb7-4ed7-af5b-d12bdec38e46",
   "id": "dobrodedano",
   "name": "Dobro de Dano",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "Bunny Loader",
@@ -17,6 +17,6 @@
     "pt-BR": "Toda arma nasce com o dobro do dano."
   },
   "license": "MIT",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

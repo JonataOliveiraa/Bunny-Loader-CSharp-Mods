@@ -2,7 +2,7 @@
   "uid": "2465f295-e293-4742-93fe-73d86b92c6e5",
   "id": "touhoupets",
   "name": "Touhou Pets",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "authors": [
     {
       "name": "中学生",
@@ -31,6 +31,6 @@
     }
   ],
   "license": "GPL-3.0",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

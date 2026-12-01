@@ -2,7 +2,7 @@
   "uid": "ae7c31e7-a0d5-4064-995d-acedf7fd5afc",
   "id": "pingmod",
   "name": "Player Ping UI",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "authors": [
     {
       "name": "MooMoo",
@@ -45,6 +45,6 @@
     }
   ],
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

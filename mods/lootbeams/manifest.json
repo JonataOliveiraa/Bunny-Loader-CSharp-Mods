@@ -2,7 +2,7 @@
   "uid": "a9538fc3-d926-43dd-a893-6d49a83da1c9",
   "id": "lootbeams",
   "name": "Loot Beams",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "ChemAtDark",
@@ -21,6 +21,6 @@
   "category": "Visual",
   "summary": "Borderlands-style light beams and glows in each dropped item's rarity color, with beam styles, glow and configurable lists.",
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

@@ -5,7 +5,7 @@
   "localizedNames": {
     "pt-BR": "Top-Down Mode (teste)"
   },
-  "version": "2.0.2",
+  "version": "2.0.3",
   "authors": [
     {
       "name": "Castorzeira",
@@ -23,6 +23,6 @@
     "backgroundDim": 0.4
   },
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

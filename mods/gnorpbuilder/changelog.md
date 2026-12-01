@@ -1,3 +1,7 @@
+## 2.0.3
+
+The package now carries the compiled mod instead of its C# sources, so Bunny Loader loads it without compiling it on the device first.
+
 ## 2.0.1
 
 Gnorp's mood lines are read by the loader from the mod's TownNPCMood texts, without a hook. The bar room's platter food goes through the loader's typed TEFoodPlatter, and the structure index is read with System.Text.Json. The Shimmer lake globe's shop condition is the game's Condition.DownedMoonLord.

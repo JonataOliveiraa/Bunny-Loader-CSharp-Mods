@@ -1,3 +1,7 @@
+## 2.0.2
+
+The package now carries the compiled mod instead of its C# sources, so Bunny Loader loads it without compiling it on the device first.
+
 ## 2.0.0
 
 Ported from JavaScript to C#, keeping the saved item format of the base. The tool's hold time and the double-tap guard are measured in real time instead of counted frames. The item on display is kept as its type, prefix and stack, and the game item used to draw it is made when it is first drawn.

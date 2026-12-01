@@ -1,3 +1,7 @@
+## 2.0.3
+
+The package now carries the compiled mod instead of its C# sources, so Bunny Loader loads it without compiling it on the device first.
+
 ## 2.0.1
 
 Mood lines are back under each NPC's TownNPCMood texts, which the loader now reads, instead of the game's TownNPCMood_mitanpc/<NPC> keys. dialogues.json is read with System.Text.Json.

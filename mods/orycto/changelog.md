@@ -1,3 +1,7 @@
+## 2.0.3
+
+The package now carries the compiled mod instead of its C# sources, so Bunny Loader loads it without compiling it on the device first.
+
 ## 2.0.1
 
 XNA's frame timing fields are read and written through the typed Bunny Loader API instead of by name. The Minimap and Liquid throttle options no longer try to hook methods the game does not have; they still have no effect.

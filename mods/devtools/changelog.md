@@ -1,3 +1,7 @@
+## 2.0.3
+
+The package now carries the compiled mod instead of its C# sources, so Bunny Loader loads it without compiling it on the device first.
+
 ## 2.0.1
 
 The zoom hooks and Journey's time freeze and time speed use the typed XNAWorldCameraSettings, CreativePowerManager and CreativePowers API instead of the loader's low-level interop.

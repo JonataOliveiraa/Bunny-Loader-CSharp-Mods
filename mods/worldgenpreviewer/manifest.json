@@ -2,7 +2,7 @@
   "uid": "55e1d4c5-3dc5-4c73-acaa-52a5bf0750f5",
   "id": "worldgenpreviewer",
   "name": "WorldGen Previewer",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "authors": [
     {
       "name": "jopojelly",
@@ -31,6 +31,6 @@
     "pl-PL": "Patrz, jak generuje się twój świat: mapa na żywo wypełniana kolumna po kolumnie; wstrzymuj, pomijaj lub powtarzaj etapy albo anuluj generowanie."
   },
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

@@ -2,7 +2,7 @@
   "uid": "adbf3a32-2952-41cc-8d97-7c3b1575785d",
   "id": "moddifficulty",
   "name": "Legendary Difficulty",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "authors": [
     {
       "name": "GST378",
@@ -18,6 +18,6 @@
     "zh-Hans": "为游戏添加自定义世界难度（原版只有普通/专家/大师/旅行难度），并加入传奇难度。."
   },
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

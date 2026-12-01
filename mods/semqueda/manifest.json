@@ -2,7 +2,7 @@
   "uid": "15b99fa4-580f-40c6-9a26-78e3928876d7",
   "id": "semqueda",
   "name": "Sem Dano de Queda",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "Bunny Loader",
@@ -17,6 +17,6 @@
     "pt-BR": "Cair de qualquer altura deixou de doer."
   },
   "license": "MIT",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

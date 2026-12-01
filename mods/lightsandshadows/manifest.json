@@ -2,7 +2,7 @@
   "uid": "cefdf353-c563-4845-b253-85a851e5d84c",
   "id": "lightsandshadows",
   "name": "Lights And Shadows",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "yiyang233",
@@ -17,6 +17,6 @@
   "category": "Visual",
   "summary": "Sunlight, moonlight, shadow rays and bloom over the world, ported from the tModLoader mod and rebuilt to run on phones.",
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

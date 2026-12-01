@@ -2,7 +2,7 @@
   "uid": "35117929-e61f-42bc-97c5-773228761b99",
   "id": "universalmap",
   "name": "Universal Map",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "authors": [
     {
       "name": "Animatak_",
@@ -25,6 +25,6 @@
     "zh-Hans": "在多人游戏中，每位玩家探索过的地图每分钟都会与所有人共享。"
   },
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

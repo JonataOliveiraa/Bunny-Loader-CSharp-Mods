@@ -2,7 +2,7 @@
   "uid": "3183ab40-81f1-477a-aa50-0df1dde68c58",
   "id": "wildandhorned",
   "name": "Wild and Horned",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "FuzzyGolf291773",
@@ -36,6 +36,6 @@
     }
   ],
   "license": "GPL-3.0",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

@@ -2,7 +2,7 @@
   "uid": "469b0c4b-acfa-463b-90df-5db222a81351",
   "id": "instantplatformfallthrough",
   "name": "Instant Platform Fallthrough",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "diniamo",
@@ -22,6 +22,6 @@
   "category": "QoL",
   "summary": "Allows you to fall through platforms instantly while holding your down key instead of stopping for a moment.",
   "license": "MIT",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

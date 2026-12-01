@@ -2,7 +2,7 @@
   "uid": "821a0c6b-ff63-437b-b3e7-da92f9eae0f8",
   "id": "wikithis",
   "name": "Wikithis",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "authors": [
     {
       "name": "BasicallyIAmFox",
@@ -26,6 +26,6 @@
     "heading": "#F0FOF0"
   },
   "license": "Apache-2.0",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

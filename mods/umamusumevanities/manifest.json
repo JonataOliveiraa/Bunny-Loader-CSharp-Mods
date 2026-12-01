@@ -2,7 +2,7 @@
   "uid": "628fa4c5-8211-4b39-a7d6-ac827426a3fd",
   "id": "umamusumevanities",
   "name": "Umamusume Vanities — Bunny Port",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "Nyacro",
@@ -27,6 +27,6 @@
     }
   ],
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

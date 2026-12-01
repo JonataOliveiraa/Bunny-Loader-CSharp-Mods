@@ -2,7 +2,7 @@
   "uid": "77b38952-98d6-4e18-a301-638d54c4bfd0",
   "id": "townnpchome",
   "name": "TownNPC Home",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "Animatak_",
@@ -18,6 +18,6 @@
     "pt-BR": "Teleporta NPCs de cidade para suas casas."
   },
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

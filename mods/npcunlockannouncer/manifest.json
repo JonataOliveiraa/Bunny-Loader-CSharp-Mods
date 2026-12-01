@@ -2,7 +2,7 @@
   "uid": "421e4df1-c2d7-45ec-86ec-563ccc597273",
   "id": "npcunlockannouncer",
   "name": "NPC Unlock Announcer",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "EurusK",
@@ -21,6 +21,6 @@
   "category": "Interface",
   "summary": "An RPG-style banner announces every Town NPC and town pet that moves into your world.",
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }
