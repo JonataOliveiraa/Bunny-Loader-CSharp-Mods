@@ -2,7 +2,7 @@
   "uid": "cece9409-844d-476a-8953-1a59de78db92",
   "id": "directionalswings",
   "name": "Directional Swings",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "VowTz",
@@ -12,6 +12,6 @@
   "category": "Jogabilidade",
   "summary": "Melee swords swing toward where you aim, and the hitbox follows the blade.",
   "license": "MIT",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

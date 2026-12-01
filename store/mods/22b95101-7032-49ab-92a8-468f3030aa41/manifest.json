@@ -2,7 +2,7 @@
   "uid": "22b95101-7032-49ab-92a8-468f3030aa41",
   "id": "devtools",
   "name": "Dev Tools",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "authors": [
     {
       "name": "GST378",
@@ -18,6 +18,6 @@
     "zh-Hans": "一个直观的工具界面：难度切换、实体清除、碰撞箱、天气与时间、相机与拍照模式、调试信息。"
   },
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

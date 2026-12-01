@@ -2,7 +2,7 @@
   "uid": "bcb72e90-3716-4cd1-b8a4-866a963958e5",
   "id": "bunnysocial",
   "name": "BunnySocial",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "VowTz"
@@ -11,6 +11,6 @@
   "category": "Jogabilidade",
   "summary": "Every vanity slot works like an accessory slot.",
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

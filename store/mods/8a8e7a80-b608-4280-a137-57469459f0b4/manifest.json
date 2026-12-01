@@ -2,7 +2,7 @@
   "uid": "8a8e7a80-b608-4280-a137-57469459f0b4",
   "id": "infinitypotionbuff",
   "name": "Infinity Potion Buff",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "Zayah",
@@ -17,6 +17,6 @@
     "pt-BR": "Guarde itens no Cofrinho para ganhar buffs permanentes: poções (pilha de 30+), fogueira, girassol, pipas e outros."
   },
   "license": "MIT",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

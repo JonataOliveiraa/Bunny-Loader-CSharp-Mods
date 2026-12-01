@@ -2,7 +2,7 @@
   "uid": "fbb7eb80-3232-4079-998c-cb863e14f3dd",
   "id": "voluntaryhook",
   "name": "愿者上钩 (VoluntaryHook)",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "lzup333"
@@ -14,6 +14,6 @@
     "zh-Hans": "抛出鱼钩后数量固定 5 倍，实现多倍鱼钩。"
   },
   "license": "AGPL-3.0",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

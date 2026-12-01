@@ -1,3 +1,7 @@
+## 2.0.3
+
+The package now carries the compiled mod instead of its C# sources, so Bunny Loader loads it without compiling it on the device first.
+
 ## 2.0.1
 
 The menu draw hooks, the menu and progress bar layouts, the bar drawing, the world map calls and the structure lists use the typed Bunny Loader API instead of by-name bindings.

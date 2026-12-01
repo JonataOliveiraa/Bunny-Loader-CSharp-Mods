@@ -2,7 +2,7 @@
   "uid": "e613a447-d93c-49ca-8c74-f88accbfa996",
   "id": "coloreddamagetypes",
   "name": "Colored Damage Types",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "PvtFudgepants",
@@ -21,6 +21,6 @@
   "category": "Visual",
   "summary": "Damage numbers and tooltips in the color of the weapon's class: melee, ranged, magic, summon, sentry, throwing and modded classes.",
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

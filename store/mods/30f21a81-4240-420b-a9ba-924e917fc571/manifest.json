@@ -2,7 +2,7 @@
   "uid": "30f21a81-4240-420b-a9ba-924e917fc571",
   "id": "terrarchitect",
   "name": "Terrarchitect",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "Gurgle_Nurgle",
@@ -55,6 +55,6 @@
     "backgroundDim": 0.3
   },
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

@@ -210,11 +210,11 @@
     },
     {
       "uid": "6af3b741-65ee-4f5f-99b0-77018638d9fd",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-disablecorruptionspread-v2.0.1/disablecorruptionspread.bl",
-        "sha256": "db631160e6e30b92887be7bc9ca702ee621b68c304162b6be8c9502927cbd26c",
-        "size": 33365
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-disablecorruptionspread-v2.0.2/disablecorruptionspread.bl",
+        "sha256": "98643f5f9d4d625674bb87f8538424900728a5b5a96d433e247ce9e2d6851b72",
+        "size": 34199
       },
       "files": [
         "manifest.json",
@@ -231,7 +231,7 @@
         "uid": "6af3b741-65ee-4f5f-99b0-77018638d9fd",
         "id": "disablecorruptionspread",
         "name": "Begone, Evil! (Disable Evil Biome Spread)",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "Mantovani",
@@ -256,18 +256,18 @@
           }
         ],
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:58:56Z"
     },
     {
       "uid": "c83a16d7-d5e8-459d-b5fa-d7ab63117102",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-bestiarydisplays-v2.0.2/bestiarydisplays.bl",
-        "sha256": "5ac2ee6b05cdc72cec05c250d2d802cd823758a69cba5c6ba157405dd97011d1",
-        "size": 164209
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-bestiarydisplays-v2.0.3/bestiarydisplays.bl",
+        "sha256": "f3afe052736ce204d61f1eadff934b2d4f5758b781953c09778483bcc3020e36",
+        "size": 165360
       },
       "files": [
         "manifest.json",
@@ -282,7 +282,7 @@
         "uid": "c83a16d7-d5e8-459d-b5fa-d7ab63117102",
         "id": "bestiarydisplays",
         "name": "Bestiary Displays",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "JaquavionBennet",
@@ -301,18 +301,18 @@
         "category": "Decoration",
         "summary": "Hologram Projectors that show any unlocked Bestiary creature as an animated, configurable hologram.",
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:58:17Z"
     },
     {
       "uid": "5bd9553e-8439-4ddb-a12c-805b34b855e8",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-bosschecklist-v2.0.3/bosschecklist.bl",
-        "sha256": "3cd8f446253195debaa930966b1563b7ff2df3ac9555751caa5c126f9c172d2e",
-        "size": 961348
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-bosschecklist-v2.0.4/bosschecklist.bl",
+        "sha256": "efdc98d6a88c31e51fd290814e6c840fa1b12c4d7836ae53d60c8308fb56f83f",
+        "size": 975240
       },
       "files": [
         "manifest.json",
@@ -328,7 +328,7 @@
         "uid": "5bd9553e-8439-4ddb-a12c-805b34b855e8",
         "id": "bosschecklist",
         "name": "Boss Checklist",
-        "version": "2.0.3",
+        "version": "2.0.4",
         "authors": [
           {
             "name": "jopojelly",
@@ -370,11 +370,11 @@
     },
     {
       "uid": "dbe76e93-a141-4b42-9bbe-13e5b6984e19",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-bosscursor-v2.0.1/bosscursor.bl",
-        "sha256": "52d484d133cc008f9ce1189de769cd12376643cf030674aeedf1388d160b90fd",
-        "size": 107302
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-bosscursor-v2.0.2/bosscursor.bl",
+        "sha256": "b5529a042ca9d4b96cd579e73f438a0a74bb8116ee44dabacc826f89a5f2d68b",
+        "size": 108845
       },
       "files": [
         "manifest.json",
@@ -389,7 +389,7 @@
         "uid": "dbe76e93-a141-4b42-9bbe-13e5b6984e19",
         "id": "bosscursor",
         "name": "Boss Cursor",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "Animatak_",
@@ -402,18 +402,18 @@
         "category": "Utility",
         "summary": "Shows arrows with boss heads pointing to bosses, even off-screen.",
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:58:24Z"
     },
     {
       "uid": "bcb72e90-3716-4cd1-b8a4-866a963958e5",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-bunnysocial-v2.0.1/bunnysocial.bl",
-        "sha256": "11326e5f6c797fcf924af6961de63d1f492fde8cc1fcf2a971c36f88fde40073",
-        "size": 1703881
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-bunnysocial-v2.0.2/bunnysocial.bl",
+        "sha256": "3268841b44a6071ab1a2f25f283063af3dff31c0349c1353ace2dc3623ba7c4b",
+        "size": 1704624
       },
       "files": [
         "manifest.json",
@@ -426,7 +426,7 @@
         "uid": "bcb72e90-3716-4cd1-b8a4-866a963958e5",
         "id": "bunnysocial",
         "name": "BunnySocial",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "VowTz"
@@ -435,7 +435,7 @@
         "category": "Jogabilidade",
         "summary": "Every vanity slot works like an accessory slot.",
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:58:28Z"
@@ -479,11 +479,11 @@
     },
     {
       "uid": "c7257a97-0552-4aa5-bc55-95f102b0e230",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-chestpeek-v2.0.1/chestpeek.bl",
-        "sha256": "95569dc5bbd49d95e148d4436a9a35134496d9db36c2e2edcbee18b173203eee",
-        "size": 649135
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-chestpeek-v2.0.2/chestpeek.bl",
+        "sha256": "9073c35f85c8b6becce5523906a565b99dc9502698000904fcc5f39763c88d1c",
+        "size": 649909
       },
       "files": [
         "manifest.json",
@@ -496,7 +496,7 @@
         "uid": "c7257a97-0552-4aa5-bc55-95f102b0e230",
         "id": "chestpeek",
         "name": "ChestPeek",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "VowTz",
@@ -506,18 +506,18 @@
         "category": "Itens",
         "summary": "Point at any container (chest, piggy bank, safe, forge, void vault) to see what is inside.",
         "license": "GPL-3.0",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:58:31Z"
     },
     {
       "uid": "e613a447-d93c-49ca-8c74-f88accbfa996",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-coloreddamagetypes-v2.0.1/coloreddamagetypes.bl",
-        "sha256": "f0a1a8b742c3a71118606a8b5a7c4686b85edb84b9fd97858f095edc457e9a5f",
-        "size": 104239
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-coloreddamagetypes-v2.0.2/coloreddamagetypes.bl",
+        "sha256": "f8d6653a37dd5d696c4ed6e60b2349515a5d7cfc0bfc66c1840d248b7644e625",
+        "size": 105132
       },
       "files": [
         "manifest.json",
@@ -532,7 +532,7 @@
         "uid": "e613a447-d93c-49ca-8c74-f88accbfa996",
         "id": "coloreddamagetypes",
         "name": "Colored Damage Types",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "PvtFudgepants",
@@ -551,18 +551,18 @@
         "category": "Visual",
         "summary": "Damage numbers and tooltips in the color of the weapon's class: melee, ranged, magic, summon, sentry, throwing and modded classes.",
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:58:34Z"
     },
     {
       "uid": "dae471c1-1177-4640-9cb7-68e29de58f6b",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-consolaria-v2.2.6/consolaria.bl",
-        "sha256": "f37a475b746bf27d363dc5544bc470ea50601223c17c17bb6bbbf78db0403999",
-        "size": 26427299
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-consolaria-v2.2.7/consolaria.bl",
+        "sha256": "5c8f7b15e31e07b893da8ab51034f4d98282214848156bc7ad7ab214385c4057",
+        "size": 26200649
       },
       "files": [
         "manifest.json",
@@ -578,7 +578,7 @@
         "uid": "dae471c1-1177-4640-9cb7-68e29de58f6b",
         "id": "consolaria",
         "name": "Consolaria Mobile",
-        "version": "2.2.6",
+        "version": "2.2.7",
         "authors": [
           {
             "name": "Consolaria Team",
@@ -622,18 +622,18 @@
           "backgroundDim": 0.3
         },
         "license": "MIT",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:58:39Z"
     },
     {
       "uid": "9b4f2a1c-3d5e-4b6a-9c8d-1e2f3a4b5c6d",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-defaultdash-v2.0.1/defaultdash.bl",
-        "sha256": "1ba4df606bdaa6516bcc781ecfa44666b4238ebfc9bb6a720d3f262ccd34ccfe",
-        "size": 82097
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-defaultdash-v2.0.2/defaultdash.bl",
+        "sha256": "48477aafaa4a67c77d9bf08ad07d7bdcde60a0fd031e4959ba5d96b3ddb8e289",
+        "size": 83262
       },
       "files": [
         "manifest.json",
@@ -645,7 +645,7 @@
         "uid": "9b4f2a1c-3d5e-4b6a-9c8d-1e2f3a4b5c6d",
         "id": "defaultdash",
         "name": "Default Dash",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "VowTz"
@@ -654,18 +654,18 @@
         "category": "Jogabilidade",
         "summary": "Gives the player a basic dash without needing any dashing accessory.",
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:58:46Z"
     },
     {
       "uid": "22b95101-7032-49ab-92a8-468f3030aa41",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-devtools-v2.0.2/devtools.bl",
-        "sha256": "ef7405decac30ad3c486ecae52731ebce50df36afe1d5fc44b4cc2db39251561",
-        "size": 215920
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-devtools-v2.0.3/devtools.bl",
+        "sha256": "ec79ceed04ce2d65d63692897130b1af02c45982bdccbfe154e5bda0d56028a7",
+        "size": 207931
       },
       "files": [
         "manifest.json",
@@ -680,7 +680,7 @@
         "uid": "22b95101-7032-49ab-92a8-468f3030aa41",
         "id": "devtools",
         "name": "Dev Tools",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "GST378",
@@ -696,18 +696,18 @@
           "zh-Hans": "一个直观的工具界面：难度切换、实体清除、碰撞箱、天气与时间、相机与拍照模式、调试信息。"
         },
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:58:49Z"
     },
     {
       "uid": "cece9409-844d-476a-8953-1a59de78db92",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-directionalswings-v2.0.1/directionalswings.bl",
-        "sha256": "ec2be9f9f6dd8917228ee910244262f8befed3db966d2b5d64d13b41d7a2d5eb",
-        "size": 1389293
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-directionalswings-v2.0.2/directionalswings.bl",
+        "sha256": "f8b3ca22cb5fc4e611d7619bfb993fe7db18978a3a82b4205ff05453c44216b6",
+        "size": 1389893
       },
       "files": [
         "manifest.json",
@@ -720,7 +720,7 @@
         "uid": "cece9409-844d-476a-8953-1a59de78db92",
         "id": "directionalswings",
         "name": "Directional Swings",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "VowTz",
@@ -730,18 +730,18 @@
         "category": "Jogabilidade",
         "summary": "Melee swords swing toward where you aim, and the hitbox follows the blade.",
         "license": "MIT",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:58:52Z"
     },
     {
       "uid": "95728a1c-1fb7-4ed7-af5b-d12bdec38e46",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-dobrodedano-v2.0.1/dobrodedano.bl",
-        "sha256": "12389293190f898b382a681237cab7475683776091302c104409df3a7d3f17e2",
-        "size": 15271
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-dobrodedano-v2.0.2/dobrodedano.bl",
+        "sha256": "e6c33a7349d57b5e801fd815ad5a7e968c337b4bb17d6cac6f87eec4df8110fa",
+        "size": 16518
       },
       "files": [
         "manifest.json",
@@ -756,7 +756,7 @@
         "uid": "95728a1c-1fb7-4ed7-af5b-d12bdec38e46",
         "id": "dobrodedano",
         "name": "Dobro de Dano",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "Bunny Loader",
@@ -771,7 +771,7 @@
           "pt-BR": "Toda arma nasce com o dobro do dano."
         },
         "license": "MIT",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:03Z"
@@ -968,11 +968,11 @@
     },
     {
       "uid": "18be738c-3c45-4191-b666-e0801f602b2a",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-flatseed-v2.0.1/flatseed.bl",
-        "sha256": "847a688d2dfa37a7eb8703e673991bf35418b91308fab030e3349607b4c1cdd4",
-        "size": 55554
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-flatseed-v2.0.2/flatseed.bl",
+        "sha256": "9f9e874fc03f3bdeb73dfb8afd85e07db799d768c2dec56c2e5a86ec26f3e4d4",
+        "size": 57767
       },
       "files": [
         "manifest.json",
@@ -998,7 +998,7 @@
         "uid": "18be738c-3c45-4191-b666-e0801f602b2a",
         "id": "flatseed",
         "name": "Flat Seed",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "Animatak_",
@@ -1025,7 +1025,7 @@
           }
         ],
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:09Z"
@@ -1081,11 +1081,11 @@
     },
     {
       "uid": "064e2318-32a8-4c41-a625-bcc8388ced91",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-gnorpbuilder-v2.0.2/gnorpbuilder.bl",
-        "sha256": "34529224f5ce7c556905b803453877cd3075cb0be6a6edcccddf41bc62732f37",
-        "size": 4876569
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-gnorpbuilder-v2.0.3/gnorpbuilder.bl",
+        "sha256": "5bc4eca7efbe933dbbe4d9fb728a91592c3085271a6987fd50f3fd69db45b68e",
+        "size": 4885589
       },
       "files": [
         "manifest.json",
@@ -1100,7 +1100,7 @@
         "uid": "064e2318-32a8-4c41-a625-bcc8388ced91",
         "id": "gnorpbuilder",
         "name": "Gnorp's Builder",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "Korlex",
@@ -1128,7 +1128,7 @@
           "zh-Hans": "外星建筑师城镇NPC Gnorp 出售建筑球，可以在你点击的位置立即建造房屋、城堡、竞技场、电梯、晶塔、湖泊和矿车轨道。"
         },
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:13Z"
@@ -1195,11 +1195,11 @@
     },
     {
       "uid": "47f60fb6-0b46-453e-b19e-389867412da8",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-improvedmovement-v2.0.1/improvedmovement.bl",
-        "sha256": "8bbe5dac5b92e1533ecef088d542f5a365632a26196f407ea119a17fbccdaa9c",
-        "size": 45655
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-improvedmovement-v2.0.2/improvedmovement.bl",
+        "sha256": "d4aaa7f42e47b7ae41121d18403380787e8d889597050cf9da60730ab99f4ccc",
+        "size": 46665
       },
       "files": [
         "manifest.json",
@@ -1213,7 +1213,7 @@
         "uid": "47f60fb6-0b46-453e-b19e-389867412da8",
         "id": "improvedmovement",
         "name": "Improved Movement",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "Animatak_",
@@ -1226,18 +1226,18 @@
         "category": "Visual",
         "summary": "Your head follows the cursor, your body leans as you move, and slimes, zombies and critters lean too.",
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:20Z"
     },
     {
       "uid": "8a8e7a80-b608-4280-a137-57469459f0b4",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-infinitypotionbuff-v2.0.1/infinitypotionbuff.bl",
-        "sha256": "915e455727497aa9a8676323fba6575e4a8bbfc6c0a03594aa2d37f830c43737",
-        "size": 6857
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-infinitypotionbuff-v2.0.2/infinitypotionbuff.bl",
+        "sha256": "be7b5be93c6cf0f582e7626b0d8b35aac083cc9b98ddc9f8e412ba19f83a1751",
+        "size": 8082
       },
       "files": [
         "manifest.json",
@@ -1251,7 +1251,7 @@
         "uid": "8a8e7a80-b608-4280-a137-57469459f0b4",
         "id": "infinitypotionbuff",
         "name": "Infinity Potion Buff",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "Zayah",
@@ -1266,18 +1266,18 @@
           "pt-BR": "Guarde itens no Cofrinho para ganhar buffs permanentes: poções (pilha de 30+), fogueira, girassol, pipas e outros."
         },
         "license": "MIT",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:23Z"
     },
     {
       "uid": "469b0c4b-acfa-463b-90df-5db222a81351",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-instantplatformfallthrough-v2.0.1/instantplatformfallthrough.bl",
-        "sha256": "766ec5c93c26765befe97851c52a02d7a9b8c666f1bdfad4aa511174d42bf3a9",
-        "size": 999374
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-instantplatformfallthrough-v2.0.2/instantplatformfallthrough.bl",
+        "sha256": "4f28379e7345530cb327667f8bcd9757caccd4e2a29085fe34544487fc545bfe",
+        "size": 1000642
       },
       "files": [
         "manifest.json",
@@ -1293,7 +1293,7 @@
         "uid": "469b0c4b-acfa-463b-90df-5db222a81351",
         "id": "instantplatformfallthrough",
         "name": "Instant Platform Fallthrough",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "diniamo",
@@ -1313,18 +1313,18 @@
         "category": "QoL",
         "summary": "Allows you to fall through platforms instantly while holding your down key instead of stopping for a moment.",
         "license": "MIT",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:27Z"
     },
     {
       "uid": "2d01296e-d4e9-4493-a107-6ee6835f349e",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-displaybase-v2.0.1/displaybase.bl",
-        "sha256": "c4909023b76ae297dcd6c58683b553774b70c103b42e8a940b09c75433a9cb27",
-        "size": 291317
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-displaybase-v2.0.2/displaybase.bl",
+        "sha256": "c1af598d598858ca33ac29d683f3adbf0fc0fce053e1ffdcb9b881e52847c3af",
+        "size": 291582
       },
       "files": [
         "manifest.json",
@@ -1343,7 +1343,7 @@
         "uid": "2d01296e-d4e9-4493-a107-6ee6835f349e",
         "id": "displaybase",
         "name": "Item Display Base",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "Cleyera",
@@ -1373,7 +1373,7 @@
           }
         ],
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:58:59Z"
@@ -1417,11 +1417,11 @@
     },
     {
       "uid": "adbf3a32-2952-41cc-8d97-7c3b1575785d",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-moddifficulty-v2.0.2/moddifficulty.bl",
-        "sha256": "27f5c0d69d4c0a4ce5de92aecc4a4dcc0644fd8aa7c18006fc7206ee85e835df",
-        "size": 42679
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-moddifficulty-v2.0.3/moddifficulty.bl",
+        "sha256": "7dea747a884fbb16b64d2873798dfff4a7476d4af956597f3a1e56c45520ea64",
+        "size": 43409
       },
       "files": [
         "manifest.json",
@@ -1435,7 +1435,7 @@
         "uid": "adbf3a32-2952-41cc-8d97-7c3b1575785d",
         "id": "moddifficulty",
         "name": "Legendary Difficulty",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "GST378",
@@ -1451,18 +1451,18 @@
           "zh-Hans": "为游戏添加自定义世界难度（原版只有普通/专家/大师/旅行难度），并加入传奇难度。."
         },
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:48Z"
     },
     {
       "uid": "cefdf353-c563-4845-b253-85a851e5d84c",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-lightsandshadows-v2.0.1/lightsandshadows.bl",
-        "sha256": "b7bda322d5a3bf3d9c8425692b7e4a083434dfee4d3d080b4ef06c235ec79697",
-        "size": 263554
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-lightsandshadows-v2.0.2/lightsandshadows.bl",
+        "sha256": "c518495835833c963555099add795c6766e60817ac4dc3b3c0452e5655d549a8",
+        "size": 264368
       },
       "files": [
         "manifest.json",
@@ -1476,7 +1476,7 @@
         "uid": "cefdf353-c563-4845-b253-85a851e5d84c",
         "id": "lightsandshadows",
         "name": "Lights And Shadows",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "yiyang233",
@@ -1491,18 +1491,18 @@
         "category": "Visual",
         "summary": "Sunlight, moonlight, shadow rays and bloom over the world, ported from the tModLoader mod and rebuilt to run on phones.",
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:33Z"
     },
     {
       "uid": "a9538fc3-d926-43dd-a893-6d49a83da1c9",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-lootbeams-v2.0.1/lootbeams.bl",
-        "sha256": "43e902f94d98a89a19227d07728da8b3dcc35c12757cf7ac974ec25dd331c360",
-        "size": 116850
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-lootbeams-v2.0.2/lootbeams.bl",
+        "sha256": "13337093049625259bdd11c1f0819c1f1ad85d54be0faa6688dd1f4349c6c167",
+        "size": 120649
       },
       "files": [
         "manifest.json",
@@ -1517,7 +1517,7 @@
         "uid": "a9538fc3-d926-43dd-a893-6d49a83da1c9",
         "id": "lootbeams",
         "name": "Loot Beams",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "ChemAtDark",
@@ -1536,7 +1536,7 @@
         "category": "Visual",
         "summary": "Borderlands-style light beams and glows in each dropped item's rarity color, with beam styles, glow and configurable lists.",
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:37Z"
@@ -1737,11 +1737,11 @@
     },
     {
       "uid": "fc731e9a-2844-433b-ade1-5a0ab23165c4",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-hellomod-v2.0.1/hellomod.bl",
-        "sha256": "f6ceaf0617b1492bb619e67b8f5197994bee182a58b0959313d562bc1c7323e0",
-        "size": 14059
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-hellomod-v2.0.2/hellomod.bl",
+        "sha256": "5420ac7c0fc6fa5fff54dc82a489228ea5cd4ebdbd2fdd15d6a8a08d6674a14d",
+        "size": 15287
       },
       "files": [
         "manifest.json",
@@ -1756,7 +1756,7 @@
         "uid": "fc731e9a-2844-433b-ade1-5a0ab23165c4",
         "id": "hellomod",
         "name": "Minishark Turbo",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "Bunny Loader",
@@ -1771,18 +1771,18 @@
           "pt-BR": "A Minishark vira uma metralhadora."
         },
         "license": "MIT",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:17Z"
     },
     {
       "uid": "e651d97d-eb24-51b5-bdc2-57722a898f79",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-mitanpc-v2.0.2/mitanpc.bl",
-        "sha256": "432b8a1e08f7f93d682e3478b1290c40a7b54baf6e4f5bf35788f797f2281697",
-        "size": 3059948
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-mitanpc-v2.0.3/mitanpc.bl",
+        "sha256": "7431229f8dff412993b049b829756bcc277cd8e2aea94bbcee57fe2c58c27ee6",
+        "size": 3054187
       },
       "files": [
         "manifest.json",
@@ -1796,7 +1796,7 @@
         "uid": "e651d97d-eb24-51b5-bdc2-57722a898f79",
         "id": "mitanpc",
         "name": "Mita NPC",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "rzc0d3r",
@@ -1828,7 +1828,7 @@
           "heading": "#F0E2FF"
         },
         "license": "MIT",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:44Z"
@@ -2067,11 +2067,11 @@
     },
     {
       "uid": "421e4df1-c2d7-45ec-86ec-563ccc597273",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-npcunlockannouncer-v2.0.1/npcunlockannouncer.bl",
-        "sha256": "cafc2a872413e417f13e94b0365ba57963d8944690d7e5c8aa693f97671a106e",
-        "size": 686035
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-npcunlockannouncer-v2.0.2/npcunlockannouncer.bl",
+        "sha256": "f4f7da256b9b82887d62b41e800bc3d3accab2f6a3e1a4646eb7e58646dda525",
+        "size": 689207
       },
       "files": [
         "manifest.json",
@@ -2086,7 +2086,7 @@
         "uid": "421e4df1-c2d7-45ec-86ec-563ccc597273",
         "id": "npcunlockannouncer",
         "name": "NPC Unlock Announcer",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "EurusK",
@@ -2105,18 +2105,18 @@
         "category": "Interface",
         "summary": "An RPG-style banner announces every Town NPC and town pet that moves into your world.",
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:51Z"
     },
     {
       "uid": "b22b17d1-185c-481d-9033-eb1ebaf3b397",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-orycto-v2.0.2/orycto.bl",
-        "sha256": "53e48405173f01d48f87569cb1586c1914712be86ab89a4aaf9b89be2aa17219",
-        "size": 82348
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-orycto-v2.0.3/orycto.bl",
+        "sha256": "03c6da4dc23a3ecf6669f629894498c470b2bdb30b8c1b92b4f11a557b5a0182",
+        "size": 85363
       },
       "files": [
         "manifest.json",
@@ -2130,7 +2130,7 @@
         "uid": "b22b17d1-185c-481d-9033-eb1ebaf3b397",
         "id": "orycto",
         "name": "Orycto (Alpha)",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "vowtz"
@@ -2139,18 +2139,18 @@
         "category": "Optimization",
         "summary": "Orycto: FPS unlocker and performance optimizations.",
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:54Z"
     },
     {
       "uid": "a26a4992-e895-4120-a903-0e23b376c8a1",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-overhealth-v2.0.1/overhealth.bl",
-        "sha256": "47475e9a4bedcd4772453567daa04e52b37e1906dd4c859e1b9410b477aa0bb0",
-        "size": 21605
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-overhealth-v2.0.2/overhealth.bl",
+        "sha256": "78f18d146ef5ebd5d2dd50cc55646250ed0a455cefeb0b3b8f5b1dc7387413f4",
+        "size": 22364
       },
       "files": [
         "manifest.json",
@@ -2163,7 +2163,7 @@
         "uid": "a26a4992-e895-4120-a903-0e23b376c8a1",
         "id": "overhealth",
         "name": "Overhealth",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "JADen",
@@ -2177,18 +2177,18 @@
         "category": "Jogabilidade",
         "summary": "Healing past full health becomes temporary Overhealth that absorbs damage and slowly decays.",
         "license": "AGPL-3.0",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:57Z"
     },
     {
       "uid": "3cfaa0a0-6ddf-4484-900e-6c482ef4e1c7",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-kineticgore-v2.0.1/kineticgore.bl",
-        "sha256": "be3632373eed144601ba100ea845b32a2ce121b3ed517cf51a5c947ba89aae86",
-        "size": 276223
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-kineticgore-v2.0.2/kineticgore.bl",
+        "sha256": "759e50d00a417eacccb4e2746f6891bed999f0db85880017d68e1add5becfec4",
+        "size": 275689
       },
       "files": [
         "manifest.json",
@@ -2203,7 +2203,7 @@
         "uid": "3cfaa0a0-6ddf-4484-900e-6c482ef4e1c7",
         "id": "kineticgore",
         "name": "Physaria (Kinetic Gore)",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "LevitatingGT",
@@ -2238,18 +2238,18 @@
           }
         ],
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:30Z"
     },
     {
       "uid": "ae7c31e7-a0d5-4064-995d-acedf7fd5afc",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-pingmod-v2.0.2/pingmod.bl",
-        "sha256": "c8f0b9bb63b776c78edf6cf3abbac96dc5e18ca13b82f2e2665207c621fa4ff4",
-        "size": 105480
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-pingmod-v2.0.3/pingmod.bl",
+        "sha256": "fd98b2c64f53d180d293a49f37e1440f1c68c17606a38c9ef00520d6316765fe",
+        "size": 106944
       },
       "files": [
         "manifest.json",
@@ -2264,7 +2264,7 @@
         "uid": "ae7c31e7-a0d5-4064-995d-acedf7fd5afc",
         "id": "pingmod",
         "name": "Player Ping UI",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "MooMoo",
@@ -2307,18 +2307,18 @@
           }
         ],
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:01Z"
     },
     {
       "uid": "15b99fa4-580f-40c6-9a26-78e3928876d7",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-semqueda-v2.0.1/semqueda.bl",
-        "sha256": "0b7a2eb3a2cf544c0fed3ebb5d145d5f42f36a1aa9fab8b9c5435608a94b05b7",
-        "size": 10995
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-semqueda-v2.0.2/semqueda.bl",
+        "sha256": "be455712e50de794cb35cd17fb02139429a4c082ace29331356c3662bd7aceb8",
+        "size": 12262
       },
       "files": [
         "manifest.json",
@@ -2333,7 +2333,7 @@
         "uid": "15b99fa4-580f-40c6-9a26-78e3928876d7",
         "id": "semqueda",
         "name": "Sem Dano de Queda",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "Bunny Loader",
@@ -2348,7 +2348,7 @@
           "pt-BR": "Cair de qualquer altura deixou de doer."
         },
         "license": "MIT",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:04Z"
@@ -2570,11 +2570,11 @@
     },
     {
       "uid": "8de902a2-3816-4a6b-91f8-ab80a0ce0f57",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-teleportkeeper-v2.0.1/teleportkeeper.bl",
-        "sha256": "a2d6286a249523e94d6e66e17602cd4d79e4607beeb745ddd4cfb091a729f00c",
-        "size": 81803
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-teleportkeeper-v2.0.2/teleportkeeper.bl",
+        "sha256": "f57830d1bd519cfc5ac763060ad242256419db36c6c3f28d2e202ad8961c1393",
+        "size": 85982
       },
       "files": [
         "manifest.json",
@@ -2588,7 +2588,7 @@
         "uid": "8de902a2-3816-4a6b-91f8-ab80a0ce0f57",
         "id": "teleportkeeper",
         "name": "Teleport Keeper",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "Animatak_",
@@ -2615,18 +2615,18 @@
           }
         ],
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:07Z"
     },
     {
       "uid": "30f21a81-4240-420b-a9ba-924e917fc571",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-terrarchitect-v2.0.1/terrarchitect.bl",
-        "sha256": "7e006a709f032b6fe689aad3013472d8ad28edcaf9d41f0c9f42f2fa9dc416c7",
-        "size": 2233115
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-terrarchitect-v2.0.2/terrarchitect.bl",
+        "sha256": "c9c2438135a94d6d641d909732f0e2c5121711a93ffc6928346668b7d1754bd1",
+        "size": 2040294
       },
       "files": [
         "manifest.json",
@@ -2646,7 +2646,7 @@
         "uid": "30f21a81-4240-420b-a9ba-924e917fc571",
         "id": "terrarchitect",
         "name": "Terrarchitect",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "Gurgle_Nurgle",
@@ -2699,18 +2699,18 @@
           "backgroundDim": 0.3
         },
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:11Z"
     },
     {
       "uid": "5f0b0d15-6ee8-4e03-aafb-825d9ba5ca19",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-tooltipicon-v2.0.1/tooltipicon.bl",
-        "sha256": "5d61d549e1ba78e8e440f16af40ad7d01dacef9d6214a36668e6e10e96ce63ca",
-        "size": 105804
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-tooltipicon-v2.0.2/tooltipicon.bl",
+        "sha256": "8a30f7b96838b66e5b3084ac2152f075f5ab4880977827b39f9a121cb9c0e3c6",
+        "size": 109335
       },
       "files": [
         "manifest.json",
@@ -2725,7 +2725,7 @@
         "uid": "5f0b0d15-6ee8-4e03-aafb-825d9ba5ca19",
         "id": "tooltipicon",
         "name": "Tooltip Icon",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "Nil256",
@@ -2744,18 +2744,18 @@
         "category": "Interface",
         "summary": "Adds a small icon to the left of each item tooltip line: damage, speed, defense, tool power, potions, prefixes and more.",
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:14Z"
     },
     {
       "uid": "7b1e9c52-3f4a-4d6e-9a18-5c2d8e0f41a7",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-topdownmode-v2.0.2/topdownmode.bl",
-        "sha256": "cbf0d829c72e8f2394e58df9a307c79bdc4266e4d88ae9902811b26347e60e43",
-        "size": 2813629
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-topdownmode-v2.0.3/topdownmode.bl",
+        "sha256": "b29253926d525959953849232fadff8044a4f0da020b28e64ef6552cfb7d4b6f",
+        "size": 2684238
       },
       "files": [
         "manifest.json",
@@ -2774,7 +2774,7 @@
         "localizedNames": {
           "pt-BR": "Top-Down Mode (teste)"
         },
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "Castorzeira",
@@ -2792,18 +2792,18 @@
           "backgroundDim": 0.4
         },
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:18Z"
     },
     {
       "uid": "2465f295-e293-4742-93fe-73d86b92c6e5",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-touhoupets-v2.0.2/touhoupets.bl",
-        "sha256": "622a283351d3c089c1d1d6deda4efc192dd9eb7d795781cf8a84906bb60d2410",
-        "size": 253354
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-touhoupets-v2.0.3/touhoupets.bl",
+        "sha256": "555c5af84e2b95efd5f49887de895cc5ea6cead6e33939c4dc2dccef78978881",
+        "size": 222917
       },
       "files": [
         "manifest.json",
@@ -2818,7 +2818,7 @@
         "uid": "2465f295-e293-4742-93fe-73d86b92c6e5",
         "id": "touhoupets",
         "name": "Touhou Pets",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "中学生",
@@ -2847,18 +2847,18 @@
           }
         ],
         "license": "GPL-3.0",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:22Z"
     },
     {
       "uid": "77b38952-98d6-4e18-a301-638d54c4bfd0",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-townnpchome-v2.0.1/townnpchome.bl",
-        "sha256": "fffb48c375f6be7149694cad10c51462471b22af2a0b7933b34129a8e3a3b1f8",
-        "size": 36390
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-townnpchome-v2.0.2/townnpchome.bl",
+        "sha256": "e98517c7b8117b841330557233425eb4135c0ceeca6514f10e136aec9bbd7e4a",
+        "size": 38019
       },
       "files": [
         "manifest.json",
@@ -2873,7 +2873,7 @@
         "uid": "77b38952-98d6-4e18-a301-638d54c4bfd0",
         "id": "townnpchome",
         "name": "TownNPC Home",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "Animatak_",
@@ -2889,18 +2889,18 @@
           "pt-BR": "Teleporta NPCs de cidade para suas casas."
         },
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:25Z"
     },
     {
       "uid": "628fa4c5-8211-4b39-a7d6-ac827426a3fd",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-umamusumevanities-v2.0.1/umamusumevanities.bl",
-        "sha256": "82399217aef0e603af50fe903ad362bf96bb783fd0d5f4a07e69ef6f13351a22",
-        "size": 245394
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-umamusumevanities-v2.0.2/umamusumevanities.bl",
+        "sha256": "c73eff41193bc51eed7e267c347c7c49134cff23960b26b6e910500dba3bf235",
+        "size": 217395
       },
       "files": [
         "manifest.json",
@@ -2915,7 +2915,7 @@
         "uid": "628fa4c5-8211-4b39-a7d6-ac827426a3fd",
         "id": "umamusumevanities",
         "name": "Umamusume Vanities — Bunny Port",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "Nyacro",
@@ -2940,18 +2940,18 @@
           }
         ],
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:28Z"
     },
     {
       "uid": "35117929-e61f-42bc-97c5-773228761b99",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-universalmap-v2.0.2/universalmap.bl",
-        "sha256": "6450dd1cc79bd4920fc7aad9a6448f20722aa72abba787b66d3c82ff811e156e",
-        "size": 54704
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-universalmap-v2.0.3/universalmap.bl",
+        "sha256": "5be19b46f4e3e91701c946facc904240ae1e5af661c1e17568cffbbb4cbf8eec",
+        "size": 55592
       },
       "files": [
         "manifest.json",
@@ -2966,7 +2966,7 @@
         "uid": "35117929-e61f-42bc-97c5-773228761b99",
         "id": "universalmap",
         "name": "Universal Map",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "Animatak_",
@@ -2989,18 +2989,18 @@
           "zh-Hans": "在多人游戏中，每位玩家探索过的地图每分钟都会与所有人共享。"
         },
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:32Z"
     },
     {
       "uid": "ed06a60f-5b26-47ab-b684-e801ff88f2aa",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-veinminer-v2.0.2/veinminer.bl",
-        "sha256": "f41e6836c5ed03e2ca48916d5ace5554adbee49369cd43c11425394fb7108536",
-        "size": 47565
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-veinminer-v2.0.3/veinminer.bl",
+        "sha256": "ba80fb4085f61698b07b4d8a57bd83a2b2be28bcaab59e4d0cdf20a11f2c147e",
+        "size": 49684
       },
       "files": [
         "manifest.json",
@@ -3014,7 +3014,7 @@
         "uid": "ed06a60f-5b26-47ab-b684-e801ff88f2aa",
         "id": "veinminer",
         "name": "Vein Miner",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "Animatak_",
@@ -3027,18 +3027,18 @@
         "category": "Utility",
         "summary": "Break one ore with your pickaxe and the whole vein comes with it. Add any block with /vein add.",
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:36Z"
     },
     {
       "uid": "f16fc5fd-5b01-42dc-bdbc-669bfda6c090",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-weaponoutlite-v2.0.2/weaponoutlite.bl",
-        "sha256": "6d5d7e4cd345b8097eecdeebf91cd106de1d2801b518e0beb246e9b0c410a3fb",
-        "size": 157804
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-weaponoutlite-v2.0.3/weaponoutlite.bl",
+        "sha256": "151885468fa413aa6144f4f56996991de2f66078cd89bdbf774f1c2c037a1916",
+        "size": 157274
       },
       "files": [
         "manifest.json",
@@ -3053,7 +3053,7 @@
         "uid": "f16fc5fd-5b01-42dc-bdbc-669bfda6c090",
         "id": "weaponoutlite",
         "name": "Weapon Out Lite",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "Flashkirby",
@@ -3072,18 +3072,18 @@
         "category": "Visual",
         "summary": "Shows the held item on your character: swords at the waist, weapons on the back, bows, books and staves in their own poses, and combat poses after attacking.",
         "license": "MIT",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:42Z"
     },
     {
       "uid": "be81ae6a-ac8a-4d23-bcd1-2bb8d056d37d",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-wmitf-v2.0.1/wmitf.bl",
-        "sha256": "a29f7adb8359d4c48deb64220f8495dccf3b2f4a28730c2ad2542c255e7bb7df",
-        "size": 1000902
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-wmitf-v2.0.2/wmitf.bl",
+        "sha256": "e94ca7faf318647d2be16ecccc69244838f1e41de16bf1eb88d25a5a1e2f730b",
+        "size": 1001861
       },
       "files": [
         "manifest.json",
@@ -3098,7 +3098,7 @@
         "uid": "be81ae6a-ac8a-4d23-bcd1-2bb8d056d37d",
         "id": "wmitf",
         "name": "Which Mod Is This From?",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "HilariousWalnut34",
@@ -3118,18 +3118,18 @@
         "category": "Utility",
         "summary": "When you look at a modded item, block or NPC, WMITF will show you the name of the mod which it came from.",
         "license": "MIT",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:53Z"
     },
     {
       "uid": "821a0c6b-ff63-437b-b3e7-da92f9eae0f8",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-wikithis-v2.0.2/wikithis.bl",
-        "sha256": "60528887cab1d3d090a4515bf0778fc69ac5cd2b3dfc632f2e5dd7f78c424abf",
-        "size": 1446927
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-wikithis-v2.0.3/wikithis.bl",
+        "sha256": "307b0a8a3f0cb174418aa3e6fe2c9e24531546454065959b00f4d06ef8a557d8",
+        "size": 1448782
       },
       "files": [
         "manifest.json",
@@ -3145,7 +3145,7 @@
         "uid": "821a0c6b-ff63-437b-b3e7-da92f9eae0f8",
         "id": "wikithis",
         "name": "Wikithis",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "BasicallyIAmFox",
@@ -3169,18 +3169,18 @@
           "heading": "#F0FOF0"
         },
         "license": "Apache-2.0",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:46Z"
     },
     {
       "uid": "3183ab40-81f1-477a-aa50-0df1dde68c58",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-wildandhorned-v2.0.1/wildandhorned.bl",
-        "sha256": "ea5ea43824ef48290d8fbfe6accbba7b9a15727cb3a26110d0fb2a6e8e3fdfaa",
-        "size": 191868
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-wildandhorned-v2.0.2/wildandhorned.bl",
+        "sha256": "7c5a4ca9d8448b387d24a9bb268d4e4e3eff8f4794987316ef89da9703bd2ff2",
+        "size": 179845
       },
       "files": [
         "manifest.json",
@@ -3195,7 +3195,7 @@
         "uid": "3183ab40-81f1-477a-aa50-0df1dde68c58",
         "id": "wildandhorned",
         "name": "Wild and Horned",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "FuzzyGolf291773",
@@ -3229,18 +3229,18 @@
           }
         ],
         "license": "GPL-3.0",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:49Z"
     },
     {
       "uid": "55e1d4c5-3dc5-4c73-acaa-52a5bf0750f5",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-worldgenpreviewer-v2.0.2/worldgenpreviewer.bl",
-        "sha256": "773c31c6a9a309de97e0698bb9bda110f8949b1e5d2d76f2801a181c7f73f103",
-        "size": 119043
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-worldgenpreviewer-v2.0.3/worldgenpreviewer.bl",
+        "sha256": "cdcb432993f0b6a0765d017f3b29711cb8cbbb2fceea7e31114c2cd9200c1902",
+        "size": 118800
       },
       "files": [
         "manifest.json",
@@ -3255,7 +3255,7 @@
         "uid": "55e1d4c5-3dc5-4c73-acaa-52a5bf0750f5",
         "id": "worldgenpreviewer",
         "name": "WorldGen Previewer",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "jopojelly",
@@ -3284,18 +3284,18 @@
           "pl-PL": "Patrz, jak generuje się twój świat: mapa na żywo wypełniana kolumna po kolumnie; wstrzymuj, pomijaj lub powtarzaj etapy albo anuluj generowanie."
         },
         "license": "No license declared",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:56Z"
     },
     {
       "uid": "67770d24-4d80-41b4-bde9-9a1840caf2c8",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-extendedzoom-v2.0.2/extendedzoom.bl",
-        "sha256": "57ad914d11fb01d946edeb5ce61f40fdcdc487fa917090b11420a288ecc6389d",
-        "size": 9652
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-extendedzoom-v2.0.3/extendedzoom.bl",
+        "sha256": "5e9dea0529e3d7ae1043ed11e1912dde4fb6161fb5c406a18fdc8271fbf3b562",
+        "size": 9229
       },
       "files": [
         "manifest.json",
@@ -3308,7 +3308,7 @@
         "uid": "67770d24-4d80-41b4-bde9-9a1840caf2c8",
         "id": "extendedzoom",
         "name": "Zoom Tweaks",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "VowTz",
@@ -3318,18 +3318,18 @@
         "category": "Itens",
         "summary": "Zoom enhancements",
         "license": "MIT",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:06Z"
     },
     {
       "uid": "fbb7eb80-3232-4079-998c-cb863e14f3dd",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-voluntaryhook-v2.0.1/voluntaryhook.bl",
-        "sha256": "2f6138cc6c5f35e7ad5e5ac21a62e6ac4d1bff3ce6fd8b5dc7ed7d16bfc560e8",
-        "size": 15049
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-voluntaryhook-v2.0.2/voluntaryhook.bl",
+        "sha256": "3de442d98a5e623c14611bcb04eefd1942167b75ed00b83f8c08748563733b73",
+        "size": 15998
       },
       "files": [
         "manifest.json",
@@ -3342,7 +3342,7 @@
         "uid": "fbb7eb80-3232-4079-998c-cb863e14f3dd",
         "id": "voluntaryhook",
         "name": "愿者上钩 (VoluntaryHook)",
-        "version": "2.0.1",
+        "version": "2.0.2",
         "authors": [
           {
             "name": "lzup333"
@@ -3354,7 +3354,7 @@
           "zh-Hans": "抛出鱼钩后数量固定 5 倍，实现多倍鱼钩。"
         },
         "license": "AGPL-3.0",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:39Z"

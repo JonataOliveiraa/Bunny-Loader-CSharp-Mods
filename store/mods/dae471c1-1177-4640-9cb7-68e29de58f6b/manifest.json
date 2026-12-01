@@ -2,7 +2,7 @@
   "uid": "dae471c1-1177-4640-9cb7-68e29de58f6b",
   "id": "consolaria",
   "name": "Consolaria Mobile",
-  "version": "2.2.6",
+  "version": "2.2.7",
   "authors": [
     {
       "name": "Consolaria Team",
@@ -46,6 +46,6 @@
     "backgroundDim": 0.3
   },
   "license": "MIT",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

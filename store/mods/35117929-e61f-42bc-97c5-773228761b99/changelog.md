@@ -1,3 +1,7 @@
+## 2.0.3
+
+The package now carries the compiled mod instead of its C# sources, so Bunny Loader loads it without compiling it on the device first.
+
 ## 2.0.1
 
 The map and connection state are read through the typed Bunny Loader API instead of by-name bindings. Shared tiles are built with MapTile.Create.

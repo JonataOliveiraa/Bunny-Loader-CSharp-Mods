@@ -2,7 +2,7 @@
   "uid": "c7257a97-0552-4aa5-bc55-95f102b0e230",
   "id": "chestpeek",
   "name": "ChestPeek",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "VowTz",
@@ -12,6 +12,6 @@
   "category": "Itens",
   "summary": "Point at any container (chest, piggy bank, safe, forge, void vault) to see what is inside.",
   "license": "GPL-3.0",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

@@ -2,7 +2,7 @@
   "uid": "3cfaa0a0-6ddf-4484-900e-6c482ef4e1c7",
   "id": "kineticgore",
   "name": "Physaria (Kinetic Gore)",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "LevitatingGT",
@@ -37,6 +37,6 @@
     }
   ],
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

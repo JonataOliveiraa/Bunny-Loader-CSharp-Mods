@@ -2,7 +2,7 @@
   "uid": "dbe76e93-a141-4b42-9bbe-13e5b6984e19",
   "id": "bosscursor",
   "name": "Boss Cursor",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "Animatak_",
@@ -15,6 +15,6 @@
   "category": "Utility",
   "summary": "Shows arrows with boss heads pointing to bosses, even off-screen.",
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

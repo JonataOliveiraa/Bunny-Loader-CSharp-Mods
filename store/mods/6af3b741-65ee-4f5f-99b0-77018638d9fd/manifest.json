@@ -2,7 +2,7 @@
   "uid": "6af3b741-65ee-4f5f-99b0-77018638d9fd",
   "id": "disablecorruptionspread",
   "name": "Begone, Evil! (Disable Evil Biome Spread)",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "Mantovani",
@@ -27,6 +27,6 @@
     }
   ],
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

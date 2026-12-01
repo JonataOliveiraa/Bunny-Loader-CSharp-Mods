@@ -2,7 +2,7 @@
   "uid": "064e2318-32a8-4c41-a625-bcc8388ced91",
   "id": "gnorpbuilder",
   "name": "Gnorp's Builder",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "authors": [
     {
       "name": "Korlex",
@@ -30,6 +30,6 @@
     "zh-Hans": "外星建筑师城镇NPC Gnorp 出售建筑球，可以在你点击的位置立即建造房屋、城堡、竞技场、电梯、晶塔、湖泊和矿车轨道。"
   },
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

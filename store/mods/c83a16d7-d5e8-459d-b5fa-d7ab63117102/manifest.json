@@ -2,7 +2,7 @@
   "uid": "c83a16d7-d5e8-459d-b5fa-d7ab63117102",
   "id": "bestiarydisplays",
   "name": "Bestiary Displays",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "authors": [
     {
       "name": "JaquavionBennet",
@@ -21,6 +21,6 @@
   "category": "Decoration",
   "summary": "Hologram Projectors that show any unlocked Bestiary creature as an animated, configurable hologram.",
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

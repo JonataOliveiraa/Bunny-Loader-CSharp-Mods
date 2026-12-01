@@ -2,7 +2,7 @@
   "uid": "67770d24-4d80-41b4-bde9-9a1840caf2c8",
   "id": "extendedzoom",
   "name": "Zoom Tweaks",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "authors": [
     {
       "name": "VowTz",
@@ -12,6 +12,6 @@
   "category": "Itens",
   "summary": "Zoom enhancements",
   "license": "MIT",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

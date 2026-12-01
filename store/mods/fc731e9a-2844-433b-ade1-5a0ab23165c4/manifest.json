@@ -2,7 +2,7 @@
   "uid": "fc731e9a-2844-433b-ade1-5a0ab23165c4",
   "id": "hellomod",
   "name": "Minishark Turbo",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "Bunny Loader",
@@ -17,6 +17,6 @@
     "pt-BR": "A Minishark vira uma metralhadora."
   },
   "license": "MIT",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

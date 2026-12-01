@@ -1,3 +1,7 @@
+## 2.0.3
+
+The package now carries the compiled mod instead of its C# sources, so Bunny Loader loads it without compiling it on the device first.
+
 ## 2.0.1
 
 ItemOverrides.json is read and written with System.Text.Json instead of a built-in parser, in the same place and format.

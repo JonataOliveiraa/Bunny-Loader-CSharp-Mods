@@ -2,7 +2,7 @@
   "uid": "f16fc5fd-5b01-42dc-bdbc-669bfda6c090",
   "id": "weaponoutlite",
   "name": "Weapon Out Lite",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "authors": [
     {
       "name": "Flashkirby",
@@ -21,6 +21,6 @@
   "category": "Visual",
   "summary": "Shows the held item on your character: swords at the waist, weapons on the back, bows, books and staves in their own poses, and combat poses after attacking.",
   "license": "MIT",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

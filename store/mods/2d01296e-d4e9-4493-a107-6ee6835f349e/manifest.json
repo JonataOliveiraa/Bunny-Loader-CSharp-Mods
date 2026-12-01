@@ -2,7 +2,7 @@
   "uid": "2d01296e-d4e9-4493-a107-6ee6835f349e",
   "id": "displaybase",
   "name": "Item Display Base",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "authors": [
     {
       "name": "Cleyera",
@@ -32,6 +32,6 @@
     }
   ],
   "license": "No license declared",
-  "updated": "2026-11-06",
+  "updated": "2026-12-01",
   "blVersion": 3
 }

@@ -1,3 +1,7 @@
+## 2.0.3
+
+The package now carries the compiled mod instead of its C# sources, so Bunny Loader loads it without compiling it on the device first.
+
 ## 2.0.1
 
 Which creatures are unlocked is read through the typed Bunny Loader API instead of a by-name binding per provider class.

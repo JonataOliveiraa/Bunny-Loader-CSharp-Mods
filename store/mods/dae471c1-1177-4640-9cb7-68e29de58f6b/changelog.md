@@ -1,3 +1,7 @@
+## 2.2.7
+
+The Tonbogiri is visible again while it is used: it is drawn in the held projectile layer, because on Terraria 1.4.5 a hidden projectile is not drawn at all. The Shadowbound Exoskeleton's rocket jump answers the game's own double tap, so it works on the phone, where tapping up twice never started the timer the old check read. Turkor's head no longer turns black in daylight: its fade-in went below zero transparency, which the phone draws as black under strong light. Turkor's body keeps its transparency between 0 and 255 while it teleports.
+
 ## 2.2.5
 
 Lighter on the phone. Stunned no longer makes every NPC, vanilla ones included, enter C# three times per update: the stun is read from the NPC's buffs in its AI hook, and the buff's NPC update, the reset and the empty frame hook are gone. Removed hooks that did nothing: the body glowmask of the Titan Mail, which colored a glowmask the armor does not have, an empty world update, and empty kite and McMoneypants AI hooks. The Titan set bonus text is built once per language instead of on every update, the Titan glowmasks find their slots without a lookup by name, and Rainbow Rain picks its drop position only when a piece drops.
