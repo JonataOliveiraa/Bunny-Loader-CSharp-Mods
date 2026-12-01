@@ -1643,6 +1643,50 @@
       "publishedAt": "2026-11-30T22:27:18Z"
     },
     {
+      "uid": "5f2b4b68-210f-4d8a-ac8c-0b6028897cb0",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MinionHp-v1.0.0/MinionHp.bl",
+        "sha256": "2e003391a2f69adc6cfd963d1b2fedf09437d350171a10164cb02a357f9a1fc7",
+        "size": 14361
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "license.md"
+      ],
+      "manifest": {
+        "uid": "5f2b4b68-210f-4d8a-ac8c-0b6028897cb0",
+        "id": "MinionHp",
+        "name": "MeatShield",
+        "localizedSummaries": {
+          "en-US": "Your minions will shield you!"
+        },
+        "version": "1.0.0",
+        "authors": [
+          {
+            "name": "You",
+            "role": "Author",
+            "color": "#E8C170"
+          }
+        ],
+        "category": "Itens",
+        "summary": "Your minions will shield you!",
+        "license": "MIT",
+        "updated": "2026-11-29",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": [],
+        "links": []
+      },
+      "publishedAt": "2026-12-01T15:41:50Z"
+    },
+    {
       "uid": "7c1e9b52-3f0a-4d8e-9a64-5b2d8c6e1f47",
       "version": "2.1.0",
       "download": {

@@ -1,0 +1,27 @@
+{
+  "uid": "5f2b4b68-210f-4d8a-ac8c-0b6028897cb0",
+  "id": "MinionHp",
+  "name": "MeatShield",
+  "localizedSummaries": {
+    "en-US": "Your minions will shield you!"
+  },
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "You",
+      "role": "Author",
+      "color": "#E8C170"
+    }
+  ],
+  "category": "Itens",
+  "summary": "Your minions will shield you!",
+  "license": "MIT",
+  "updated": "2026-11-29",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": [],
+  "links": []
+}
