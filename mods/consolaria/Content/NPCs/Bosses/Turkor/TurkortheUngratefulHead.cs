@@ -181,7 +181,7 @@ namespace Consolaria.Content.NPCs.Bosses.Turkor {
                 NPC.HitEffect(0, 10.0);
                 NPC.active = false;
             }
-            if (NPC.alpha >= 0) NPC.alpha -= 15;
+            if (NPC.alpha > 0) NPC.alpha = Math.Max(NPC.alpha - 15, 0);
 
             timer++;
             if (Main.player[NPC.target].dead) {

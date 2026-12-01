@@ -101,20 +101,13 @@ namespace Consolaria.Content.Items.Accessories {
             rocketJumped = true;
         }
 
-        public override void SetControls() {
-            for (int i = 0; i < 4; i++) {
-                bool JustPressed = false;
-                switch (i) {
-                    case 0:
-                        JustPressed = (Player.controlDown && Player.releaseDown);
-                        break;
-                    case 1:
-                        JustPressed = (Player.controlUp && Player.releaseUp);
-                        break;
-                }
-                if (JustPressed && Player.doubleTapCardinalTimer[i] > 0 && JustPressed && Player.doubleTapCardinalTimer[i] < 15)
-                    KeyDoubleTap(i);
-            }
+        public override void Load()
+            => On_Player.KeyDoubleTap += OnKeyDoubleTap;
+
+        private static void OnKeyDoubleTap(On_Player.orig_KeyDoubleTap orig, Player self, int keyDir) {
+            orig(self, keyDir);
+            if (self.whoAmI == Main.myPlayer)
+                self.GetModPlayer<RocketJumpPlayer>().KeyDoubleTap(keyDir);
         }
 
         private void KeyDoubleTap(int keyDir) {

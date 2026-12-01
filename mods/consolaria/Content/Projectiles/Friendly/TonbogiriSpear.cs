@@ -25,7 +25,7 @@ namespace Consolaria.Content.Projectiles.Friendly {
             Projectile.penetrate = -1;
 
             Projectile.friendly = true;
-            Projectile.hide = true;
+            Projectile.drawLayer = ProjectileDrawLayerID.HeldProj;
 
             Projectile.tileCollide = false;
             Projectile.ownerHitCheck = true;

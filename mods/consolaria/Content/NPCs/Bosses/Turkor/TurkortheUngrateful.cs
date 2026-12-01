@@ -432,7 +432,7 @@ namespace Consolaria.Content.NPCs.Bosses.Turkor {
                         NPC.netUpdate = true;
                     }
                     if (timer2 >= (jumpTimer + 20) && !teleport) {
-                        if (NPC.alpha <= 255) NPC.alpha += 5;
+                        if (NPC.alpha < 255) NPC.alpha = Math.Min(NPC.alpha + 5, 255);
                         else {
                             NPC.velocity.Y = 0;
                             teleport = true;
@@ -445,7 +445,7 @@ namespace Consolaria.Content.NPCs.Bosses.Turkor {
                             NPC.position.Y = Main.player[NPC.target].Center.Y - 800;
                             NPC.netUpdate = true;
                         }
-                        NPC.alpha -= 8;
+                        NPC.alpha = Math.Max(NPC.alpha - 8, 0);
 
                         NPC.velocity.Y = 26;
                         if (Main.player[NPC.target].position.Y <= NPC.position.Y) {
