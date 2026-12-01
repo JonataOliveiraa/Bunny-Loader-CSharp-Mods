@@ -3,14 +3,15 @@
   "mods": [
     {
       "uid": "8d0280c2-dbf5-4c66-a2fb-a1e5708dfa7d",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-AcessoriosEmTodoLugar-v1.2.0/AcessoriosEmTodoLugar.bl",
-        "sha256": "646765608c69557da4b774ce755477b616701a801e84ed3054a2c5440caf018f",
-        "size": 86913
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-AcessoriosEmTodoLugar-v1.2.1/AcessoriosEmTodoLugar.bl",
+        "sha256": "9737ff4d4773c405cb73f6335faea96509c4d89053dd62f5e42823b640aaf7b6",
+        "size": 88359
       },
       "files": [
         "manifest.json",
+        "icon.png",
         "description.md",
         "changelog.md",
         "authors/sacola.png"
@@ -19,7 +20,7 @@
         "uid": "8d0280c2-dbf5-4c66-a2fb-a1e5708dfa7d",
         "id": "AcessoriosEmTodoLugar",
         "name": "Acessórios em Todo Lugar",
-        "version": "1.2.0",
+        "version": "1.2.1",
         "authors": [
           {
             "name": "Sacola [ King of Kings ]",
