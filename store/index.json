@@ -1644,11 +1644,11 @@
     },
     {
       "uid": "5f2b4b68-210f-4d8a-ac8c-0b6028897cb0",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MinionHp-v1.0.0/MinionHp.bl",
-        "sha256": "2e003391a2f69adc6cfd963d1b2fedf09437d350171a10164cb02a357f9a1fc7",
-        "size": 14361
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MinionHp-v1.0.1/MinionHp.bl",
+        "sha256": "aa87fbde26952a86755dd9bdcaad32a66d60cb90a4a898be5645ae34374ebf9e",
+        "size": 14400
       },
       "files": [
         "manifest.json",
@@ -1664,10 +1664,10 @@
         "localizedSummaries": {
           "en-US": "Your minions will shield you!"
         },
-        "version": "1.0.0",
+        "version": "1.0.1",
         "authors": [
           {
-            "name": "You",
+            "name": "Bloa",
             "role": "Author",
             "color": "#E8C170"
           }

@@ -5,10 +5,10 @@
   "localizedSummaries": {
     "en-US": "Your minions will shield you!"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "authors": [
     {
-      "name": "You",
+      "name": "Bloa",
       "role": "Author",
       "color": "#E8C170"
     }
