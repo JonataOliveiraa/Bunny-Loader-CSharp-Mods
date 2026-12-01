@@ -18,9 +18,12 @@ The app reads everything anonymously from `main`:
     Releases              one per version, tag mod-<id>-v<version>, with <id>.bl
 
 The `.bl` is the format 3 zip, packed from the port's files as committed: the
-manifest, the C# sources, Assets/, Common/, Content/, Localization/, the
-showcase files and the license. No bin/, obj/, .csproj or port.json. The
-player's Bunny Loader compiles the sources, as it did when the ports were tested.
+manifest, <id>.dll, Assets/, Common/, Content/, Localization/, the showcase
+files and the license. No .cs, bin/, obj/, .csproj or port.json. The .dll is
+built from the committed sources by the app's own compiler, against the API of
+the APK in lib/ (tools/extract_api.py): the same .dll the phone would build, so
+players do not compile anything. A ready package that brings sources and no
+<id>.dll is compiled the same way.
 
 Only publishing needs a token: a fine-grained token with "Contents: Read and
 write" on this repository only, in BL_GITHUB_TOKEN or in `_token.txt` at the
@@ -40,6 +43,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -59,6 +63,9 @@ ROOT = Path(__file__).resolve().parents[1]
 STORE = ROOT / "store"
 BUILD = ROOT / "build"
 TOKEN_FILE = ROOT / "_token.txt"
+LIB = ROOT / "lib"
+COMPILER_PROJECT = ROOT / "tools" / "csbuild" / "csbuild.csproj"
+COMPILER = ROOT / "tools" / "csbuild" / "bin" / "csbuild.dll"
 
 FORMAT = 1
 BL_VERSION = 3
@@ -89,7 +96,9 @@ FIXED_TIME = (2020, 1, 1, 0, 0, 0)
 MAX_INDEX = 8 << 20
 MAX_SMALL_JSON = 1 << 20
 MAX_SHOWCASE_FILE = 4 << 20
-MAX_PACKAGE = 200 << 20
+MAX_PACKAGE = 512 << 20
+# Bunny Loader 0.5.14 and older refuse a download over 200 MB.
+OLD_APP_MAX_PACKAGE = 200 << 20
 
 
 class Fail(Exception):
@@ -279,7 +288,9 @@ class Port:
         self.sha256 = hashlib.sha256(self.data).hexdigest()
         self.size = len(self.data)
         if self.size > MAX_PACKAGE:
-            raise Fail(f"mods/{folder}: the package has {self.size} bytes; the app's limit is 200 MB")
+            raise Fail(f"mods/{folder}: the package has {self.size} bytes; the app's limit is 512 MB")
+        if self.size > OLD_APP_MAX_PACKAGE:
+            print(f"  warning: mods/{folder} is over 200 MB; Bunny Loader 0.5.14 and older cannot download it")
 
     @property
     def tag(self) -> str:
@@ -324,18 +335,61 @@ class Port:
         return out
 
 
-def build(folder: str) -> None:
-    """Compiles the port against lib/BunnyLoader.dll: a port that does not build is not published."""
-    if not (ROOT / "lib" / "BunnyLoader.dll").is_file():
-        raise Fail("no lib/BunnyLoader.dll; see lib/README.md")
-    projects = sorted((ROOT / "mods" / folder).glob("*.csproj"))
-    if len(projects) != 1:
-        raise Fail(f"mods/{folder}: expected one .csproj, found {len(projects)}")
-    r = subprocess.run(["dotnet", "build", str(projects[0]), "-c", "Release", "-nologo", "-v", "q"],
-                       cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
-    if r.returncode != 0:
-        raise Fail(f"mods/{folder} does not build:\n{(r.stdout + r.stderr).strip()[-2000:]}")
-    print("  build OK")
+_compiler_built = False
+
+
+def compiler() -> Path:
+    """tools/csbuild, which runs the app's compiler from lib/compiler/."""
+    global _compiler_built
+    if not (LIB / "refs" / "references.txt").is_file() or not (LIB / "compiler").is_dir():
+        raise Fail("no lib/refs/ or lib/compiler/; run tools/extract_api.py on the app's APK (see lib/README.md)")
+    if not _compiler_built:
+        r = subprocess.run(["dotnet", "build", str(COMPILER_PROJECT), "-c", "Release", "-nologo", "-v", "q"],
+                           cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if r.returncode != 0:
+            raise Fail(f"tools/csbuild does not build:\n{(r.stdout + r.stderr).strip()[-2000:]}")
+        _compiler_built = True
+    return COMPILER
+
+
+def compile_sources(files: dict[str, bytes], mod_id: str, name: str) -> bytes:
+    """<id>.dll as the app builds it from these sources."""
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        for rel, data in files.items():
+            if not packaged(rel):
+                continue
+            target = root / rel
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(data)
+
+        r = subprocess.run(["dotnet", str(compiler()), str(root / f"{mod_id}.cs"), str(LIB / "refs"), "--force"],
+                           cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        lines = r.stdout.splitlines()
+        if r.returncode != 0:
+            errors = [line[len("error "):] for line in lines if line.startswith("error ")]
+            detail = "\n  ".join(errors) if errors else (r.stdout + r.stderr).strip()[-2000:]
+            raise Fail(f"{name} does not compile with the app's compiler:\n  {detail}")
+
+        stats = next((line.split() for line in lines if line.startswith("stats ")), None)
+        if stats and len(stats) == 4:
+            print(f"  compiled: {stats[2]} files, {stats[3]} lines")
+        return (root / "bin" / f"{mod_id}.dll").read_bytes()
+
+
+def compiled(files: dict[str, bytes], name: str, compile_dll=compile_sources) -> dict[str, bytes]:
+    """The files as players get them: <id>.dll in place of the .cs files."""
+    try:
+        mod_id = str(json.loads(files["manifest.json"].decode("utf-8-sig")).get("id", ""))
+    except (KeyError, ValueError, AttributeError):
+        return files
+    if f"{mod_id}.cs" not in files or f"{mod_id}.dll" in files:
+        return files
+
+    dll = compile_dll(files, mod_id, name)
+    kept = {rel: data for rel, data in files.items() if not rel.lower().endswith(".cs")}
+    kept[f"{mod_id}.dll"] = dll
+    return kept
 
 
 def check_licenses() -> None:
@@ -534,14 +588,13 @@ def publish(folders: list[str], dry: bool, packages: list[Path] = ()) -> None:
             raise Fail(f"no mods/{folder}/")
         print(f"mods/{folder}")
         check_port_pushed(folder, dry)
-        port = Port(folder, committed_files(f"mods/{folder}"))
-        build(folder)
+        port = Port(folder, compiled(committed_files(f"mods/{folder}"), f"mods/{folder}"))
         print(f"  {port.name} v{port.version} ({port.uid})")
         print(f"  {port.asset}: {port.size} bytes, sha256 {port.sha256}")
         ports.append(port)
     for path in packages:
         print(path.name)
-        port = Port(path.name, package_files(path), from_sources=False)
+        port = Port(path.name, compiled(package_files(path), path.name), from_sources=False)
         print(f"  {port.name} v{port.version} ({port.uid})")
         print(f"  {port.asset}: {port.size} bytes, sha256 {port.sha256}")
         ports.append(port)

@@ -113,5 +113,31 @@ class IndexTests(unittest.TestCase):
         self.assertEqual(["Alpha", "zeta"], [m["manifest"]["name"] for m in saved["mods"]])
 
 
+class CompiledTests(unittest.TestCase):
+    def test_the_sources_become_the_dll(self):
+        calls = []
+
+        def fake(given, mod_id, name):
+            calls.append((mod_id, name))
+            self.assertIn("Common/Thing.cs", given)
+            return b"MZ"
+
+        out = publish.compiled(files(), "mods/hellomod", fake)
+        self.assertEqual([("hellomod", "mods/hellomod")], calls)
+        self.assertEqual(b"MZ", out["hellomod.dll"])
+        self.assertEqual([], [name for name in out if name.endswith(".cs")])
+        self.assertIn("Assets/shot.png", out)
+
+        with zipfile.ZipFile(io.BytesIO(publish.Port("hellomod", out).data)) as z:
+            names = z.namelist()
+        self.assertIn("hellomod.dll", names)
+        self.assertNotIn("hellomod.cs", names)
+        self.assertNotIn("Common/Thing.cs", names)
+
+    def test_a_package_with_its_dll_is_not_compiled(self):
+        ready = files() | {"hellomod.dll": b"MZ"}
+        self.assertIs(ready, publish.compiled(ready, "Mod.bl", lambda *_: self.fail("compiled")))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -50,8 +50,8 @@ dotnet build mods/MyMod/MyMod.csproj -c Release
 python tools/check_licenses.py
 ```
 
-Publish the `.cs` sources: the player's Bunny Loader compiles the package, and no
-`.dll` enters Git.
+Commit the `.cs` sources and no `.dll`. `publish.py` compiles them with the app's own
+compiler and the package carries only `<id>.dll`, so players do not compile anything.
 
 ## 5. Publish
 

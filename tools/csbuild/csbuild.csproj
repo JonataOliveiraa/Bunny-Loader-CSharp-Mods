@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <OutDir>$(MSBuildThisFileDirectory)bin/</OutDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Remove="BunnyLoader" />
+    <Reference Include="BunnyLoader.Compiler" HintPath="$(MSBuildThisFileDirectory)../../lib/compiler/BunnyLoader.Compiler.dll" />
+    <Reference Include="Microsoft.CodeAnalysis" HintPath="$(MSBuildThisFileDirectory)../../lib/compiler/Microsoft.CodeAnalysis.dll" />
+    <Reference Include="Microsoft.CodeAnalysis.CSharp" HintPath="$(MSBuildThisFileDirectory)../../lib/compiler/Microsoft.CodeAnalysis.CSharp.dll" />
+  </ItemGroup>
+
+</Project>

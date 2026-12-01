@@ -71,9 +71,11 @@ Nothing in `store/` is edited by hand except `featured.json`.
 | `store/mods/<uid>/` | `tools/publish.py` | Each mod's page: icon, banner, description, authors |
 | Release `mod-<id>-v<version>` | `tools/publish.py` | The `<id>.bl` package |
 
-The `.bl` is a zip of the port as committed: the manifest, the C# sources, `Assets/`,
-`Common/`, `Content/`, `Localization/`, the page files and the license. It has no
-`bin/`, `obj/`, `.csproj` or `port.json`, and the player's Bunny Loader compiles it.
+The `.bl` is a zip of the port as committed, with the sources already compiled: the
+manifest, `<id>.dll`, `Assets/`, `Common/`, `Content/`, `Localization/`, the page files
+and the license. It has no `.cs`, `bin/`, `obj/`, `.csproj` or `port.json`.
+`publish.py` builds `<id>.dll` with the app's own compiler, taken from the APK in `lib/`,
+so it is the same `.dll` the phone would build and the player compiles nothing.
 
 ```bash
 python tools/publish.py hellomod --dry-run
