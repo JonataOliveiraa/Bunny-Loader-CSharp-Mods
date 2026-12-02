@@ -2896,11 +2896,11 @@
     },
     {
       "uid": "628fa4c5-8211-4b39-a7d6-ac827426a3fd",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-umamusumevanities-v2.0.2/umamusumevanities.bl",
-        "sha256": "c73eff41193bc51eed7e267c347c7c49134cff23960b26b6e910500dba3bf235",
-        "size": 217395
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-umamusumevanities-v2.0.3/umamusumevanities.bl",
+        "sha256": "0dfb3aa4713ba70410b1b23cb8b825a0f29203b89f9c897ed4bd5c0d39565813",
+        "size": 217415
       },
       "files": [
         "manifest.json",
@@ -2915,7 +2915,7 @@
         "uid": "628fa4c5-8211-4b39-a7d6-ac827426a3fd",
         "id": "umamusumevanities",
         "name": "Umamusume Vanities — Bunny Port",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "Nyacro",
@@ -2929,7 +2929,7 @@
           }
         ],
         "category": "Items",
-        "summary": "Free, non-commercial fan port. Original mod: Nyacro; characters: Cygames; JavaScript port: Mantovani; C# port: Potato.",
+        "summary": "Free, non-commercial fan port. Original mod: Nyacro; characters: Cygames; JavaScript port: Mantovani.",
         "localizedSummaries": {
           "pt-BR": "Port gratuito e sem fins comerciais. Mod original: Nyacro; personagens: Cygames; port Android: Mantovani."
         },
