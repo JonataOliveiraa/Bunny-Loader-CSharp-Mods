@@ -3156,6 +3156,52 @@
       "publishedAt": "2026-11-16T09:00:32Z"
     },
     {
+      "uid": "04fd11b2-d483-46f1-b47c-258a38c2dc7e",
+      "version": "1.0.8",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-VanillaBossesRemade-v1.0.8/VanillaBossesRemade.bl",
+        "sha256": "8613696453fab45ca8cdf7bbb00704a88f25731e816c2895c833a0ccb9bc64ce",
+        "size": 895283
+      },
+      "files": [
+        "manifest.json",
+        "icon.png"
+      ],
+      "manifest": {
+        "uid": "04fd11b2-d483-46f1-b47c-258a38c2dc7e",
+        "id": "VanillaBossesRemade",
+        "name": "Vanilla Bosses Remade",
+        "version": "1.0.8",
+        "authors": [
+          {
+            "name": "Core",
+            "role": "Original mod: code, design"
+          },
+          {
+            "name": "dust120",
+            "role": "Mobile port (Bunny Loader)"
+          }
+        ],
+        "category": "Jogabilidade",
+        "summary": "Overhauls almost every vanilla boss with new attacks, phases and master mode changes.",
+        "license": "All rights reserved (ported with permission)",
+        "updated": "2026-12-02",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": [],
+        "links": [
+          {
+            "title": "Original mod (Steam Workshop)",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2864891861"
+          }
+        ]
+      },
+      "publishedAt": "2026-12-02T19:10:04Z"
+    },
+    {
       "uid": "ed06a60f-5b26-47ab-b684-e801ff88f2aa",
       "version": "2.0.3",
       "download": {

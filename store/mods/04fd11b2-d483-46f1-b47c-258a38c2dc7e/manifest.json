@@ -1,0 +1,32 @@
+{
+  "uid": "04fd11b2-d483-46f1-b47c-258a38c2dc7e",
+  "id": "VanillaBossesRemade",
+  "name": "Vanilla Bosses Remade",
+  "version": "1.0.8",
+  "authors": [
+    {
+      "name": "Core",
+      "role": "Original mod: code, design"
+    },
+    {
+      "name": "dust120",
+      "role": "Mobile port (Bunny Loader)"
+    }
+  ],
+  "category": "Jogabilidade",
+  "summary": "Overhauls almost every vanilla boss with new attacks, phases and master mode changes.",
+  "license": "All rights reserved (ported with permission)",
+  "updated": "2026-12-02",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": [],
+  "links": [
+    {
+      "title": "Original mod (Steam Workshop)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2864891861"
+    }
+  ]
+}
