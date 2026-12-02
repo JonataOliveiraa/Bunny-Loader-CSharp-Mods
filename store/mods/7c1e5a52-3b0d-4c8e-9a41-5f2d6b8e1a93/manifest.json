@@ -2,7 +2,7 @@
   "uid": "7c1e5a52-3b0d-4c8e-9a41-5f2d6b8e1a93",
   "id": "spawncharm",
   "name": "SpawnCharm",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "authors": [
     {
       "name": "amogus",
@@ -14,7 +14,7 @@
   "category": "Cheat",
   "summary": "Bùa chế được ngay đầu game: tăng tốc độ spawn quái từ 1x đến 100x (chỉnh trong Mod Configuration).",
   "license": "MIT",
-  "updated": "2026-11-02",
+  "updated": "2026-12-01",
   "blVersion": 3,
   "gameVersion": [
     301720,

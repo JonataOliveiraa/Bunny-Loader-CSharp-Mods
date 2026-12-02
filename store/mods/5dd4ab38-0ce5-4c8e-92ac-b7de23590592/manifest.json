@@ -2,7 +2,7 @@
   "uid": "5dd4ab38-0ce5-4c8e-92ac-b7de23590592",
   "id": "MotionBlur",
   "name": "Motion Blur",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "authors": [
     {
       "name": "amogus",
@@ -14,7 +14,7 @@
   "category": "Visual",
   "summary": "Motion blur: moving things leave a soft fading trail, adjustable in Mod Configuration.",
   "license": "MIT",
-  "updated": "2026-11-11",
+  "updated": "2026-12-01",
   "blVersion": 3,
   "gameVersion": [
     301720,

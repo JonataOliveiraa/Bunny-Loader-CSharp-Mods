@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.1.1
+- The package now carries the compiled mod instead of its C# sources, so Bunny Loader loads it without compiling it on the device first.
+
 ## 2.1.0
 - amogus's own C# version replaces the catalog port (2.0.2), with the features of 1.6.0.
 

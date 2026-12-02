@@ -2,7 +2,7 @@
   "uid": "68f89233-c56e-422f-973b-46409bf339b6",
   "id": "EmojiBoard",
   "name": "Emoji Board",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "authors": [{ "name": "amogus","role":"Dev","color":"#FFFFFF","avatar":"amogus.png" }],
   "category": "Utilities",
   "summary": "Upload PNG images (max 256x256) to the server as emojis above players' heads. Shared emojis are saved in the world file.",

@@ -2,10 +2,10 @@
   "uid": "ff3c9951-6fe1-4219-96bf-ddb85446a749",
   "id": "MountAndJourneyFM",
   "name": "Mount and Journey FM",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "category": "Mounts",
   "summary": "Explore the game with new mounts.",
-  "updated": "2026-11-20",
+  "updated": "2026-12-01",
   "blVersion": 3,
   "gameVersion": [
     301720,

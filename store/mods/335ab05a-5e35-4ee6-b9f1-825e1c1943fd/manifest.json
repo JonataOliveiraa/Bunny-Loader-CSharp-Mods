@@ -5,7 +5,7 @@
   "localizedSummaries": {
     "en-US": "Adds Flandre Scarlet, a flying boss with 3495495 health that hovers 15 blocks above the player, moves freely while shooting, and fires dense rings of cyan bullets in front of a red magic circle."
   },
-  "version": "1.13.5",
+  "version": "1.13.6",
   "authors": [
     {
       "name": "MaryWortley",
@@ -16,7 +16,7 @@
   "category": "Itens",
   "summary": "Adiciona Flandre Scarlet, um chefe voador com 3495495 de vida que fica 15 blocos acima do jogador, se move livremente enquanto atira e dispara anéis densos de projéteis ciano.",
   "license": "MIT",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "blVersion": 3,
   "gameVersion": [
     301720,

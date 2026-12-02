@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.1
+
+### Changed
+- The package now carries the compiled mod instead of its C# sources, so Bunny Loader loads it without compiling it on the device first.
+
 ## v1.0.0
 
 ### Added

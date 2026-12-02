@@ -3,11 +3,11 @@
   "mods": [
     {
       "uid": "8d0280c2-dbf5-4c66-a2fb-a1e5708dfa7d",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-AcessoriosEmTodoLugar-v1.2.1/AcessoriosEmTodoLugar.bl",
-        "sha256": "9737ff4d4773c405cb73f6335faea96509c4d89053dd62f5e42823b640aaf7b6",
-        "size": 88359
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-AcessoriosEmTodoLugar-v1.2.2/AcessoriosEmTodoLugar.bl",
+        "sha256": "17e473a3c255233d56c523937bc94b4987e1ff5c73cbb3357a396bf52e540a70",
+        "size": 87822
       },
       "files": [
         "manifest.json",
@@ -20,7 +20,7 @@
         "uid": "8d0280c2-dbf5-4c66-a2fb-a1e5708dfa7d",
         "id": "AcessoriosEmTodoLugar",
         "name": "Acessórios em Todo Lugar",
-        "version": "1.2.1",
+        "version": "1.2.2",
         "authors": [
           {
             "name": "Sacola [ King of Kings ]",
@@ -30,7 +30,7 @@
         ],
         "category": "Jogabilidade",
         "summary": "Acessórios e poções no inventário, Porquinho, Cofre, Forja do Defensor e Cofre do Vazio também dão o efeito, sem equipar nem beber.",
-        "updated": "2026-11-07",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -43,11 +43,11 @@
     },
     {
       "uid": "7d2e5b90-3a14-4c8f-9e61-b5a0c4d7f213",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-aimbotmod-v1.1.4/aimbotmod.bl",
-        "sha256": "9a1f950d9fdd9f908b7dd98c94035a7be946a7d3dd6779e799a6bfa505fafe8c",
-        "size": 110707
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-aimbotmod-v1.1.5/aimbotmod.bl",
+        "sha256": "e8f6222f19889956dab4d5a412fea63d042ed41d08e072785910005eb7e8cc8d",
+        "size": 112485
       },
       "files": [
         "manifest.json",
@@ -60,7 +60,7 @@
         "uid": "7d2e5b90-3a14-4c8f-9e61-b5a0c4d7f213",
         "id": "aimbotmod",
         "name": "Aimbot",
-        "version": "1.1.4",
+        "version": "1.1.5",
         "authors": [
           {
             "name": "Rayan",
@@ -72,7 +72,7 @@
         "summary": "A touch-button toggle that redirects eligible friendly projectiles once toward the nearest valid enemy.",
         "description": "Aimbot for Terraria Mobile using Bunny Loader 3. Tap the in-game touch button to toggle aiming ON or OFF.",
         "license": "MIT",
-        "updated": "2026-11-30",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -85,11 +85,11 @@
     },
     {
       "uid": "66fe0c38-fc1d-4bbb-8e08-0d849c25ce91",
-      "version": "0.4.8",
+      "version": "0.4.9",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-alchemistnpc-v0.4.8/alchemistnpc.bl",
-        "sha256": "09095958b7a30eb6bd06e61e3318d44c2e9f3a844b66030d14a2f7ca5c7801ac",
-        "size": 117314
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-alchemistnpc-v0.4.9/alchemistnpc.bl",
+        "sha256": "c46e901f8e93bee35f8b28d8922168bafadbf4e3ff87e30f3e1a7fd3f02d3be6",
+        "size": 113906
       },
       "files": [
         "manifest.json",
@@ -100,7 +100,7 @@
         "uid": "66fe0c38-fc1d-4bbb-8e08-0d849c25ce91",
         "id": "alchemistnpc",
         "name": "AlchemistNPC Lite (8 NPC)",
-        "version": "0.4.8",
+        "version": "0.4.9",
         "authors": [
           {
             "name": "Gregg/VVV101",
@@ -116,7 +116,7 @@
         "category": "Gameplay",
         "summary": "Eight town NPCs with vanilla shops: Alchemist, Brewer, Jeweler, Young Brewer, Operator, Architect, Musician and Tinkerer. Combination potions, biome teleport potions and Paper Tubes included.",
         "license": "Personal use",
-        "updated": "2026-11-30",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "dependencies": []
       },
@@ -124,11 +124,11 @@
     },
     {
       "uid": "6062287e-8090-4a62-b5b1-a825c40f41a7",
-      "version": "1.5.5.0",
+      "version": "1.5.5.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ArcheryOverhaul-v1.5.5.0/ArcheryOverhaul.bl",
-        "sha256": "c349892af241a63ae14579a1812e8603529f6617fa545de6712e4ba87f267104",
-        "size": 706921
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ArcheryOverhaul-v1.5.5.1/ArcheryOverhaul.bl",
+        "sha256": "30ae5462d1f92deddcbd71b96cff270f09209bb156390ff6e9225d93c42af1ac",
+        "size": 429232
       },
       "files": [
         "manifest.json",
@@ -145,7 +145,7 @@
         "localizedSummaries": {
           "en-US": "Archery Overhaul for Bunny Loader: 50+ bows, 25 arrows, crossbows, quivers that show on your back, arrow bags, grenades, armor, an Archer NPC, crit shockwaves, arrow gores and a full set of config options."
         },
-        "version": "1.5.5.0",
+        "version": "1.5.5.1",
         "authors": [
           {
             "name": "likethescarletnight",
@@ -188,7 +188,7 @@
         "category": "Itens",
         "summary": "Archery Overhaul for Bunny Loader: 50+ bows, 25 arrows, crossbows, quivers that show on your back, arrow bags, grenades, armor, an Archer NPC, crit shockwaves, arrow gores and a full set of config options.",
         "license": "All rights reserved (Riptide and team)",
-        "updated": "2026-11-06",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -442,11 +442,11 @@
     },
     {
       "uid": "483674b3-7e9f-4388-8134-137b249a16c0",
-      "version": "2.1.3",
+      "version": "2.1.4",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-CapriUI-v2.1.3/CapriUI.bl",
-        "sha256": "07032b97395c2258c44994075480e4611e54e20cb2c6b598246b2464b4ff2934",
-        "size": 73383924
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-CapriUI-v2.1.4/CapriUI.bl",
+        "sha256": "8bf2541a36c2f02d84fc7039234178edf0699f76e0c74026209e33b34664f889",
+        "size": 73380153
       },
       "files": [
         "manifest.json",
@@ -456,7 +456,7 @@
         "uid": "483674b3-7e9f-4388-8134-137b249a16c0",
         "id": "CapriUI",
         "name": "CapriCyberpunk",
-        "version": "2.1.3",
+        "version": "2.1.4",
         "authors": [
           {
             "name": "Mary",
@@ -467,7 +467,7 @@
         "summary": "Capri appears as your best friend when the CapriUSB is equipped.",
         "icon": "icon.png",
         "license": "All rights reserved",
-        "updated": "2026-11-19",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -778,11 +778,11 @@
     },
     {
       "uid": "68f89233-c56e-422f-973b-46409bf339b6",
-      "version": "2.2.1",
+      "version": "2.2.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-EmojiBoard-v2.2.1/EmojiBoard.bl",
-        "sha256": "08fa0179a27a201f2a6f4041f1d78d288101b90051bdb8dcda9a2e7397273a25",
-        "size": 274156
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-EmojiBoard-v2.2.2/EmojiBoard.bl",
+        "sha256": "c609f36b76b2e1d18ecac98a5609276a54403941fd06c3f3119b701356ea9bc9",
+        "size": 273882
       },
       "files": [
         "manifest.json",
@@ -796,7 +796,7 @@
         "uid": "68f89233-c56e-422f-973b-46409bf339b6",
         "id": "EmojiBoard",
         "name": "Emoji Board",
-        "version": "2.2.1",
+        "version": "2.2.2",
         "authors": [
           {
             "name": "amogus",
@@ -814,11 +814,11 @@
     },
     {
       "uid": "5e8a2c41-7d1b-4f93-a0c6-2b9e4d7f1a38",
-      "version": "1.3.8.5",
+      "version": "1.3.8.6",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ExpandedTerraria-v1.3.8.5/ExpandedTerraria.bl",
-        "sha256": "b62adc8741d054ddd68b3d1bcd33bf7ee8ce3aba4cecafec331d7aba07cfc72d",
-        "size": 17844016
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ExpandedTerraria-v1.3.8.6/ExpandedTerraria.bl",
+        "sha256": "68ac6622ba5a0ddbefaff709c1b69168ba0349198466c789a3ec6a3048bd46af",
+        "size": 15275394
       },
       "files": [
         "manifest.json",
@@ -834,7 +834,7 @@
         "localizedSummaries": {
           "en-US": "Bunny Loader port of Expanded Terraria: 1600+ new items, weapons, armor, accessories, enemies and the Abyssal world mode."
         },
-        "version": "1.3.8.5",
+        "version": "1.3.8.6",
         "authors": [
           {
             "name": "mvti",
@@ -856,7 +856,7 @@
         "category": "Itens",
         "summary": "Bunny Loader port of Expanded Terraria: new items, weapons, armor, accessories, enemies and Abyssal worlds.",
         "license": "All rights reserved. Port made with the permission of the original author.",
-        "updated": "2026-11-10",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -878,11 +878,11 @@
     },
     {
       "uid": "e84b0513-93cc-428a-9be0-1f062a50bb8a",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ExtraAccessorySlots-v1.2.0/ExtraAccessorySlots.bl",
-        "sha256": "2c45f6143d0557376007db72ac724112652eebe589c69d9cdd2bfae2af6c363a",
-        "size": 126193
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ExtraAccessorySlots-v1.2.1/ExtraAccessorySlots.bl",
+        "sha256": "ed3f0e14c50ae149a60bef9ead2f0dc8939654b96cc6167db5e039d57dd6163b",
+        "size": 126925
       },
       "files": [
         "manifest.json",
@@ -896,7 +896,7 @@
         "uid": "e84b0513-93cc-428a-9be0-1f062a50bb8a",
         "id": "ExtraAccessorySlots",
         "name": "Extra Accessory Slots",
-        "version": "1.2.0",
+        "version": "1.2.1",
         "authors": [
           {
             "name": "amogus",
@@ -912,7 +912,7 @@
           "vi-VN": "Thêm bao nhiêu ô phụ kiện tùy thích và cho đeo phụ kiện trùng lặp. Cả hai chỉnh trong cấu hình của mod."
         },
         "license": "MIT",
-        "updated": "2026-11-13",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -924,11 +924,11 @@
     },
     {
       "uid": "335ab05a-5e35-4ee6-b9f1-825e1c1943fd",
-      "version": "1.13.5",
+      "version": "1.13.6",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-FlandreMod-v1.13.5/FlandreMod.bl",
-        "sha256": "a48a3da8b812ed33f9304350e7ae4c0ad9a924381c8ea129b70f51c6f02b58f4",
-        "size": 17914125
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-FlandreMod-v1.13.6/FlandreMod.bl",
+        "sha256": "abd2680317afd120717d3ce67c36d2d0004cc8f2f04321cf1d6af0d2774e349a",
+        "size": 17878898
       },
       "files": [
         "manifest.json",
@@ -944,7 +944,7 @@
         "localizedSummaries": {
           "en-US": "Adds Flandre Scarlet, a flying boss with 3495495 health that hovers 15 blocks above the player, moves freely while shooting, and fires dense rings of cyan bullets in front of a red magic circle."
         },
-        "version": "1.13.5",
+        "version": "1.13.6",
         "authors": [
           {
             "name": "MaryWortley",
@@ -955,7 +955,7 @@
         "category": "Itens",
         "summary": "Adiciona Flandre Scarlet, um chefe voador com 3495495 de vida que fica 15 blocos acima do jogador, se move livremente enquanto atira e dispara anéis densos de projéteis ciano.",
         "license": "MIT",
-        "updated": "2026-11-29",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -1032,11 +1032,11 @@
     },
     {
       "uid": "a0b37f9c-55a4-4f4a-aea3-5d77f32144d7",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-FoxyJumpscareCSharp-v1.0.0/FoxyJumpscareCSharp.bl",
-        "sha256": "5cd20fff14c99f79993edca20ff152120f4cd3d38761b9f6ea8f00de5eda190c",
-        "size": 5124581
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-FoxyJumpscareCSharp-v1.0.1/FoxyJumpscareCSharp.bl",
+        "sha256": "ba3262988bafac36666c626adc836ad46d8d7d63e84fa3a1f933f5a629fd9f5d",
+        "size": 5126528
       },
       "files": [
         "manifest.json",
@@ -1051,7 +1051,7 @@
         "uid": "a0b37f9c-55a4-4f4a-aea3-5d77f32144d7",
         "id": "FoxyJumpscareCSharp",
         "name": "Foxy Jumpscare C#",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "authors": [
           {
             "name": "yonmaruyon",
@@ -1135,11 +1135,11 @@
     },
     {
       "uid": "d3c1b7e2-5a0f-4c6e-9d41-7b3a1f0e2c55",
-      "version": "1.0.1.5",
+      "version": "1.0.1.6",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-NewHorizons-v1.0.1.5/NewHorizons.bl",
-        "sha256": "d5d72bac65aa3899bd4c0eebb37c1b7d391fedc95cc66ecdd4f6a01b56324a9c",
-        "size": 797271
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-NewHorizons-v1.0.1.6/NewHorizons.bl",
+        "sha256": "8ef28f64ed7046ea540406ace5d98b6d36ee9b7c79c8b8e3f12e657ca7426ae5",
+        "size": 629648
       },
       "files": [
         "manifest.json",
@@ -1155,7 +1155,7 @@
         "localizedSummaries": {
           "en-US": "Bunny Loader port of Horizon Mod: the Thrower class with 49 new weapons, accessories, armor sets, food and the Ninja town NPC."
         },
-        "version": "1.0.1.5",
+        "version": "1.0.1.6",
         "authors": [
           {
             "name": "Maxwell",
@@ -1177,7 +1177,7 @@
         "category": "Itens",
         "summary": "Bunny Loader port of Horizon Mod: the Thrower class with new weapons, accessories, armor sets, food and the Ninja town NPC.",
         "license": "Published with permission of the original authors",
-        "updated": "2026-11-09",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -1380,11 +1380,11 @@
     },
     {
       "uid": "79993cbf-be9a-4169-a9c5-74a3cf4347e7",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ItemDurability-v1.0.4/ItemDurability.bl",
-        "sha256": "b8cd08d8966846833045347c468196abf1653a126422f28d38e5e299f37bb6ed",
-        "size": 124508
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ItemDurability-v1.0.5/ItemDurability.bl",
+        "sha256": "6f6855261980e6976bb562da2fc888828583591b9c3ea3a91253e9a1875723d6",
+        "size": 124814
       },
       "files": [
         "manifest.json",
@@ -1398,7 +1398,7 @@
         "uid": "79993cbf-be9a-4169-a9c5-74a3cf4347e7",
         "id": "ItemDurability",
         "name": "Item Durability",
-        "version": "1.0.4",
+        "version": "1.0.5",
         "authors": [
           {
             "name": "amogus",
@@ -1410,7 +1410,7 @@
         "category": "Content",
         "summary": "Every weapon, tool, armor piece and accessory gets durability, and the amount depends on its rarity.",
         "license": "MIT",
-        "updated": "2026-11-14",
+        "updated": "2026-12-01",
         "blVersion": 3
       },
       "publishedAt": "2026-11-30T21:56:12Z"
@@ -1543,11 +1543,11 @@
     },
     {
       "uid": "7c1d2b4e-5a93-4f6e-9b1a-2e8d40c7a115",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-maxluck-v1.1.0/maxluck.bl",
-        "sha256": "413e7772af4afcf16d806316835e1d8d88a4c3f8d24a6bd346836a105fab2c37",
-        "size": 118143
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-maxluck-v1.1.1/maxluck.bl",
+        "sha256": "6159c69496162df497a3b4dc28f5f0da8b701e136ed5d6eafa861265366a2008",
+        "size": 118553
       },
       "files": [
         "manifest.json",
@@ -1559,7 +1559,7 @@
         "uid": "7c1d2b4e-5a93-4f6e-9b1a-2e8d40c7a115",
         "id": "maxluck",
         "name": "Max Luck",
-        "version": "1.1.0",
+        "version": "1.1.1",
         "authors": [
           {
             "name": "amogus",
@@ -1572,7 +1572,7 @@
         "summary": "100% drop chance trus me bro.",
         "license": "MIT",
         "featured": false,
-        "updated": "2026-11-03",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -1644,11 +1644,11 @@
     },
     {
       "uid": "5f2b4b68-210f-4d8a-ac8c-0b6028897cb0",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MinionHp-v1.0.1/MinionHp.bl",
-        "sha256": "aa87fbde26952a86755dd9bdcaad32a66d60cb90a4a898be5645ae34374ebf9e",
-        "size": 14400
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MinionHp-v1.0.2/MinionHp.bl",
+        "sha256": "1264acf4c7a82f4616fa6667da01d2a245d80450625e9c61b1f61e2d314d71f0",
+        "size": 8448
       },
       "files": [
         "manifest.json",
@@ -1664,7 +1664,7 @@
         "localizedSummaries": {
           "en-US": "Your minions will shield you!"
         },
-        "version": "1.0.1",
+        "version": "1.0.2",
         "authors": [
           {
             "name": "Bloa",
@@ -1675,7 +1675,7 @@
         "category": "Itens",
         "summary": "Your minions will shield you!",
         "license": "MIT",
-        "updated": "2026-11-29",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -1688,11 +1688,11 @@
     },
     {
       "uid": "7c1e9b52-3f0a-4d8e-9a64-5b2d8c6e1f47",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-menumedia-v2.1.0/menumedia.bl",
-        "sha256": "56a3f15aea46c92a2ed5b6e74d82abbbd9076d1bbcaf7b17335dd8616cb91f8c",
-        "size": 148213
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-menumedia-v2.1.1/menumedia.bl",
+        "sha256": "60d43916064a55bf70fcd9e3f626ad6aa44c0749ee4c3e78b399657c4613a7c3",
+        "size": 149954
       },
       "files": [
         "manifest.json",
@@ -1709,7 +1709,7 @@
         "uid": "7c1e9b52-3f0a-4d8e-9a64-5b2d8c6e1f47",
         "id": "menumedia",
         "name": "Menu Media",
-        "version": "2.1.0",
+        "version": "2.1.1",
         "authors": [
           {
             "name": "amogus",
@@ -1721,7 +1721,7 @@
         "category": "Utilities",
         "summary": "Every GIF/image in Assets/MenuThemes becomes a main-menu theme, with the audio file of the same name as its music.",
         "license": "MIT",
-        "updated": "2026-10-31",
+        "updated": "2026-12-01",
         "featured": false,
         "blVersion": 3,
         "gameVersion": [
@@ -1835,11 +1835,11 @@
     },
     {
       "uid": "fe66a581-bf10-4528-926c-d2db93ff2b11",
-      "version": "1.2",
+      "version": "1.2.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MoreWorldSizes-v1.2/MoreWorldSizes.bl",
-        "sha256": "ba10a95c1ef5df87b66571a5484b27a127e97309c0f497ce9585455d4fb42cbc",
-        "size": 187097
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MoreWorldSizes-v1.2.1/MoreWorldSizes.bl",
+        "sha256": "b7a06a09bddff575b2e82907c41c34ec278762341055aad3ea476d4f782e7dc5",
+        "size": 187878
       },
       "files": [
         "manifest.json",
@@ -1854,7 +1854,7 @@
         "uid": "fe66a581-bf10-4528-926c-d2db93ff2b11",
         "id": "MoreWorldSizes",
         "name": "More World Sizes",
-        "version": "1.2",
+        "version": "1.2.1",
         "type": "mod",
         "authors": [
           {
@@ -1892,11 +1892,11 @@
     },
     {
       "uid": "5dd4ab38-0ce5-4c8e-92ac-b7de23590592",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MotionBlur-v1.1.0/MotionBlur.bl",
-        "sha256": "570598161b7f420846c7ac91de18565d93f60db50bcdabba2f84fd9c72a333ca",
-        "size": 172063
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MotionBlur-v1.1.1/MotionBlur.bl",
+        "sha256": "91fc12086da4767f61bc056c88261c238d67f7e326874a2ba94175c042a8321c",
+        "size": 172434
       },
       "files": [
         "manifest.json",
@@ -1913,7 +1913,7 @@
         "uid": "5dd4ab38-0ce5-4c8e-92ac-b7de23590592",
         "id": "MotionBlur",
         "name": "Motion Blur",
-        "version": "1.1.0",
+        "version": "1.1.1",
         "authors": [
           {
             "name": "amogus",
@@ -1925,7 +1925,7 @@
         "category": "Visual",
         "summary": "Motion blur: moving things leave a soft fading trail, adjustable in Mod Configuration.",
         "license": "MIT",
-        "updated": "2026-11-11",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -1944,11 +1944,11 @@
     },
     {
       "uid": "ff3c9951-6fe1-4219-96bf-ddb85446a749",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MountAndJourneyFM-v1.0.0/MountAndJourneyFM.bl",
-        "sha256": "08568256c91a2c9982a5e8651f7d7c0636661d0cc0cec580b483e830b13a421b",
-        "size": 801588
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MountAndJourneyFM-v1.0.1/MountAndJourneyFM.bl",
+        "sha256": "6f27631e7646743399441d90e73d0ce5044f2749bbb907ccb223d2670a89a3c1",
+        "size": 665551
       },
       "files": [
         "manifest.json",
@@ -1968,10 +1968,10 @@
         "uid": "ff3c9951-6fe1-4219-96bf-ddb85446a749",
         "id": "MountAndJourneyFM",
         "name": "Mount and Journey FM",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "category": "Mounts",
         "summary": "Explore the game with new mounts.",
-        "updated": "2026-11-20",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -2028,11 +2028,11 @@
     },
     {
       "uid": "7b0d1f3c-5a2e-4c6e-9d11-3a8e5c0f2b71",
-      "version": "0.93.0",
+      "version": "0.93.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-novaremnant-v0.93.0/novaremnant.bl",
-        "sha256": "655d3304ef79efbaac18ed08327895f91b3d9ae823e903f0757d850828cc3d01",
-        "size": 29472276
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-novaremnant-v0.93.1/novaremnant.bl",
+        "sha256": "179f03ec1298cb7fecedf404ddd849a40ae7aced843ddf32b4a52152888b85cd",
+        "size": 29345732
       },
       "files": [
         "manifest.json",
@@ -2042,7 +2042,7 @@
         "uid": "7b0d1f3c-5a2e-4c6e-9d11-3a8e5c0f2b71",
         "id": "novaremnant",
         "name": "Nova Remnant",
-        "version": "0.93.0",
+        "version": "0.93.1",
         "authors": [
           {
             "name": "kanevoid20",
@@ -2052,7 +2052,7 @@
         "category": "Itens",
         "summary": "A celestial pre-Hardmode mod: the Fallen Expanse biome, the Hollow Star boss and four Starforged weapons.",
         "license": "Original (beam assets used with permission, see Credits.txt)",
-        "updated": "2026-11-13",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -2355,11 +2355,11 @@
     },
     {
       "uid": "2d5af93e-8103-4b07-b765-bb4f23b0a9f4",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-Soundboard-v1.3.0/Soundboard.bl",
-        "sha256": "2e92fc7ea343b031f495b062905544c33606f068dd10e497ce50c5afbd13d269",
-        "size": 158868
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-Soundboard-v1.3.1/Soundboard.bl",
+        "sha256": "774139700dc403b3f1c3218215a1812596e3f459e242312350b182117598ee06",
+        "size": 160561
       },
       "files": [
         "manifest.json",
@@ -2374,7 +2374,7 @@
         "uid": "2d5af93e-8103-4b07-b765-bb4f23b0a9f4",
         "id": "Soundboard",
         "name": "Soundboard",
-        "version": "1.3.0",
+        "version": "1.3.1",
         "authors": [
           {
             "name": "amogus",
@@ -2386,7 +2386,7 @@
         "category": "Utilities",
         "summary": "A draggable button opens a soundboard. Import your own sounds, or share them with the whole world in multiplayer.",
         "license": "MIT",
-        "updated": "2026-11-11",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -2398,11 +2398,11 @@
     },
     {
       "uid": "7c1e5a52-3b0d-4c8e-9a41-5f2d6b8e1a93",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-spawncharm-v1.0.0/spawncharm.bl",
-        "sha256": "749b17f77091788acc85c3c8d034b9db1116522c03ee13a421170fa02e080878",
-        "size": 126272
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-spawncharm-v1.0.1/spawncharm.bl",
+        "sha256": "e721197365b15a097188e9400269e47892627ed94536b642d0905ad0cd169896",
+        "size": 125800
       },
       "files": [
         "manifest.json",
@@ -2417,7 +2417,7 @@
         "uid": "7c1e5a52-3b0d-4c8e-9a41-5f2d6b8e1a93",
         "id": "spawncharm",
         "name": "SpawnCharm",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "authors": [
           {
             "name": "amogus",
@@ -2429,7 +2429,7 @@
         "category": "Cheat",
         "summary": "Bùa chế được ngay đầu game: tăng tốc độ spawn quái từ 1x đến 100x (chỉnh trong Mod Configuration).",
         "license": "MIT",
-        "updated": "2026-11-02",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [
           301720,
@@ -2446,11 +2446,11 @@
     },
     {
       "uid": "468f26a6-14b8-45b0-bf2a-9e313ae8ca03",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-SpeedControl-v1.3.0/SpeedControl.bl",
-        "sha256": "8549405aa6e27d0bd9162812717d39ec0f5b46c817179cc6efca9e90cd6af036",
-        "size": 155437
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-SpeedControl-v1.3.1/SpeedControl.bl",
+        "sha256": "f530a747b7a5cb4f0f2b55a745aa126dfdaba3690778c72ad3b409599fce8c2c",
+        "size": 156033
       },
       "files": [
         "manifest.json",
@@ -2463,7 +2463,7 @@
         "uid": "468f26a6-14b8-45b0-bf2a-9e313ae8ca03",
         "id": "SpeedControl",
         "name": "SpeedHack Tool",
-        "version": "1.3.0",
+        "version": "1.3.1",
         "authors": [
           {
             "name": "amogus",
@@ -2477,7 +2477,7 @@
         "summary": "",
         "license": "MIT",
         "featured": true,
-        "updated": "2026-11-11",
+        "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [
           301720,

@@ -5,7 +5,7 @@
   "localizedSummaries": {
     "en-US": "Bunny Loader port of Horizon Mod: the Thrower class with 49 new weapons, accessories, armor sets, food and the Ninja town NPC."
   },
-  "version": "1.0.1.5",
+  "version": "1.0.1.6",
   "authors": [
     {
       "name": "Maxwell",
@@ -27,7 +27,7 @@
   "category": "Itens",
   "summary": "Bunny Loader port of Horizon Mod: the Thrower class with new weapons, accessories, armor sets, food and the Ninja town NPC.",
   "license": "Published with permission of the original authors",
-  "updated": "2026-11-09",
+  "updated": "2026-12-01",
   "blVersion": 3,
   "gameVersion": [
     301720,

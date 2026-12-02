@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.2
+
+- The package now carries the compiled mod instead of its C# sources, so Bunny Loader loads it without compiling it on the device first.
+
 ## 2.2.1
 
 - The packaged emojis (`smile`, `heart`, `star`...) are now added to the world the first time they are used, so they show on the World page and are saved in the world file like any other emoji. Before, only images from the Upload folder went there, which made the World page look empty.
