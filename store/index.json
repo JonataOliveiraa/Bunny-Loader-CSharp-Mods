@@ -814,11 +814,11 @@
     },
     {
       "uid": "13497555-01e1-4961-9e6f-24a419164b93",
-      "version": "0.2.9",
+      "version": "0.6.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ovxs_excavator-v0.2.9/ovxs_excavator.bl",
-        "sha256": "fedd847db0d8b2a70eee49608e494694aa12757339807e8e6a61ab30b6ea5bc6",
-        "size": 68659
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ovxs_excavator-v0.6.2/ovxs_excavator.bl",
+        "sha256": "111120711ac30d2431d060dee7f70405bb0a09f1c201454e29d95f933124653a",
+        "size": 73208
       },
       "files": [
         "manifest.json",
@@ -830,7 +830,7 @@
         "uid": "13497555-01e1-4961-9e6f-24a419164b93",
         "id": "ovxs_excavator",
         "name": "Excavator",
-        "version": "0.2.9",
+        "version": "0.6.2",
         "author": "OVX",
         "type": "mod",
         "blVersion": 3,
