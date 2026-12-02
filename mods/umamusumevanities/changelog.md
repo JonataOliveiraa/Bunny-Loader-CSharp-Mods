@@ -1,3 +1,7 @@
+## 2.0.3
+
+The summary credits only the original mod, the characters and the JavaScript port.
+
 ## 2.0.2
 
 The package now carries the compiled mod instead of its C# sources, so Bunny Loader loads it without compiling it on the device first.
