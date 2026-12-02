@@ -1981,11 +1981,11 @@
     },
     {
       "uid": "ff3c9951-6fe1-4219-96bf-ddb85446a749",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MountAndJourneyFM-v1.0.1/MountAndJourneyFM.bl",
-        "sha256": "6f27631e7646743399441d90e73d0ce5044f2749bbb907ccb223d2670a89a3c1",
-        "size": 665551
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MountAndJourneyFM-v1.0.2/MountAndJourneyFM.bl",
+        "sha256": "54da7ae681a855774802c120953501d53e1fbddd797a60a907950027abab1a52",
+        "size": 673502
       },
       "files": [
         "manifest.json",
@@ -2005,10 +2005,10 @@
         "uid": "ff3c9951-6fe1-4219-96bf-ddb85446a749",
         "id": "MountAndJourneyFM",
         "name": "Mount and Journey FM",
-        "version": "1.0.1",
+        "version": "1.0.2",
         "category": "Mounts",
         "summary": "Explore the game with new mounts.",
-        "updated": "2026-12-01",
+        "updated": "2026-12-02",
         "blVersion": 3,
         "gameVersion": [
           301720,
