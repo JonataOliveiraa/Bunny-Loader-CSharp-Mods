@@ -1,0 +1,32 @@
+{
+  "uid": "7c2f9a41-3b6e-4d2a-9f51-2ab0c7e64d13",
+  "id": "MagicBridge",
+  "name": "Magic Platform Instant Bridge",
+  "version": "1.5.5",
+  "authors": [
+    {
+      "name": "Sexylolz",
+      "role": "Original mod: code, design, art"
+    },
+    {
+      "name": "dust120",
+      "role": "Mobile port (Bunny Loader)"
+    }
+  ],
+  "category": "Jogabilidade",
+  "summary": "Place a platform anywhere and a bridge unfolds to the nearest platform: 10 colors, mixed bridges, staircases, Aetherium buffs and the wire-free Nano platform.",
+  "license": "All rights reserved (ported with permission)",
+  "updated": "2026-12-02",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": [],
+  "links": [
+    {
+      "title": "Original mod (Steam Workshop)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3819514350"
+    }
+  ]
+}
