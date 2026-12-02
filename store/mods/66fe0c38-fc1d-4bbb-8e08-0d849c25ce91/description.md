@@ -1,4 +1,4 @@
-# AlchemistNPC Lite (0.4.8, C#)
+# AlchemistNPC Lite (0.5.0, C#)
 
 Personal-use port of **AlchemistNPC Lite** (Gregg/VVV101, Max and others, tModLoader) for Bunny Loader. Rewritten in C# for Bunny Loader v0.5.13-beta / Terraria Mobile 1.4.5.8.6 (build 301720).
 
@@ -14,6 +14,21 @@ Eight town NPCs that sell vanilla items and utility potions. When an NPC has mor
 - **Tinkerer** (after Eye of Cthulhu): accessories, plus ones unlocked by **Paper Tubes**.
 
 ## Changelog
+
+### 0.5.0
+- **Shop parity audit** 
+- Added **Alchemist Charm Tier 1–4**, **Luck Charm**, **Luck Charm T2**, **Global Teleporter**, **Global Teleporter Up**, and **World Control Unit** (day/night + rain/sandstorm toggle). Inventory flags live on `AlchemistPlayer`.
+- Ported standalone potions (first + second batch): Fortitude, Sunshine, Titan Skin, Traps, Greater Dangersense, Ninja, Blurring, Invincibility, Dopamine, Nature Blessing, Bewitching, Excavation (power toggle), Ultima Cake (station combo).
+- Excavation 3×3 dig effect deferred to GlobalItem phase; buff + power toggle already work.
+- **Journey Mode Research** support on all new items.
+- Added **summoning items**: Alchemist/Brewer/Jeweler/Operator(APMC)/Architect/Musician/Tinkerer Horcruxes, Single-Use Cellphone (Traveling Merchant), Horrifying Skull (Dungeon Guardian), Informating Note.
+- **Architect multi-shop** confirmed complete: all 10 shops with cycling via TownNPCBase; stock counts align with the 2025.10 source.
+- **Operator extras**: world flags for Ice Golem and Sand Elemental; Frost Core and Ancient Battle Armor Material unlock after those mini-bosses. Expert bag gates already per-boss.
+- **Global systems (core)**: `AlchemistGlobalItem` — Excavation 3×3 dig, Alchemist Charm potion duration/non-consume, Luck Charm reforges.
+- **Shop wiring**: Brewer standalone potions; Operator Utility shop; Jeweler Horrifying Skull; Alchemist free Charm Tier 1 gift.
+- **Placeables**: PreHMPenny, HMCraftPound, SpecCraftPoint, MateriaTransmutator, MateriaTransmutatorMK2 + matching tiles/AdjTiles.
+- **GlobalTiles** liquid/alchemy adjacency; **StarPrice** config for Fallen Star / Recall / Wormhole / Silt / Fossil values; NPC spawn toggles in ModConfiguration.
+- **Stock polish**: expanded Architect AdvFurn stations.
 
 ### 0.4.8
 - Added **Beach Teleport Potion** (sold by the Alchemist after Eater of Worlds or Brain of Cthulhu; warps to the left beach, or the right beach when holding Down / right-clicking).
@@ -36,4 +51,4 @@ Eight town NPCs that sell vanilla items and utility potions. When an NPC has mor
 - Initial C# combination potions (**Battle**, **Warrior**, **Ranger**, **Mage**, **Summoner**, and **Explorer**): one potion, one buff slot.
 - Initial C# biome/structure teleport potions and **Paper Tubes I–III** boss drops unlocking accessories in the Tinkerer’s third shop.
 
-Differences from the full original: no remaining custom items (notes, world warpers, single-use cellphone, etc.) and no other-mod integrations. Operator and Tinkerer use ranged attacks without showing a weapon sprite.
+Differences from the full original: no remaining custom items (notes, world warpers, single-use cellphone, etc.) and no other-mod integrations. Operator and Tinkerer use ranged attacks without showing a weapon sprite. Sprites for the new 0.5.0 Misc items are still placeholders.
