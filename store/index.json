@@ -2350,6 +2350,42 @@
       "publishedAt": "2026-11-16T09:00:01Z"
     },
     {
+      "uid": "d6e7c86f-ed27-441f-954b-6adc7b7da32a",
+      "version": "0.1.2",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-quality_of_life-v0.1.2/quality_of_life.bl",
+        "sha256": "9ac04953119c3adb7fcb6a5e371b409c891e4dfd3cc1d8a82bcdc193e256e09a",
+        "size": 13741
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md"
+      ],
+      "manifest": {
+        "uid": "d6e7c86f-ed27-441f-954b-6adc7b7da32a",
+        "id": "quality_of_life",
+        "name": "Quality Of Life",
+        "version": "0.1.2",
+        "author": "OVX",
+        "type": "mod",
+        "theme": {
+          "accent": "",
+          "panel": "#1C1F29",
+          "text": "",
+          "heading": "",
+          "button": "#323746",
+          "buttonText": "",
+          "background": "",
+          "backgroundMode": "",
+          "backgroundScale": null,
+          "backgroundDim": null
+        },
+        "blVersion": 3
+      },
+      "publishedAt": "2026-12-02T15:47:47Z"
+    },
+    {
       "uid": "15b99fa4-580f-40c6-9a26-78e3928876d7",
       "version": "2.0.2",
       "download": {

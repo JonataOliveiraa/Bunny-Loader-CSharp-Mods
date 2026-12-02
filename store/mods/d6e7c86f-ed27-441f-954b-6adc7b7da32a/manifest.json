@@ -1,0 +1,21 @@
+{
+  "uid": "d6e7c86f-ed27-441f-954b-6adc7b7da32a",
+  "id": "quality_of_life",
+  "name": "Quality Of Life",
+  "version": "0.1.2",
+  "author": "OVX",
+  "type": "mod",
+      "theme": {
+        "accent": "",
+        "panel": "#1C1F29",
+        "text": "",
+        "heading": "",
+        "button": "#323746",
+        "buttonText": "",
+        "background": "",
+        "backgroundMode": "",
+        "backgroundScale": null,
+        "backgroundDim": null
+    },
+  "blVersion": 3
+}
