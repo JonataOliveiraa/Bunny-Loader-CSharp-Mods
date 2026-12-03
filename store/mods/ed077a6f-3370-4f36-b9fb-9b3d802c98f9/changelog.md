@@ -1,3 +1,12 @@
+## 1.3.4
+- The Qliphoth sky no longer depends on the subworld library: while you are in the arena the game is told the surface reaches below it, so it draws the Qliphoth sky itself, and the night is held. Both are restored when you return to the overworld.
+
+## 1.3.3
+- Fix: the Qliphoth sky/background came back wrong (the cave background showed instead). The map block is now sent once when the fight starts, as in 1.3.1, together with the sky settings, and not repeatedly. The map is still unblocked when you are back in the overworld.
+
+## 1.3.2
+- Fix: the minimap and the fullscreen map are now blocked the moment you arrive in the Qliphoth (and kept blocked while you fight), and unblocked as soon as you are back in the overworld. A player hit a draw crash (NullReferenceException in Main.DoDraw) tied to the map inside the subworld.
+
 ## 1.3.1
 - Fix: compile error in the moves config (this loader has no Label/Tooltip attributes); each move is now a header line.
 
