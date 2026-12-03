@@ -1,0 +1,30 @@
+{
+  "uid": "e00b2600-6060-5ef5-8959-dc15eb7bad1b",
+  "id": "LanternSlot",
+  "name": "Lantern Slot",
+  "version": "1.7.0",
+  "category": "Utilidade",
+  "summary": "Equip any lantern in a dedicated accessory slot with swing physics and 2 new lanterns.",
+  "localizedSummaries": {
+    "en-US": "Equip any lantern in a dedicated accessory slot with swing physics and 2 new lanterns.",
+    "pt-BR": "Equipe qualquer lanterna no slot de acessório com física de balanço e 2 lanternas novas.",
+    "es-ES": "Equipa cualquier linterna en una ranura exclusiva con física de balanceo y 2 linternas nuevas.",
+    "ru-RU": "Экипируйте любой фонарь в отдельный слот с физикой покачивания и 2 новыми фонарями."
+  },
+  "updated": "2026-12-03",
+  "blVersion": 3,
+  "authors": [
+    {
+      "name": "Mantovani",
+      "role": "Port",
+      "avatar": "mantovani.png",
+      "color": "#AF66DE",
+      "link": "https://github.com/MantovaniDevTrue"
+    },
+    {
+      "name": "Nyacro",
+      "role": "Original Mod",
+      "link": "https://discord.gg/8yeEgT3cTJ"
+    }
+  ]
+}

@@ -1510,6 +1510,55 @@
       "publishedAt": "2026-11-30T21:56:12Z"
     },
     {
+      "uid": "e00b2600-6060-5ef5-8959-dc15eb7bad1b",
+      "version": "1.7.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-LanternSlot-v1.7.0/LanternSlot.bl",
+        "sha256": "3192a0dede4da4058bdf29437f1c48a1d23dceca992cd8c6d52212611eca39a0",
+        "size": 85508
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_es-ES.md",
+        "description_pt-BR.md",
+        "description_ru-RU.md",
+        "authors/mantovani.png"
+      ],
+      "manifest": {
+        "uid": "e00b2600-6060-5ef5-8959-dc15eb7bad1b",
+        "id": "LanternSlot",
+        "name": "Lantern Slot",
+        "version": "1.7.0",
+        "category": "Utilidade",
+        "summary": "Equip any lantern in a dedicated accessory slot with swing physics and 2 new lanterns.",
+        "localizedSummaries": {
+          "en-US": "Equip any lantern in a dedicated accessory slot with swing physics and 2 new lanterns.",
+          "pt-BR": "Equipe qualquer lanterna no slot de acessório com física de balanço e 2 lanternas novas.",
+          "es-ES": "Equipa cualquier linterna en una ranura exclusiva con física de balanceo y 2 linternas nuevas.",
+          "ru-RU": "Экипируйте любой фонарь в отдельный слот с физикой покачивания и 2 новыми фонарями."
+        },
+        "updated": "2026-12-03",
+        "blVersion": 3,
+        "authors": [
+          {
+            "name": "Mantovani",
+            "role": "Port",
+            "avatar": "mantovani.png",
+            "color": "#AF66DE",
+            "link": "https://github.com/MantovaniDevTrue"
+          },
+          {
+            "name": "Nyacro",
+            "role": "Original Mod",
+            "link": "https://discord.gg/8yeEgT3cTJ"
+          }
+        ]
+      },
+      "publishedAt": "2026-12-03T22:20:35Z"
+    },
+    {
       "uid": "adbf3a32-2952-41cc-8d97-7c3b1575785d",
       "version": "2.0.3",
       "download": {
