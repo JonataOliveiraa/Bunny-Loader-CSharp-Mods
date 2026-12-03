@@ -1,0 +1,45 @@
+{
+  "uid": "9c1f7a44-2b86-4e0d-9a53-6f1c0b7d24e8",
+  "id": "SwordMastery",
+  "name": "剑之大师 SwordMastery",
+  "localizedNames": {
+    "zh-Hans": "剑之大师",
+    "en-US": "SwordMastery",
+    "pt-BR": "Mestre da Espada"
+  },
+  "version": "0.24",
+  "authors": [
+    {
+      "name": "君倾烟尘",
+      "role": "原作（tModLoader）",
+      "link": "https://b23.tv/guMQkfn"
+    },
+    {
+      "name": "熬夜波比",
+      "role": "Bunny Loader 移植"
+    }
+  ],
+  "type": "mod",
+  "category": "Armas",
+  "summary": "把原版剑系近战武器做成召唤师的御剑武器，最高合成到天顶剑；含 72 件物品、1 位城镇 NPC 和 18 种武器词条。",
+  "localizedSummaries": {
+    "en-US": "Turns vanilla melee swords into summoner flying swords — 72 items, a town NPC and 18 weapon prefixes, up to the Zenith.",
+    "pt-BR": "Transforma espadas corpo a corpo em espadas voadoras de invocador: 72 itens, um NPC e 18 prefixos, até a Zenith."
+  },
+  "description": "# 剑之大师 · SwordMastery（Bunny Loader 移植版）\n\n原版是 tModLoader 上的「剑之大师」0.24：把原版剑类近战武器额外做成召唤师的御剑武器，攻击模式基于泰拉棱镜，最高可以合成到天顶剑。\n\n本包把它的 C# 源码移植到 **Bunny Loader**：物品、御剑弹幕、城镇 NPC「剑匠」、词条、配方和中文/英文本地化都保留。\n\n## 移植说明（和原版的差别）\n\n- 原版两处自定义 `.fx` 着色器（魔剑、魔法袋拖尾）和 `WaterShaderData` 水波纹，0.5.x 没有对应的 FNA Effect / 屏幕滤镜，改成普通的加色贴图拖尾，效果相近但更简单。\n- 虎威剑的自定义顶点（`VertexDeclaration`）拖尾在移动端不可用，已去掉，剑本身与判定不变。\n- 屏幕震动（`ICameraModifier` 在 0.5.x 是 sealed）和部分粒子编排被移除，只影响观感。\n- `Texture2D.GetData` 不可用，御剑拖尾取样色的「平均色」逻辑退化为白色，不影响伤害与 AI。\n- 配置项在「模组配置 → 剑之大师」里：模组强度、额外词条、是否启用模组前缀、友方弹幕透明度。\n\n## 致谢\n\n- 原作：君倾烟尘（https://b23.tv/guMQkfn）\n- Bunny Loader 移植：熬夜波比\n\n本移植只做 API 适配与降级，玩法、数值、贴图与文本均来自原作。\n",
+  "updated": "2026-11-27",
+  "blVersion": 3,
+  "entry": "SwordMastery.dll",
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": [],
+  "portEdition": {
+    "originalName": "剑之大师 SwordMastery",
+    "sourceVersion": "0.24",
+    "porter": "熬夜波比",
+    "revision": 1,
+    "engine": "csharp"
+  }
+}
