@@ -7,10 +7,12 @@
 **feature**
 
 - full health after death
-- no tombstone after death
-- faster respawn (only about 15 will be reduced)
-- keep buffs after death
+- No tombstone after death
+- Faster respawn (only above 15 will be reduced)
+- Keep buffs after death
 - Glowing Life
 - Show Mod Names
 - Keep Coins After Death
 - Increase Block Range (+2)
+- Potion buffs stacking
+- Auto Fishing
