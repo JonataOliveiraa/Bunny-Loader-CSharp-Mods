@@ -1876,6 +1876,66 @@
       "publishedAt": "2026-12-01T15:41:50Z"
     },
     {
+      "uid": "3b060573-03df-41e4-bc02-46fafda2b422",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MechTransfer-v1.0.0/MechTransfer.bl",
+        "sha256": "87706d3c96a2770e1e6ee5843046a99e96e5dcb4ea441b6fff67f2cc9b50551f",
+        "size": 111130
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "license.md",
+        "description_en-US.md",
+        "description_pt-BR.md"
+      ],
+      "manifest": {
+        "uid": "3b060573-03df-41e4-bc02-46fafda2b422",
+        "id": "MechTransfer",
+        "name": "Mech Transfer Master",
+        "localizedSummaries": {
+          "en-US": "Wire-controlled devices that move items between containers: pipes, extractors, injectors, filters, an automatic crafting assembler, omni turrets, buttons, and more. Port of the tModLoader mod by DRKV."
+        },
+        "version": "1.0.0",
+        "authors": [
+          {
+            "name": "Zayah",
+            "role": "Port to Bunny Loader",
+            "color": "#841FFF"
+          },
+          {
+            "name": "DRKV",
+            "role": "Original MechTransfer",
+            "color": "#7FC8FF",
+            "link": "https://github.com/DRKV333/MechTransfer"
+          }
+        ],
+        "category": "Items",
+        "summary": "Wire-controlled devices that move items between containers: pipes, extractors, injectors, filters, an automatic crafting assembler, turrets, buttons, and more. Port of the tModLoader mod created by DRKV.",
+        "license": "MIT",
+        "updated": "2026-12-04",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": [],
+        "links": [
+          {
+            "title": "Original Mod",
+            "url": "https://github.com/DRKV333/MechTransfer"
+          },
+          {
+            "title": "C# Mods",
+            "url": "https://github.com/JonataOliveiraa/Bunny-Loader/wiki/Making-Mods"
+          }
+        ]
+      },
+      "publishedAt": "2026-12-04T09:15:07Z"
+    },
+    {
       "uid": "7c1e9b52-3f0a-4d8e-9a64-5b2d8c6e1f47",
       "version": "2.1.1",
       "download": {
