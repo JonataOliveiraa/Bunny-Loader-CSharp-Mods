@@ -1,0 +1,22 @@
+{
+  "uid": "060484a4-e010-46fb-91bf-3bd6790305ec",
+  "id": "SubworldAPI",
+  "name": "Nova and TDMC Subworld Library API",
+  "version": "0.2.0",
+  "authors": [
+    {
+      "name": "kanevoid20",
+      "role": "Creator"
+    }
+  ],
+  "category": "Library",
+  "summary": "The shared dimension API for Nova Remnant and Tales of Devil May Cry / DMC Tales, plus a toolkit for making new dimensions.",
+  "license": "All rights reserved",
+  "updated": "2026-12-02",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": []
+}

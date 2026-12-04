@@ -2216,6 +2216,45 @@
       "publishedAt": "2026-11-16T09:17:35Z"
     },
     {
+      "uid": "060484a4-e010-46fb-91bf-3bd6790305ec",
+      "version": "0.2.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-SubworldAPI-v0.2.0/SubworldAPI.bl",
+        "sha256": "7455b4f9a0811616665890f6e01af795491e065fde3e19ca568371a235798ef1",
+        "size": 24163
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "license.md"
+      ],
+      "manifest": {
+        "uid": "060484a4-e010-46fb-91bf-3bd6790305ec",
+        "id": "SubworldAPI",
+        "name": "Nova and TDMC Subworld Library API",
+        "version": "0.2.0",
+        "authors": [
+          {
+            "name": "kanevoid20",
+            "role": "Creator"
+          }
+        ],
+        "category": "Library",
+        "summary": "The shared dimension API for Nova Remnant and Tales of Devil May Cry / DMC Tales, plus a toolkit for making new dimensions.",
+        "license": "All rights reserved",
+        "updated": "2026-12-02",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": []
+      },
+      "publishedAt": "2026-12-04T04:05:24Z"
+    },
+    {
       "uid": "7b0d1f3c-5a2e-4c6e-9d11-3a8e5c0f2b71",
       "version": "0.93.1",
       "download": {
