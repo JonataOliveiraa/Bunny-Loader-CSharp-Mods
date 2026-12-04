@@ -1,0 +1,20 @@
+{
+  "uid": "b1d9c3f7-2e4a-4c8b-9a51-6f0d7e2c4a13",
+  "id": "TerRoguelike",
+  "name": "TerRoguelike",
+  "version": "1.4.3",
+  "authors": [
+    {
+      "name": "AquaSG"
+    },
+    {
+      "name": "dust120"
+    }
+  ],
+  "category": "Jogabilidade",
+  "summary": "MANDATORY: SMALL WORLD, ROGUELIKE SEED, CLASSIC DIFFICULTY. YOU CHOOSE THE DIFFICULTY IN THE WORLD.\n\nVersion 1.4 out now, the Anniversary Update!\n\nTo play Multiplayer, the host must start a lobby by pressing the \"Play TerRoguelike\" button and selecting multiplayer, while the other players just have to join through the Terraria Multiplayer menu or Steam.\n\nTerRoguelike is a mod that adds a completely new gamemode to Terraria, allowing you to play through a roguelike experience!\nBattle through over 150 different rooms, spread across 11 different floors!\nEngage in combat with 12 unique bosses, and over 60 unique enemies!\nTake advantage of over 70 unique roguelike items, spread across 3 rarities, infinitely stackable, with potential synergies with eachother!\n\nWhile playing TerRoguelike, you are granted 1 double jump for free, you have greater movement speed and acceleration, and you can hold down to accelerate downwards moderately faster.\n\nTo play this gamemode, simply install and enable this mod, navigate to the main menu, interact with the \"Play TerRoguelike\" button, and make a character. You will automatically be placed in a newly generated roguelike world. Have fun!\n\nIt is recommended that you play this gamemode with as few gameplay-altering mods as possible, as they may drastically interfere with the intended gameplay experience.\n\nYou may experience a certain error if cloud saving is enabled. Disable cloud saving if it proves to be an obstacle.\n\nSpecial thanks to the Calamity Mod for their schematic system, which is used in this mod.\n\nPlaylist of all music used:\nhttps://youtube.com/playlist?list=PLpZ8HklrdHTLEx96ydCa8o0KYx8V_vFc-&si=S_Xj4x0ckOCniksQ\n\nGithub:\nhttps://github.com/AquSG/TerRoguelike",
+  "license": "GPL-3.0",
+  "blVersion": 3,
+  "updated": "2026-12-03",
+  "description": "MANDATORY: SMALL WORLD, ROGUELIKE SEED, CLASSIC DIFFICULTY. YOU CHOOSE THE DIFFICULTY IN THE WORLD.\n\nVersion 1.4 out now, the Anniversary Update!\n\nTo play Multiplayer, the host must start a lobby by pressing the \"Play TerRoguelike\" button and selecting multiplayer, while the other players just have to join through the Terraria Multiplayer menu or Steam.\n\nTerRoguelike is a mod that adds a completely new gamemode to Terraria, allowing you to play through a roguelike experience!\nBattle through over 150 different rooms, spread across 11 different floors!\nEngage in combat with 12 unique bosses, and over 60 unique enemies!\nTake advantage of over 70 unique roguelike items, spread across 3 rarities, infinitely stackable, with potential synergies with eachother!\n\nWhile playing TerRoguelike, you are granted 1 double jump for free, you have greater movement speed and acceleration, and you can hold down to accelerate downwards moderately faster.\n\nTo play this gamemode, simply install and enable this mod, navigate to the main menu, interact with the \"Play TerRoguelike\" button, and make a character. You will automatically be placed in a newly generated roguelike world. Have fun!\n\nIt is recommended that you play this gamemode with as few gameplay-altering mods as possible, as they may drastically interfere with the intended gameplay experience.\n\nYou may experience a certain error if cloud saving is enabled. Disable cloud saving if it proves to be an obstacle.\n\nSpecial thanks to the Calamity Mod for their schematic system, which is used in this mod.\n\nPlaylist of all music used:\nhttps://youtube.com/playlist?list=PLpZ8HklrdHTLEx96ydCa8o0KYx8V_vFc-&si=S_Xj4x0ckOCniksQ\n\nGithub:\nhttps://github.com/AquSG/TerRoguelike"
+}
