@@ -1771,6 +1771,50 @@
       "publishedAt": "2026-12-02T18:37:48Z"
     },
     {
+      "uid": "7c1f2b6e-3a4d-4e58-9b21-5d0a8e6f4c93",
+      "version": "1.3.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MarisaMod-v1.3.0/MarisaMod.bl",
+        "sha256": "dc5803c750234171817b08c971e97448b13d61e79661bfd19d647970d498679b",
+        "size": 27878699
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "license.md"
+      ],
+      "manifest": {
+        "uid": "7c1f2b6e-3a4d-4e58-9b21-5d0a8e6f4c93",
+        "id": "MarisaMod",
+        "name": "Marisa Kirisame Boss",
+        "localizedSummaries": {
+          "en-US": "Adds Marisa Kirisame: she stands in front of the player speaking her lines, then takes her broom and flies up to fight with stars, dashes and Master Spark."
+        },
+        "version": "1.3.0",
+        "authors": [
+          {
+            "name": "MaryWortley",
+            "role": "Mod",
+            "color": "#F1C40F"
+          }
+        ],
+        "category": "Itens",
+        "summary": "Thêm boss Marisa Kirisame: đứng trước mặt người chơi nói thoại, rồi cưỡi chổi bay lên chiến đấu.",
+        "license": "MIT",
+        "updated": "2026-12-04",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": [],
+        "links": []
+      },
+      "publishedAt": "2026-12-04T20:28:22Z"
+    },
+    {
       "uid": "7c1d2b4e-5a93-4f6e-9b1a-2e8d40c7a115",
       "version": "1.1.1",
       "download": {
