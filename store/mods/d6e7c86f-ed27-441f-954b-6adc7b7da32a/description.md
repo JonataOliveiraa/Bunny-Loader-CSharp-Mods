@@ -16,3 +16,4 @@
 - Increase Block Range (+2)
 - Potion buffs stacking
 - Auto Fishing
+- Disable Furniture Climbing
