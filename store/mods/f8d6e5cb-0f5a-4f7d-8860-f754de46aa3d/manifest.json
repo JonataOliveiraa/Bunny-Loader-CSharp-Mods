@@ -1,0 +1,12 @@
+{
+  "uid": "f8d6e5cb-0f5a-4f7d-8860-f754de46aa3d",
+  "id": "wingslot",
+  "name": "WingSlot",
+  "version": "1.0.1",
+"authors": [
+    { "name": "Potato", "role": "Original Mod Author" },
+    { "name": "Hudda", "role": "Port & Bunnyloader Code" }
+  ],
+  "type": "mod",
+  "blVersion": 3
+}

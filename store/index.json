@@ -3797,6 +3797,40 @@
       "publishedAt": "2026-11-16T09:00:49Z"
     },
     {
+      "uid": "f8d6e5cb-0f5a-4f7d-8860-f754de46aa3d",
+      "version": "1.0.1",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-wingslot-v1.0.1/wingslot.bl",
+        "sha256": "5e486a2b888811a20c973786cf3b8d3f346b29690a23cc85c642bf28c37dbb51",
+        "size": 21103
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md"
+      ],
+      "manifest": {
+        "uid": "f8d6e5cb-0f5a-4f7d-8860-f754de46aa3d",
+        "id": "wingslot",
+        "name": "WingSlot",
+        "version": "1.0.1",
+        "authors": [
+          {
+            "name": "Potato",
+            "role": "Original Mod Author"
+          },
+          {
+            "name": "Hudda",
+            "role": "Port & Bunnyloader Code"
+          }
+        ],
+        "type": "mod",
+        "blVersion": 3
+      },
+      "publishedAt": "2026-12-04T09:50:43Z"
+    },
+    {
       "uid": "55e1d4c5-3dc5-4c73-acaa-52a5bf0750f5",
       "version": "2.0.3",
       "download": {
