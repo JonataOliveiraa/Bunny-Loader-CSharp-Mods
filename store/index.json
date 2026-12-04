@@ -1017,6 +1017,46 @@
       "publishedAt": "2026-11-30T21:56:15Z"
     },
     {
+      "uid": "f9d93312-638c-43c8-9d72-b903a0dc93bd",
+      "version": "1.0.1",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-fancywhips-v1.0.1/fancywhips.bl",
+        "sha256": "53185f69811579e0a008141fd4f60944ef8cb0a5dd997a13370f78484636546b",
+        "size": 27453
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "license.md",
+        "authors/ppolar.jpg",
+        "authors/starblock.jpg"
+      ],
+      "manifest": {
+        "uid": "f9d93312-638c-43c8-9d72-b903a0dc93bd",
+        "id": "fancywhips",
+        "name": "Fancy Whips",
+        "version": "1.0.1",
+        "authors": [
+          {
+            "name": "starblock",
+            "avatar": "starblock.jpg",
+            "role": "Original mod"
+          },
+          {
+            "name": "ppolar",
+            "avatar": "ppolar.jpg",
+            "role": "Bunny Loader port"
+          }
+        ],
+        "category": "Visual",
+        "license": "No license declared",
+        "type": "mod",
+        "blVersion": 3
+      },
+      "publishedAt": "2026-12-04T09:49:57Z"
+    },
+    {
       "uid": "335ab05a-5e35-4ee6-b9f1-825e1c1943fd",
       "version": "1.13.6",
       "download": {

@@ -1,0 +1,22 @@
+{
+  "uid": "f9d93312-638c-43c8-9d72-b903a0dc93bd",
+  "id": "fancywhips",
+  "name": "Fancy Whips",
+  "version": "1.0.1",
+  "authors": [
+    {
+      "name": "starblock",
+      "avatar": "starblock.jpg",
+      "role": "Original mod"
+    },
+    {
+      "name": "ppolar",
+      "avatar": "ppolar.jpg",
+      "role": "Bunny Loader port"
+    }
+  ],
+  "category": "Visual",
+  "license": "No license declared",
+  "type": "mod",
+  "blVersion": 3
+}
