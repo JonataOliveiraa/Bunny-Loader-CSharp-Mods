@@ -2973,6 +2973,42 @@
       "publishedAt": "2026-11-16T09:17:28Z"
     },
     {
+      "uid": "7c66cfb5-8f62-4af3-9143-95aac1e1139c",
+      "version": "2.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-startingclass-v2.0.0/startingclass.bl",
+        "sha256": "1c682dbdf0deebed8c684063b670529c8f314ec9f8531a9a7e4a7bfeb316fb8b",
+        "size": 15130
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md"
+      ],
+      "manifest": {
+        "uid": "7c66cfb5-8f62-4af3-9143-95aac1e1139c",
+        "id": "startingclass",
+        "type": "mod",
+        "name": "Starting Class",
+        "version": "2.0.0",
+        "authors": [
+          {
+            "name": "GST378",
+            "role": "Original Mod",
+            "link": "https://youtube.com/@gst_378?si=JKTCYfgbnC8r1DYP"
+          },
+          {
+            "name": "Hudda",
+            "role": "Port & Bunnyloader Code"
+          }
+        ],
+        "category": "Jogabilidade",
+        "summary": "Choose a starting class (Melee, Ranged, Magic, Summoner) when creating your character.",
+        "blVersion": 3
+      },
+      "publishedAt": "2026-12-04T09:50:21Z"
+    },
+    {
       "uid": "ed077a6f-3370-4f36-b9fb-9b3d802c98f9",
       "version": "1.3.4",
       "download": {

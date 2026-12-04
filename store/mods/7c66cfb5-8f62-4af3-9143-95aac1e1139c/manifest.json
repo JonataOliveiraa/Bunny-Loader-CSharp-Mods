@@ -1,0 +1,14 @@
+{
+  "uid": "7c66cfb5-8f62-4af3-9143-95aac1e1139c",
+  "id": "startingclass",
+  "type": "mod",
+  "name": "Starting Class",
+  "version": "2.0.0",
+  "authors": [
+    { "name": "GST378", "role": "Original Mod", "link": "https://youtube.com/@gst_378?si=JKTCYfgbnC8r1DYP" },
+    { "name": "Hudda", "role": "Port & Bunnyloader Code" }
+  ],
+  "category": "Jogabilidade",
+  "summary": "Choose a starting class (Melee, Ranged, Magic, Summoner) when creating your character.",
+  "blVersion": 3
+}
