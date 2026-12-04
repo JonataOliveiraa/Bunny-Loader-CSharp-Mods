@@ -3639,6 +3639,40 @@
       "publishedAt": "2026-11-16T09:00:36Z"
     },
     {
+      "uid": "a1c6e8d2-7f43-4b91-9d52-6e3a8f0c2b71",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-WeaponLevel-v1.0.0/WeaponLevel.bl",
+        "sha256": "be471dc0e930442309032dc364f5f13dc9c901be5a49bcf8cc57caeff7dad79c",
+        "size": 18655
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "license.md",
+        "description_pt-BR.md"
+      ],
+      "manifest": {
+        "uid": "a1c6e8d2-7f43-4b91-9d52-6e3a8f0c2b71",
+        "id": "WeaponLevel",
+        "name": "Weapon Level",
+        "version": "1.0.0",
+        "authors": [
+          {
+            "name": "Zayah",
+            "role": "Developer",
+            "color": "#800FFF"
+          }
+        ],
+        "type": "mod",
+        "category": "Gameplay",
+        "blVersion": 3,
+        "description": "Adds level for your weapons."
+      },
+      "publishedAt": "2026-12-04T20:41:34Z"
+    },
+    {
       "uid": "f16fc5fd-5b01-42dc-bdbc-669bfda6c090",
       "version": "2.0.3",
       "download": {
