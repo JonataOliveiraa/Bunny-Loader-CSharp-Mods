@@ -3770,6 +3770,56 @@
       "publishedAt": "2026-12-03T16:42:24Z"
     },
     {
+      "uid": "0a6e351e-b3cb-4a38-b682-9d39c6ddbe74",
+      "version": "0.3.5",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-LittleWhale-v0.3.5/LittleWhale.bl",
+        "sha256": "210b4b16fa29c97816cea3ba7e900d917e1346e418109e1a38d30e36db074754",
+        "size": 7460167
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "license.md"
+      ],
+      "manifest": {
+        "uid": "0a6e351e-b3cb-4a38-b682-9d39c6ddbe74",
+        "id": "LittleWhale",
+        "name": "小肥鱼",
+        "localizedNames": {
+          "zh-Hans": "小肥鱼",
+          "en-US": "Little Whale",
+          "pt-BR": "Pequena Baleia"
+        },
+        "version": "0.3.5",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": [],
+        "entry": "LittleWhale.dll",
+        "summary": "在探索泰拉大陆时会有一条可爱的大肥鱼陪着你",
+        "localizedSummaries": {
+          "zh-Hans": "在探索泰拉大陆时会有一条可爱的大肥鱼陪着你",
+          "en-US": "While exploring Terraria, you’ll be accompanied by a cute, chubby fish called Petdeepseek.",
+          "pt-BR": "Ao explorar Terraria, você será acompanhado por um peixe fofo e gordinho chamado Petdeepseek."
+        },
+        "updated": "2026-12-03",
+        "authors": [
+          {
+            "name": "半山口的H",
+            "role": "原作者"
+          },
+          {
+            "name": "幸奴",
+            "role": "移植者"
+          }
+        ]
+      },
+      "publishedAt": "2026-12-04T04:10:23Z"
+    },
+    {
       "uid": "fbb7eb80-3232-4079-998c-cb863e14f3dd",
       "version": "2.0.2",
       "download": {
