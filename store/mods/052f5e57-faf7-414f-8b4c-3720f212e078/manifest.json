@@ -1,0 +1,18 @@
+{
+  "uid": "052f5e57-faf7-414f-8b4c-3720f212e078",
+  "id": "recipeviewer",
+  "name": "Recipe Viewer",
+  "version": "1.5.4",
+  "authors": [
+    {
+      "name": "VowTz",
+      "role": "Mod",
+      "color": "#F9E141"
+    }
+  ],
+  "category": "Utility",
+  "summary": "Uses Terraria vanilla rarity color names and matching rarity colors for item names and Info labels.",
+  "license": "Personal-use",
+  "updated": "2026-12-03",
+  "blVersion": 3
+}
