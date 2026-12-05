@@ -1,0 +1,39 @@
+{
+  "uid": "7b3d1f52-9a64-4c0e-b8d7-3e5a21c96f40",
+  "id": "Pathogen",
+  "name": "Pathogen",
+  "localizedSummaries": {
+    "en-US": "Bunny Loader port of Pathogen: 5 pre-Hardmode bosses, a custom difficulty, worm invasion and two new biomes.",
+    "pt-BR": "Port do Pathogen para o Bunny Loader: 5 chefes pré-Modo Difícil, dificuldade própria, invasão de vermes e dois novos biomas.",
+    "ru-RU": "Порт Pathogen для Bunny Loader: 5 боссов до Хардмода, своя сложность, нашествие червей и два новых биома."
+  },
+  "version": "0.2.1",
+  "authors": [
+    {
+      "name": "Hazarde",
+      "role": "Pathogen: original mod",
+      "color": "#C0392B"
+    },
+    {
+      "name": "Red Swan",
+      "role": "Bunny Loader port",
+      "color": "#7FC8FF",
+      "avatar": "redswan.png"
+    }
+  ],
+  "category": "Itens",
+  "summary": "Bunny Loader port of Pathogen: new bosses, biomes, weapons and mechanics.",
+  "license": "All rights belong to the original author.",
+  "updated": "2026-12-05",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "links": [
+    {
+      "title": "Pathogen on Steam",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3822352989"
+    }
+  ]
+}
