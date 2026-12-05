@@ -1,0 +1,22 @@
+{
+  "uid": "7b9b2d6e-3b7f-4d2c-9f41-8c6e2a1d5f90",
+  "id": "OneBlock",
+  "name": "One Block",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Zayah",
+      "role": "Developer",
+      "color": "#800FFF"
+    },
+    {
+      "name": "Niltz",
+      "role": "Artist",
+      "color": "#00FFFF"
+    }
+  ],
+  "type": "mod",
+  "category": "Gameplay",
+  "blVersion": 3,
+  "description": "A One Block challenge on the Skyblock seed: one infinite block, with boss-based weighted drops."
+}

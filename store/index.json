@@ -2483,6 +2483,46 @@
       "publishedAt": "2026-11-16T08:59:51Z"
     },
     {
+      "uid": "7b9b2d6e-3b7f-4d2c-9f41-8c6e2a1d5f90",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-OneBlock-v1.0.0/OneBlock.bl",
+        "sha256": "7c54fc5facdbd089f288fd6b14f0c351a71ed5a461da1ac4c82babf733f8f08c",
+        "size": 28477
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "license.md",
+        "description_es-ES.md",
+        "description_pt-BR.md"
+      ],
+      "manifest": {
+        "uid": "7b9b2d6e-3b7f-4d2c-9f41-8c6e2a1d5f90",
+        "id": "OneBlock",
+        "name": "One Block",
+        "version": "1.0.0",
+        "authors": [
+          {
+            "name": "Zayah",
+            "role": "Developer",
+            "color": "#800FFF"
+          },
+          {
+            "name": "Niltz",
+            "role": "Artist",
+            "color": "#00FFFF"
+          }
+        ],
+        "type": "mod",
+        "category": "Gameplay",
+        "blVersion": 3,
+        "description": "A One Block challenge on the Skyblock seed: one infinite block, with boss-based weighted drops."
+      },
+      "publishedAt": "2026-12-05T02:58:03Z"
+    },
+    {
       "uid": "b22b17d1-185c-481d-9033-eb1ebaf3b397",
       "version": "2.0.3",
       "download": {
