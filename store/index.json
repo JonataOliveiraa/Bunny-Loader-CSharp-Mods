@@ -631,6 +631,39 @@
       "publishedAt": "2026-11-16T08:58:39Z"
     },
     {
+      "uid": "1bb00524-9d93-4507-adf3-6bbb71d6bae3",
+      "version": "2.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-DailyBounties-v2.0.0/DailyBounties.bl",
+        "sha256": "76be9555888f0c1a8e078b525bd06ef3b66dba0716adb58ee9f8ac94bb128537",
+        "size": 3278230
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "authors/puffin.png"
+      ],
+      "manifest": {
+        "uid": "1bb00524-9d93-4507-adf3-6bbb71d6bae3",
+        "id": "DailyBounties",
+        "name": "Daily Bounties",
+        "version": "2.0.0",
+        "authors": [
+          {
+            "name": "PuFFiN",
+            "avatar": "puffin.png",
+            "role": "Mod creator"
+          }
+        ],
+        "type": "mod",
+        "category": "Jogabilidade",
+        "summary": "Daily bounties with a movable panel, effects, paid rerolls and 16 kinds of goals.",
+        "blVersion": 3
+      },
+      "publishedAt": "2026-12-05T11:36:55Z"
+    },
+    {
       "uid": "1fcf28d1-a7a5-4915-9541-741da5ebc497",
       "version": "2.4.4",
       "download": {

@@ -1,0 +1,17 @@
+{
+  "uid": "1bb00524-9d93-4507-adf3-6bbb71d6bae3",
+  "id": "DailyBounties",
+  "name": "Daily Bounties",
+  "version": "2.0.0",
+  "authors": [
+    {
+      "name": "PuFFiN",
+      "avatar": "puffin.png",
+      "role": "Mod creator"
+    }
+  ],
+  "type": "mod",
+  "category": "Jogabilidade",
+  "summary": "Daily bounties with a movable panel, effects, paid rerolls and 16 kinds of goals.",
+  "blVersion": 3
+}
