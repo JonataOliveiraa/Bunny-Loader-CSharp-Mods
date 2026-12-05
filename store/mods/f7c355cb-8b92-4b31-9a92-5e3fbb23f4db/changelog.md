@@ -1,4 +1,5 @@
-# Split 1.0 test
+# Changelog
 
-Private Android test build for Bunny Loader 0.5.4-beta.
-Includes the gameplay and performance changes from the development build.
+## 1.3.0 - 2026-12-05 - 1.3: various fixes and general improvements
+
+- Various fixes and general improvements across the port.

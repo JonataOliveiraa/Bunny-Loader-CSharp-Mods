@@ -1,4 +1,5 @@
-# Split 1.0 teste
+# Changelog
 
-Build de teste privado para Android com Bunny Loader 0.5.4-beta.
-Inclui os ajustes de jogabilidade e desempenho da versão de desenvolvimento.
+## 1.3.0 - 2026-12-05 - 1.3: várias correções e melhorias gerais
+
+- Várias correções e melhorias gerais no port.

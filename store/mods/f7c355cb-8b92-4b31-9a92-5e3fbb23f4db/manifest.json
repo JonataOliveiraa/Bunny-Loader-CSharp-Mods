@@ -2,10 +2,10 @@
   "uid": "f7c355cb-8b92-4b31-9a92-5e3fbb23f4db",
   "id": "Split",
   "name": "Split",
-  "version": "1.0.0",
-  "category": "Jogabilidade",
-  "summary": "espero que queimei o celular de vcs",
-  "updated": "2026-11-15",
+  "version": "1.3.0",
+  "category": "Content",
+  "summary": "Split C# para o Bunny Loader",
+  "updated": "2026-12-05",
   "blVersion": 3,
   "gameVersion": [
     301720,
@@ -17,7 +17,8 @@
       "name": "Mantovani",
       "role": "Port",
       "color": "#AF66DE",
-      "link": "https://github.com/MantovaniDevTrue"
+      "link": "https://github.com/MantovaniDevTrue",
+      "avatar": "mantovani.png"
     },
     {
       "name": "Split Team",
@@ -28,8 +29,8 @@
     }
   ],
   "localizedSummaries": {
-    "pt-BR": "queimaqueimaqueima",
-    "en-US": "Version 1.0 test."
+    "pt-BR": "Split C# para o Bunny Loader",
+    "en-US": "Split C# for Bunny Loader"
   },
   "license": "All rights reserved (Split Team)",
   "links": [
