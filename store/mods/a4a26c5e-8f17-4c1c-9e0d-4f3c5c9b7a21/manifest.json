@@ -1,0 +1,17 @@
+{
+  "uid": "a4a26c5e-8f17-4c1c-9e0d-4f3c5c9b7a21",
+  "id": "InfiniteAmmo",
+  "name": "Infinite Ammo",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Zayah",
+      "role": "Developer",
+      "color": "#800FFF"
+    }
+  ],
+  "type": "mod",
+  "category": "Gameplay",
+  "blVersion": 3,
+  "description": "Makes every item marked as ammunition reusable without consuming its stack."
+}

@@ -1372,6 +1372,40 @@
       "publishedAt": "2026-11-16T08:59:20Z"
     },
     {
+      "uid": "a4a26c5e-8f17-4c1c-9e0d-4f3c5c9b7a21",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-InfiniteAmmo-v1.0.0/InfiniteAmmo.bl",
+        "sha256": "456b8d8e3c331dd924b7cf4f96098a4bae6360068ee628b94a74412d79d7369f",
+        "size": 5478
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_es-ES.md",
+        "description_pt-BR.md"
+      ],
+      "manifest": {
+        "uid": "a4a26c5e-8f17-4c1c-9e0d-4f3c5c9b7a21",
+        "id": "InfiniteAmmo",
+        "name": "Infinite Ammo",
+        "version": "1.0.0",
+        "authors": [
+          {
+            "name": "Zayah",
+            "role": "Developer",
+            "color": "#800FFF"
+          }
+        ],
+        "type": "mod",
+        "category": "Gameplay",
+        "blVersion": 3,
+        "description": "Makes every item marked as ammunition reusable without consuming its stack."
+      },
+      "publishedAt": "2026-12-05T09:53:16Z"
+    },
+    {
       "uid": "8a8e7a80-b608-4280-a137-57469459f0b4",
       "version": "2.0.2",
       "download": {
