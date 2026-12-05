@@ -124,11 +124,11 @@
     },
     {
       "uid": "6062287e-8090-4a62-b5b1-a825c40f41a7",
-      "version": "1.5.5.13",
+      "version": "1.5.6.0",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ArcheryOverhaul-v1.5.5.13/ArcheryOverhaul.bl",
-        "sha256": "4e91d20624943fcd997dca8868cf5ba75600074ee0c3608c16f26604a6867893",
-        "size": 466295
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ArcheryOverhaul-v1.5.6.0/ArcheryOverhaul.bl",
+        "sha256": "12e5087f2a1ce153e3cddf28f58a7e46f4aae82d8652be2c35c7bb5975b379f7",
+        "size": 466296
       },
       "files": [
         "manifest.json",
@@ -148,7 +148,7 @@
           "pt-BR": "Archery Overhaul para o Bunny Loader: mais de 50 arcos, 25 flechas, bestas, aljavas nas costas, bolsas de flechas, granadas, armaduras, um NPC arqueiro, ondas de choque em críticos, restos de flechas e várias configurações.",
           "es-ES": "Archery Overhaul para Bunny Loader: más de 50 arcos, 25 flechas, ballestas, carcajes en la espalda, bolsas de flechas, granadas, armaduras, un NPC arquero, ondas de choque en críticos, restos de flechas y muchas opciones."
         },
-        "version": "1.5.5.13",
+        "version": "1.5.6.0",
         "authors": [
           {
             "name": "likethescarletnight",
