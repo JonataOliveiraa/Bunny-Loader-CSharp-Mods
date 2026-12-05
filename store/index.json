@@ -914,11 +914,11 @@
     },
     {
       "uid": "5e8a2c41-7d1b-4f93-a0c6-2b9e4d7f1a38",
-      "version": "1.3.8.6",
+      "version": "1.3.8.7",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ExpandedTerraria-v1.3.8.6/ExpandedTerraria.bl",
-        "sha256": "68ac6622ba5a0ddbefaff709c1b69168ba0349198466c789a3ec6a3048bd46af",
-        "size": 15275394
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ExpandedTerraria-v1.3.8.7/ExpandedTerraria.bl",
+        "sha256": "6f68863ccb3c5518c413fd3c9d31dd78df86868639f12e2f68eeb5fe29eec067",
+        "size": 15666291
       },
       "files": [
         "manifest.json",
@@ -932,9 +932,12 @@
         "id": "ExpandedTerraria",
         "name": "Expanded Terraria",
         "localizedSummaries": {
-          "en-US": "Bunny Loader port of Expanded Terraria: 1600+ new items, weapons, armor, accessories, enemies and the Abyssal world mode."
+          "en-US": "Bunny Loader port of Expanded Terraria: 1600+ new items, weapons, armor, accessories, enemies and the Abyssal world mode.",
+          "ru-RU": "Порт Expanded Terraria для Bunny Loader: 1600+ новых предметов, оружия, брони, аксессуаров, врагов и режим мира «Бездна».",
+          "pt-BR": "Port do Expanded Terraria para o Bunny Loader: mais de 1600 itens, armas, armaduras, acessórios, inimigos e o modo de mundo Abissal.",
+          "es-ES": "Port de Expanded Terraria para Bunny Loader: más de 1600 objetos, armas, armaduras, accesorios, enemigos y el modo de mundo Abismal."
         },
-        "version": "1.3.8.6",
+        "version": "1.3.8.7",
         "authors": [
           {
             "name": "mvti",
@@ -956,7 +959,7 @@
         "category": "Itens",
         "summary": "Bunny Loader port of Expanded Terraria: new items, weapons, armor, accessories, enemies and Abyssal worlds.",
         "license": "All rights reserved. Port made with the permission of the original author.",
-        "updated": "2026-12-01",
+        "updated": "2026-11-10",
         "blVersion": 3,
         "gameVersion": [
           301720,

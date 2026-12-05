@@ -1,6 +1,16 @@
 1.3.8.6
 
-- The package now carries the compiled mod instead of its C# sources, so Bunny Loader loads it without compiling it on the device first.
+- Bunny Loader port fixes:
+
+ Abyssal mode and the new biomes now exist only in Master worlds (no separate world-creation button)
+
+ town NPCs and merchants can move in in any difficulty
+
+ True Eye of Cthulhu has a new attack pattern (hover, dash, blue-fire burst) and long-range bolts
+
+ bags open from the inventory, applicator items work through a tap panel, event/doll slot items work from the inventory
+
+ item descriptions are translated to Russian, Brazilian Portuguese and Spanish
 
 1.3.8.5
 
