@@ -12,6 +12,10 @@
 - Impact effects, sounds, arrow gores and reusable arrows
 - Auto-swing for ranged weapons, alternate recipes and config options
 
+## Languages
+
+English, Russian, Brazilian Portuguese and Spanish.
+
 ## Credits
 
 Riptide, MAR, Mutater, PootisTweet, Canbash, Nebora (Overhaul Team).

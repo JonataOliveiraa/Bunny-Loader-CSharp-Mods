@@ -3,9 +3,12 @@
   "id": "ArcheryOverhaul",
   "name": "Archery Overhaul",
   "localizedSummaries": {
-    "en-US": "Archery Overhaul for Bunny Loader: 50+ bows, 25 arrows, crossbows, quivers that show on your back, arrow bags, grenades, armor, an Archer NPC, crit shockwaves, arrow gores and a full set of config options."
+    "en-US": "Archery Overhaul for Bunny Loader: 50+ bows, 25 arrows, crossbows, quivers that show on your back, arrow bags, grenades, armor, an Archer NPC, crit shockwaves, arrow gores and a full set of config options.",
+    "ru-RU": "Archery Overhaul для Bunny Loader: более 50 луков, 25 стрел, арбалеты, колчаны на спине, мешки со стрелами, гранаты, броня, NPC-лучник, ударные волны при крите, обломки стрел и множество настроек.",
+    "pt-BR": "Archery Overhaul para o Bunny Loader: mais de 50 arcos, 25 flechas, bestas, aljavas nas costas, bolsas de flechas, granadas, armaduras, um NPC arqueiro, ondas de choque em críticos, restos de flechas e várias configurações.",
+    "es-ES": "Archery Overhaul para Bunny Loader: más de 50 arcos, 25 flechas, ballestas, carcajes en la espalda, bolsas de flechas, granadas, armaduras, un NPC arquero, ondas de choque en críticos, restos de flechas y muchas opciones."
   },
-  "version": "1.5.5.1",
+  "version": "1.5.5.13",
   "authors": [
     {
       "name": "likethescarletnight",
@@ -48,7 +51,7 @@
   "category": "Itens",
   "summary": "Archery Overhaul for Bunny Loader: 50+ bows, 25 arrows, crossbows, quivers that show on your back, arrow bags, grenades, armor, an Archer NPC, crit shockwaves, arrow gores and a full set of config options.",
   "license": "All rights reserved (Riptide and team)",
-  "updated": "2026-12-01",
+  "updated": "2026-11-06",
   "blVersion": 3,
   "gameVersion": [
     301720,
