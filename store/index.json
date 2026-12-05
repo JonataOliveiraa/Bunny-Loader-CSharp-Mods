@@ -2602,6 +2602,50 @@
       "publishedAt": "2026-12-05T02:58:03Z"
     },
     {
+      "uid": "1020769e-ac7a-4686-a421-f7840570e6af",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-OrbitalRailgun-v1.0.0/OrbitalRailgun.bl",
+        "sha256": "e48ecdaf195944e37642ab59cec54605c0ea0431c27a839694a7d8f45a49a5fc",
+        "size": 548752
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "license.md",
+        "description_en-US.md",
+        "description_pt-BR.md",
+        "authors/PedrudozinBR.webp"
+      ],
+      "manifest": {
+        "uid": "1020769e-ac7a-4686-a421-f7840570e6af",
+        "id": "OrbitalRailgun",
+        "name": "Orbital Railgun",
+        "version": "1.0.0",
+        "authors": [
+          {
+            "name": "PedrudozinBR",
+            "role": "Author",
+            "avatar": "PedrudozinBR.webp"
+          }
+        ],
+        "category": "Weapons",
+        "summary": "Call an orbital strike: a giant beam from the sky to the Underworld that obliterates everything in the area.",
+        "localizedSummaries": {
+          "en-US": "Call an orbital strike: a giant beam from the sky to the Underworld that obliterates everything in the area.",
+          "pt-BR": "Chame um ataque orbital: um feixe gigante do céu ao Inferno que destrói tudo na área."
+        },
+        "license": "MIT",
+        "updated": "2026-12-05",
+        "blVersion": 3,
+        "dependencies": [],
+        "links": []
+      },
+      "publishedAt": "2026-12-05T20:51:01Z"
+    },
+    {
       "uid": "b22b17d1-185c-481d-9033-eb1ebaf3b397",
       "version": "2.0.3",
       "download": {
