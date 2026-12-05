@@ -1967,18 +1967,18 @@
     },
     {
       "uid": "3b060573-03df-41e4-bc02-46fafda2b422",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MechTransfer-v1.0.0/MechTransfer.bl",
-        "sha256": "87706d3c96a2770e1e6ee5843046a99e96e5dcb4ea441b6fff67f2cc9b50551f",
-        "size": 111130
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MechTransfer-v1.1.0/MechTransfer.bl",
+        "sha256": "78aa480da51d97abb89782a2faeb661eb90be20fbeb3c007541088cdbf350e93",
+        "size": 110646
       },
       "files": [
         "manifest.json",
         "icon.png",
         "description.md",
+        "changelog.md",
         "license.md",
-        "description_en-US.md",
         "description_pt-BR.md"
       ],
       "manifest": {
@@ -1988,7 +1988,7 @@
         "localizedSummaries": {
           "en-US": "Wire-controlled devices that move items between containers: pipes, extractors, injectors, filters, an automatic crafting assembler, omni turrets, buttons, and more. Port of the tModLoader mod by DRKV."
         },
-        "version": "1.0.0",
+        "version": "1.1.0",
         "authors": [
           {
             "name": "Zayah",
