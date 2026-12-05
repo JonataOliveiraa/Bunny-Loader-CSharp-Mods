@@ -4,7 +4,10 @@
 - please go to mod configuration to enable them
 
 ## Quality Of Life
-**feature**
+
+### feature
+
+**configuration**
 
 - full health after death
 - No tombstone after death
@@ -17,3 +20,7 @@
 - Potion buffs stacking
 - Auto Fishing
 - Disable Furniture Climbing
+
+**Buttons**
+
+-Auto Trash
