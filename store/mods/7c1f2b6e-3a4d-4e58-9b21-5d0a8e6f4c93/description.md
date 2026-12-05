@@ -1,3 +1,1 @@
-Adds **Marisa Kirisame** as a boss.
-
-- Wicked Law's Witch.
+Use cheat menu to summon the Wicked Law's Witch

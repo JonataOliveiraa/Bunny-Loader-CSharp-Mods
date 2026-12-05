@@ -1815,11 +1815,11 @@
     },
     {
       "uid": "7c1f2b6e-3a4d-4e58-9b21-5d0a8e6f4c93",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MarisaMod-v1.3.0/MarisaMod.bl",
-        "sha256": "dc5803c750234171817b08c971e97448b13d61e79661bfd19d647970d498679b",
-        "size": 27878699
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MarisaMod-v1.3.1/MarisaMod.bl",
+        "sha256": "a4aa0075ffad82f351ba4fe3eaf39af385451910a0a68da9195d3ffe2f2677df",
+        "size": 28019468
       },
       "files": [
         "manifest.json",
@@ -1833,18 +1833,18 @@
         "id": "MarisaMod",
         "name": "Marisa Kirisame Boss",
         "localizedSummaries": {
-          "en-US": "Adds Marisa Kirisame: she stands in front of the player speaking her lines, then takes her broom and flies up to fight with stars, dashes and Master Spark."
+          "en-US": "Use cheat menu to summon the Wicked Law's Witch"
         },
-        "version": "1.3.0",
+        "version": "1.3.1",
         "authors": [
           {
             "name": "MaryWortley",
-            "role": "Mod",
+            "role": "Modder",
             "color": "#F1C40F"
           }
         ],
-        "category": "Itens",
-        "summary": "Thêm boss Marisa Kirisame: đứng trước mặt người chơi nói thoại, rồi cưỡi chổi bay lên chiến đấu.",
+        "category": "Bosses",
+        "summary": "Added Marisa as a powerful boss.",
         "license": "MIT",
         "updated": "2026-12-04",
         "blVersion": 3,
