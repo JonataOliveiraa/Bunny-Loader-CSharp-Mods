@@ -85,11 +85,11 @@
     },
     {
       "uid": "66fe0c38-fc1d-4bbb-8e08-0d849c25ce91",
-      "version": "0.5.6",
+      "version": "0.5.7",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-alchemistnpc-v0.5.6/alchemistnpc.bl",
-        "sha256": "a5086ca3c013752efcdc9ab134a47bfcea96d0c11b671d4a20f66c3ff61988d8",
-        "size": 175160
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-alchemistnpc-v0.5.7/alchemistnpc.bl",
+        "sha256": "354a118fd128d26f890ea63462afcd4cfd76a026ed26a224683e088e47b2380a",
+        "size": 159656
       },
       "files": [
         "manifest.json",
@@ -100,7 +100,7 @@
         "uid": "66fe0c38-fc1d-4bbb-8e08-0d849c25ce91",
         "id": "alchemistnpc",
         "name": "AlchemistNPC Lite (8 NPC)",
-        "version": "0.5.6",
+        "version": "0.5.7",
         "authors": [
           {
             "name": "Gregg/VVV101",
@@ -114,9 +114,9 @@
           "Max"
         ],
         "category": "Gameplay",
-        "summary": "Eight town NPCs with vanilla shops: Alchemist, Brewer, Jeweler, Young Brewer, Operator, Architect, Musician and Tinkerer. Combination potions, biome teleport potions, Paper Tubes, Alchemist Charms and Journey Mode research support.",
+        "summary": "Eight town NPCs with vanilla shops: Alchemist, Brewer, Jeweler, Young Brewer, Operator, Architect, Musician and Tinkerer. Combination potions, biome teleport potions, Paper Tubes, Alchemist Charms, mobile-friendly World Warper and Journey Mode research support.",
         "license": "Personal use",
-        "updated": "2026-12-02",
+        "updated": "2026-12-06",
         "blVersion": 3,
         "dependencies": []
       },

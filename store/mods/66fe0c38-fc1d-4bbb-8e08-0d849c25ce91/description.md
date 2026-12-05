@@ -1,4 +1,4 @@
-# AlchemistNPC Lite (0.5.0, C#)
+# AlchemistNPC Lite (0.5.7, C#)
 
 Personal-use port of **AlchemistNPC Lite** (Gregg/VVV101, Max and others, tModLoader) for Bunny Loader. Rewritten in C# for Bunny Loader v0.5.13-beta / Terraria Mobile 1.4.5.8.6 (build 301720).
 
@@ -14,6 +14,11 @@ Eight town NPCs that sell vanilla items and utility potions. When an NPC has mor
 - **Tinkerer** (after Eye of Cthulhu): accessories, plus ones unlocked by **Paper Tubes**.
 
 ## Changelog
+
+### 0.5.6 (mobile usability polish)
+- **World Warper / Modified World Warper**: fully implemented map-tap teleport. While the item is in inventory, open the full-screen map and **tap** a location to teleport. Works naturally on mobile (primary touch). Consumes the normal version; upgraded version is permanent. Boss check and short cooldown included.
+- Tooltips rewritten for mobile: clear primary-use vs Hold-Down / secondary-use instructions for biome teleport potions, World Warper, and Simulation Control Unit.
+- Added feedback messages for successful teleports and boss-blocked attempts.
 
 ### 0.5.0
 - **Shop parity audit** 
