@@ -629,17 +629,20 @@
     },
     {
       "uid": "1fcf28d1-a7a5-4915-9541-741da5ebc497",
-      "version": "2.3.1",
+      "version": "2.4.4",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-DartGunsPlus-v2.3.1/DartGunsPlus.bl",
-        "sha256": "e7609abfa95b5c89274b1c8b4425b5968c55664c5f88c3da6d7fc32aacf8a55c",
-        "size": 1289695
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-DartGunsPlus-v2.4.4/DartGunsPlus.bl",
+        "sha256": "fce076791c986bcb3b2dad8badfda14318853c6908430637b76dfc9746fbe096",
+        "size": 1287496
       },
       "files": [
         "manifest.json",
         "icon.png",
         "banner.png",
+        "description.md",
         "license.md",
+        "description_en-US.md",
+        "description_pt-BR.md",
         "authors/PedrudozinBR.webp",
         "authors/itstruce.webp"
       ],
@@ -647,7 +650,7 @@
         "uid": "1fcf28d1-a7a5-4915-9541-741da5ebc497",
         "id": "DartGunsPlus",
         "name": "DartGuns+",
-        "version": "2.3.1",
+        "version": "2.4.4",
         "authors": [
           {
             "name": "itstruce",
@@ -665,10 +668,9 @@
           }
         ],
         "category": "Weapons",
-        "summary": "Port of the dart guns, darts and accessories, now in C#. Luminescence, Martian Marksman, Gigakraken, Lilkraken and Laser Therapy use the original shooting animations.",
-        "description": "Port of DartGuns+ by itstruce (GPL-3.0), rewritten in C#: 54 items (guns, Styx, darts, accessories) with original stats, recipes and sprites.\n\nShooting animations from the original mod for Luminescence (prismatic Rainbow Bolt, Little Empress and her laser, dart afterimage trail), Martian Marksman (afterimage trail, charged Lightning Strike with sparks), Laser Therapy (pink Lightning Strike that splits into homing bolts), Gigakraken (falling Kraken Fish) and Lilkraken (muzzle position and dart spread).\n\nThe other guns keep the behavior of the previous port. Screen shake and the charge bar UI are not included.\n\nStyx with the original shooting animations: 10 orbiting guns with colored glow, each firing its own gun's projectile (lightning bolts, stars, seeds, bees, Starfury...), blue muzzle flash and dust, recoil, blue dart trail and distance-based damage.\n\nOriginal: https://steamcommunity.com/sharedfiles/filedetails/?id=3204841848\n\nRecipes and drops as in the original: crafting recipes for every craftable item, boss and bag drops (Queen Bee, Plantera, Golem, Empress of Light, Moon Lord, Duke Fishron, Wall of Flesh, Twins, Pumpking, Ice Queen, Martian Saucer, Dark Caster) and NPC shops (Merchant, Arms Dealer, Witch Doctor).",
+        "summary": "54 items: dart guns, darts and accessories, ported to C# with the original shooting animations and effects.",
         "license": "GPL-3.0",
-        "updated": "2026-12-03",
+        "updated": "2026-12-04",
         "blVersion": 3,
         "dependencies": [],
         "links": [
@@ -680,7 +682,11 @@
             "title": "Source (GPL-3.0)",
             "url": "https://github.com/its-truce/DartGunsPlus"
           }
-        ]
+        ],
+        "localizedSummaries": {
+          "en-US": "54 items: dart guns, darts and accessories, ported to C# with the original shooting animations and effects.",
+          "pt-BR": "54 itens: armas de dardo, dardos e acessórios, portados para C# com as animações e efeitos originais."
+        }
       },
       "publishedAt": "2026-12-03T17:59:24Z"
     },
