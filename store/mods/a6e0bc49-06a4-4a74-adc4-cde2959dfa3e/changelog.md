@@ -1,8 +1,12 @@
+## 1.1.1
+
+- Renamed to Random Loot: name, description, changelog, config and code are now in English (pt-BR is still available as a translation).
+
 ## 1.1.0
 
-- Reescrito em C# para o Bunny Loader atualizado (formato 3): o formato JS (blVersion 2) não carrega mais.
-- Mesmas regras do sorteio e mesmas opções; as opções agora ficam na Configuração de Mods, com os textos em pt-BR e en-US.
+- Rewritten in C# for the updated Bunny Loader (format 3): the JS format (blVersion 2) no longer loads.
+- Same randomizer rules and options; options are now in the Mod Config menu, with en-US and pt-BR text.
 
 ## 1.0.0
 
-- Primeira versão: drops de inimigos e bolsas de chefe aleatórios.
+- First version: random enemy drops and boss bags.

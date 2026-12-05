@@ -1,48 +1,48 @@
-Todo drop vira surpresa. Os inimigos soltam itens sorteados e as [i:3319] **bolsas de chefe** vêm com conteúdo diferente a cada abertura. Até os itens de outros mods entram no sorteio.
+Every drop is a surprise. Enemies drop random items, and [i:3319] **boss bags** have different contents each time you open one. Items from other mods join the pool too.
 
 > [!TIP]
-> Não precisa criar outro mundo: é só ligar o mod e sair derrotando inimigos.
+> No new world needed: just enable the mod and start defeating enemies.
 
-## Como funciona
+## How it works
 
-- **Inimigos:** a chance de cada drop continua a mesma, só muda o item que cai. Um slime que soltaria [i:23] gel pode soltar qualquer outra coisa.
-- **Bolsas de chefe:** cada item da bolsa é trocado por um sorteado. As dos chefes mecânicos mudam menos, porque quase tudo nelas é item essencial. Caixas de pesca e presentes continuam iguais.
-- **Sem pesar no jogo:** o mod só trabalha quando algo cai ou quando uma bolsa é aberta.
+- **Enemies:** each drop keeps its usual chance, only the item changes. A slime that would drop [i:23] gel can drop something else entirely.
+- **Boss bags:** each item in the bag is swapped for a random one. Mechanical boss bags change less, since nearly everything in them is essential. Fishing crates and presents stay the same.
+- **Light on your game:** the mod only does anything when something drops or a bag is opened.
 
-## O sorteio acompanha o seu mundo
+## The randomizer follows your world
 
-A raridade máxima sobe conforme você avança, para o jogo continuar com desafio:
+The highest rarity goes up as you progress, so the game stays challenging:
 
-| Depois de derrotar | Raridade máxima |
+| After defeating | Highest rarity |
 |:---|:---|
-| Ninguém ainda | [c/9696FF:Azul] |
-| Olho de Cthulhu | [c/96FF96:Verde] |
-| Devorador de Mundos, Cérebro de Cthulhu ou Esqueletron | [c/FFC896:Laranja] |
-| Parede de Carne | [c/FF9696:Vermelho-claro] |
-| Um chefe mecânico | [c/FF96FF:Rosa] |
-| Os três chefes mecânicos | [c/D2A0FF:Roxo-claro] |
-| Plantera | [c/96FF0A:Limão] |
-| Golem | [c/FFFF0A:Amarelo] |
-| Cultista Lunático | [c/05C8FF:Ciano] |
-| Senhor da Lua | [c/B428FF:Todas] |
+| Nobody yet | [c/9696FF:Blue] |
+| Eye of Cthulhu | [c/96FF96:Green] |
+| Eater of Worlds, Brain of Cthulhu or Skeletron | [c/FFC896:Orange] |
+| Wall of Flesh | [c/FF9696:Light Red] |
+| One mechanical boss | [c/FF96FF:Pink] |
+| All three mechanical bosses | [c/D2A0FF:Light Purple] |
+| Plantera | [c/96FF0A:Lime] |
+| Golem | [c/FFFF0A:Yellow] |
+| Lunatic Cultist | [c/05C8FF:Cyan] |
+| Moon Lord | [c/B428FF:All] |
 
-## O que continua igual
+## What stays the same
 
-- [i:73] Moedas, [i:58] corações e [i:184] estrelas.
-- Itens necessários para avançar: [i:267] a boneca que invoca a Parede de Carne, [i:367] o martelo que quebra altares, [i:1141] a chave do templo, [i:1293] as células de energia, além de almas, [i:1225] barras consagradas, minérios e fragmentos.
-- Os itens exclusivos de Expert e Mestre.
+- [i:73] Coins, [i:58] hearts and [i:184] stars.
+- Items you need to progress: [i:267] the doll that summons the Wall of Flesh, [i:367] the hammer that breaks altars, [i:1141] the Temple Key, [i:1293] Power Cells, plus souls, [i:1225] Hallowed Bars, ores and fragments.
+- Expert and Master exclusive items.
 
-## Opções
+## Options
 
-Fica em **Configuração de Mods**, e dá para mudar com o mundo aberto:
+Find them in **Mod Configuration**. You can change them with a world open:
 
-| Opção | Padrão | O que faz |
+| Option | Default | What it does |
 |:---|:---:|:---|
-| Drops de inimigos | Ligado | Sorteia o que os inimigos soltam |
-| Bolsas de chefe | Ligado | Sorteia o conteúdo das bolsas |
-| Seguir a progressão | Ligado | Desligado, qualquer item pode cair desde o começo |
-| Manter itens essenciais | Ligado | Desligado, só moedas, corações e estrelas ficam de fora, e você pode travar na progressão |
-| Incluir blocos e móveis | Desligado | Coloca blocos, paredes e móveis no sorteio |
+| Enemy drops | On | Randomizes what enemies drop |
+| Boss bags | On | Randomizes what's inside bags |
+| Follow progression | On | When off, any item can drop from the very start |
+| Keep essential items | On | When off, only coins, hearts and stars are left out, and you may get stuck |
+| Include blocks and furniture | Off | Adds blocks, walls and furniture to the pool |
 
 > [!WARNING]
-> Para sortear também as bolsas de outros mods, deixe o Loot Aleatório acima deles na aba **Pacotes**.
+> To randomize bags from other mods too, keep Random Loot above them in the **Packages** tab.

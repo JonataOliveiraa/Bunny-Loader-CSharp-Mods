@@ -1759,68 +1759,6 @@
       "publishedAt": "2026-11-16T08:59:33Z"
     },
     {
-      "uid": "a6e0bc49-06a4-4a74-adc4-cde2959dfa3e",
-      "version": "1.1.0",
-      "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-lootaleatorio-v1.1.0/lootaleatorio.bl",
-        "sha256": "1e0b16eb8a1905f174b2861ffa1d72ec89b21dbfc8a75c6cff13ca03eb0d0571",
-        "size": 52521
-      },
-      "files": [
-        "manifest.json",
-        "icon.png",
-        "banner.png",
-        "description.md",
-        "changelog.md",
-        "license.md",
-        "changelog_en-US.md",
-        "description_en-US.md",
-        "authors/paraffin.png"
-      ],
-      "manifest": {
-        "authors": [
-          {
-            "avatar": "paraffin.png",
-            "color": "#F9C74F",
-            "name": "Mantovani",
-            "role": "Código e arte"
-          }
-        ],
-        "blVersion": 3,
-        "category": "Jogabilidade",
-        "dependencies": [],
-        "gameVersion": [
-          301720,
-          301720
-        ],
-        "id": "lootaleatorio",
-        "license": "MIT",
-        "links": [
-          {
-            "title": "Discord do Bunny Loader",
-            "url": "https://discord.gg/uPFkuJXMJz"
-          }
-        ],
-        "localizedNames": {
-          "en-US": "Random Loot"
-        },
-        "localizedSummaries": {
-          "en-US": "Enemies and boss bags give random items, based on your world's progression."
-        },
-        "name": "Loot Aleatório",
-        "summary": "Inimigos e bolsas de chefe dão itens sorteados, de acordo com a progressão do seu mundo.",
-        "theme": {
-          "accent": "#F9C74F",
-          "heading": "#FFF1C9",
-          "panel": "#2E2340"
-        },
-        "uid": "a6e0bc49-06a4-4a74-adc4-cde2959dfa3e",
-        "updated": "2026-12-05",
-        "version": "1.1.0"
-      },
-      "publishedAt": "2026-12-05T12:20:43Z"
-    },
-    {
       "uid": "a9538fc3-d926-43dd-a893-6d49a83da1c9",
       "version": "2.0.2",
       "download": {
@@ -2961,6 +2899,68 @@
         "blVersion": 3
       },
       "publishedAt": "2026-12-02T15:47:47Z"
+    },
+    {
+      "uid": "a6e0bc49-06a4-4a74-adc4-cde2959dfa3e",
+      "version": "1.1.1",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-randomloot-v1.1.1/randomloot.bl",
+        "sha256": "12961c6aaa5f4ed1d1e0c553a0c8b954471c913fe77b13ec17fba9b8b025aa79",
+        "size": 52611
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "changelog_pt-BR.md",
+        "description_pt-BR.md",
+        "authors/paraffin.png"
+      ],
+      "manifest": {
+        "authors": [
+          {
+            "avatar": "paraffin.png",
+            "color": "#F9C74F",
+            "name": "Mantovani",
+            "role": "Code and art"
+          }
+        ],
+        "blVersion": 3,
+        "category": "Gameplay",
+        "dependencies": [],
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "id": "randomloot",
+        "license": "MIT",
+        "links": [
+          {
+            "title": "Bunny Loader Discord",
+            "url": "https://discord.gg/uPFkuJXMJz"
+          }
+        ],
+        "localizedNames": {
+          "pt-BR": "Loot Aleatório"
+        },
+        "localizedSummaries": {
+          "pt-BR": "Inimigos e bolsas de chefe dão itens sorteados, de acordo com a progressão do seu mundo."
+        },
+        "name": "Random Loot",
+        "summary": "Enemies and boss bags give random items, based on your world's progression.",
+        "theme": {
+          "accent": "#F9C74F",
+          "heading": "#FFF1C9",
+          "panel": "#2E2340"
+        },
+        "uid": "a6e0bc49-06a4-4a74-adc4-cde2959dfa3e",
+        "updated": "2026-12-05",
+        "version": "1.1.1"
+      },
+      "publishedAt": "2026-12-05T12:20:43Z"
     },
     {
       "uid": "052f5e57-faf7-414f-8b4c-3720f212e078",
