@@ -3,7 +3,7 @@
   "id": "startingclass",
   "type": "mod",
   "name": "Starting Class",
-  "version": "2.0.0",
+  "version": "2.3.1",
   "authors": [
     { "name": "GST378", "role": "Original Mod", "link": "https://youtube.com/@gst_378?si=JKTCYfgbnC8r1DYP" },
     { "name": "Hudda", "role": "Port & Bunnyloader Code" }

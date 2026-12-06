@@ -3369,23 +3369,24 @@
     },
     {
       "uid": "7c66cfb5-8f62-4af3-9143-95aac1e1139c",
-      "version": "2.0.0",
+      "version": "2.3.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-startingclass-v2.0.0/startingclass.bl",
-        "sha256": "1c682dbdf0deebed8c684063b670529c8f314ec9f8531a9a7e4a7bfeb316fb8b",
-        "size": 15130
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-startingclass-v2.3.1/startingclass.bl",
+        "sha256": "7d3866991fb608cdf2f754b3c42175a82499f9943b38e6386b88c44aa78e0113",
+        "size": 37070
       },
       "files": [
         "manifest.json",
         "icon.png",
-        "description.md"
+        "description.md",
+        "changelog.md"
       ],
       "manifest": {
         "uid": "7c66cfb5-8f62-4af3-9143-95aac1e1139c",
         "id": "startingclass",
         "type": "mod",
         "name": "Starting Class",
-        "version": "2.0.0",
+        "version": "2.3.1",
         "authors": [
           {
             "name": "GST378",
