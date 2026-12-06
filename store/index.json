@@ -265,6 +265,58 @@
       "publishedAt": "2026-11-16T08:58:56Z"
     },
     {
+      "uid": "95888221-8dff-40ec-95ce-ce2bb50024c9",
+      "version": "1.25.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ben10-v1.25.0/ben10.bl",
+        "sha256": "00c96bd8c4fd294676e289c27878b543944ef19c0a3e37f709ec56e8329563e4",
+        "size": 5339886
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "description_es-ES.md"
+      ],
+      "manifest": {
+        "uid": "95888221-8dff-40ec-95ce-ce2bb50024c9",
+        "id": "ben10",
+        "name": "BEN 10 MOD",
+        "version": "1.25.0",
+        "author": "Dannier",
+        "authors": [],
+        "category": "Mod",
+        "type": "mod",
+        "summary": "",
+        "description": "",
+        "license": "",
+        "links": [],
+        "pages": [],
+        "theme": {
+          "accent": "",
+          "panel": "",
+          "text": "",
+          "heading": "",
+          "button": "",
+          "buttonText": "",
+          "background": "",
+          "backgroundMode": "",
+          "backgroundScale": null,
+          "backgroundDim": null
+        },
+        "updated": "",
+        "featured": false,
+        "blVersion": 3,
+        "gameVersion": [],
+        "dependencies": [],
+        "localizedNames": {
+          "es-ES": "BEN 10 MOD"
+        },
+        "localizedSummaries": {}
+      },
+      "publishedAt": "2026-12-06T23:39:45Z"
+    },
+    {
       "uid": "c83a16d7-d5e8-459d-b5fa-d7ab63117102",
       "version": "2.0.3",
       "download": {
