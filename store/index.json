@@ -3081,6 +3081,30 @@
       "publishedAt": "2026-12-04T09:38:45Z"
     },
     {
+      "uid": "552ef0a7-da91-4e3c-a6fa-7a83a2a61d15",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-roommates-v1.0.0/roommates.bl",
+        "sha256": "2e6171b622bc441a5f2d0304675fe155ba33d9aabba3685d094a37738e78716d",
+        "size": 1441649
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md"
+      ],
+      "manifest": {
+        "uid": "552ef0a7-da91-4e3c-a6fa-7a83a2a61d15",
+        "id": "roommates",
+        "name": "Roommates",
+        "version": "1.0.0",
+        "author": "Dannier",
+        "type": "mod",
+        "blVersion": 3
+      },
+      "publishedAt": "2026-12-06T20:58:16Z"
+    },
+    {
       "uid": "15b99fa4-580f-40c6-9a26-78e3928876d7",
       "version": "2.0.2",
       "download": {
