@@ -3447,11 +3447,11 @@
     },
     {
       "uid": "8de902a2-3816-4a6b-91f8-ab80a0ce0f57",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-teleportkeeper-v2.0.2/teleportkeeper.bl",
-        "sha256": "f57830d1bd519cfc5ac763060ad242256419db36c6c3f28d2e202ad8961c1393",
-        "size": 85982
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-teleportkeeper-v2.0.3/teleportkeeper.bl",
+        "sha256": "84ee55795761bb6672a44773032537c2a1988739d4b74a2122b358d91f68d241",
+        "size": 88635
       },
       "files": [
         "manifest.json",
@@ -3465,7 +3465,7 @@
         "uid": "8de902a2-3816-4a6b-91f8-ab80a0ce0f57",
         "id": "teleportkeeper",
         "name": "Teleport Keeper",
-        "version": "2.0.2",
+        "version": "2.0.3",
         "authors": [
           {
             "name": "Animatak_",
@@ -3492,7 +3492,7 @@
           }
         ],
         "license": "No license declared",
-        "updated": "2026-12-01",
+        "updated": "2026-12-05",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T09:00:07Z"

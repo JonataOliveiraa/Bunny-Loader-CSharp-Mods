@@ -2,7 +2,7 @@
   "uid": "8de902a2-3816-4a6b-91f8-ab80a0ce0f57",
   "id": "teleportkeeper",
   "name": "Teleport Keeper",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "authors": [
     {
       "name": "Animatak_",
@@ -29,6 +29,6 @@
     }
   ],
   "license": "No license declared",
-  "updated": "2026-12-01",
+  "updated": "2026-12-05",
   "blVersion": 3
 }
