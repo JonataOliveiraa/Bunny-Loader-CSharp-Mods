@@ -1,8 +1,8 @@
 {
   "uid": "8d0280c2-dbf5-4c66-a2fb-a1e5708dfa7d",
-  "id": "AcessoriosEmTodoLugar",
-  "name": "Acessórios em Todo Lugar",
-  "version": "1.2.2",
+  "id": "AccessoriesEverywhere",
+  "name": "Accessories Everywhere",
+  "version": "1.4.1",
   "authors": [
     {
       "name": "Sacola [ King of Kings ]",
@@ -11,8 +11,8 @@
     }
   ],
   "category": "Jogabilidade",
-  "summary": "Acessórios e poções no inventário, Porquinho, Cofre, Forja do Defensor e Cofre do Vazio também dão o efeito, sem equipar nem beber.",
-  "updated": "2026-12-01",
+  "summary": "Accessories and potions in your inventory, Piggy Bank, Safe, Defender's Forge, Void Vault and dressers also give their effect, and stored armor gives its set bonus.",
+  "updated": "2026-12-06",
   "blVersion": 3,
   "gameVersion": [
     301720,

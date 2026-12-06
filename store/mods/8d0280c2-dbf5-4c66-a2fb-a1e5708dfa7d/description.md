@@ -1,7 +1,11 @@
-Todo acessório que estiver no seu inventário, no Porquinho (e no Chester, o pet
-do Osso do Olho, que abre o Porquinho), no Cofre, na Forja do Defensor ou no
-Cofre do Vazio passa a valer como se estivesse equipado.
+Every accessory in your inventory, Piggy Bank (and Chester, the Eye Bone pet that
+opens the Piggy Bank), Safe, Defender's Forge, Void Vault or a dresser in the world
+counts as if it were equipped.
 
-Acessório igual a um já equipado não conta duas vezes.
+An accessory identical to one you already wear is not counted twice.
 
-Poções de buff guardadas nesses mesmos lugares também dão o buff, sem beber e sem gastar. Poções de cura, comida e debuffs ficam de fora.
+Buff potions stored in those same places also give their buff, without drinking or consuming them. Healing potions, food and debuffs are left out.
+
+Accessories the game doesn't let you equip together (two wings, two shields, etc.) don't work together either.
+
+Set bonus: head, chest and legs pieces of the same set kept in storage give the set bonus (only the bonus, not the defense of the pieces).

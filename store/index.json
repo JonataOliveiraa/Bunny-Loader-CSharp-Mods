@@ -3,11 +3,11 @@
   "mods": [
     {
       "uid": "8d0280c2-dbf5-4c66-a2fb-a1e5708dfa7d",
-      "version": "1.2.2",
+      "version": "1.4.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-AcessoriosEmTodoLugar-v1.2.2/AcessoriosEmTodoLugar.bl",
-        "sha256": "17e473a3c255233d56c523937bc94b4987e1ff5c73cbb3357a396bf52e540a70",
-        "size": 87822
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-AccessoriesEverywhere-v1.4.1/AccessoriesEverywhere.bl",
+        "sha256": "bec4967ed35560e125d34199c84134840187e79da075974eb02a7d332452a1ab",
+        "size": 91216
       },
       "files": [
         "manifest.json",
@@ -18,9 +18,9 @@
       ],
       "manifest": {
         "uid": "8d0280c2-dbf5-4c66-a2fb-a1e5708dfa7d",
-        "id": "AcessoriosEmTodoLugar",
-        "name": "Acessórios em Todo Lugar",
-        "version": "1.2.2",
+        "id": "AccessoriesEverywhere",
+        "name": "Accessories Everywhere",
+        "version": "1.4.1",
         "authors": [
           {
             "name": "Sacola [ King of Kings ]",
@@ -29,8 +29,8 @@
           }
         ],
         "category": "Jogabilidade",
-        "summary": "Acessórios e poções no inventário, Porquinho, Cofre, Forja do Defensor e Cofre do Vazio também dão o efeito, sem equipar nem beber.",
-        "updated": "2026-12-01",
+        "summary": "Accessories and potions in your inventory, Piggy Bank, Safe, Defender's Forge, Void Vault and dressers also give their effect, and stored armor gives its set bonus.",
+        "updated": "2026-12-06",
         "blVersion": 3,
         "gameVersion": [
           301720,
