@@ -10,15 +10,29 @@ Summon and sentry weapons can also progress as support equipment: when a player 
 
 ## Attributes gained per level
 
-Bonuses begin after Level 1. Each level gained adds:
+Bonuses begin after Level 1. Every weapon gains the following:
 
-- **+1 flat damage**
-- **+1% total damage**
-- **+1% critical strike chance**
-- **+0.1 weapon scale**, up to a maximum bonus of **+1.0**
-- **+1% use speed**, up to a maximum multiplier of **2x** the weapon's original use speed
+- **+1 flat damage** per level gained
+- **+1% total damage** per level gained
+- **+1% critical strike chance** every **2 levels**
+- **+1% use speed** per level gained, up to a maximum multiplier of **2x** the weapon's original use speed
+- **+0.02 weapon scale** per level gained, up to a maximum bonus of **+1.0** (melee weapons only)
+- **-1% mana cost** per level, up to a maximum reduction of **-75%** (weapons that use mana)
+- **+1 bonus projectile** every **10 levels** (weapons that fire projectiles)
 
-The flat damage and total-damage bonuses are applied together. The weapon tooltip displays the resulting damage and shows the added amount in cyan. Critical chance and use speed also show their cyan bonus. Scale is applied to the weapon but is not displayed in the tooltip.
+### Bonus projectiles
+
+Every 10 levels, a weapon that fires projectiles shoots one extra projectile each time it is used. Each bonus projectile:
+
+- deals **10% of the weapon's damage** (minimum 1)
+- spawns with a slight random position offset
+- hits each enemy only once
+
+Bonus projectiles do not apply to weapons without projectiles, nor to summon, sentry, channeled or buff-summoning weapons. The tooltip shows the bonus projectile line only on weapons that can fire them.
+
+### Tooltip
+
+The weapon tooltip shows the level and EXP, the resulting damage, critical chance, mana cost and use speed, with the amount gained in cyan. Scale is applied to melee weapons but is not displayed in the tooltip.
 
 ## Experience
 

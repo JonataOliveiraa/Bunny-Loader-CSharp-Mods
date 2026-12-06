@@ -10,15 +10,29 @@ Armas de invocação (Summon) e sentinelas (Sentry) também podem evoluir como e
 
 ## Atributos ganhos por nível
 
-Os bônus começam a partir do Nível 2. Cada nível conquistado adiciona:
+Os bônus começam a partir do Nível 2. Toda arma recebe:
 
-- **+1 de dano flat**
-- **+1% de dano total**
-- **+1% de chance de acerto crítico**
-- **+0,1 de escala da arma**, até um bônus máximo de **+1,0**
-- **+1% de velocidade de uso**, até o multiplicador máximo de **2x** a velocidade de uso original da arma
+- **+1 de dano fixo** por nível conquistado
+- **+1% de dano total** por nível conquistado
+- **+1% de chance de acerto crítico** a cada **2 níveis**
+- **+1% de velocidade de uso** por nível conquistado, até o multiplicador máximo de **2x** a velocidade de uso original da arma
+- **+0,02 de escala da arma** por nível conquistado, até um bônus máximo de **+1,0** (somente armas corpo a corpo)
+- **-1% de custo de mana** por nível, até uma redução máxima de **-75%** (armas que usam mana)
+- **+1 projétil bônus** a cada **10 níveis** (armas que disparam projéteis)
 
-Os bônus de dano flat e dano total são aplicados em conjunto. O tooltip da arma exibe o dano resultante e mostra a quantidade adicionada em ciano. Chance crítica e velocidade de uso também exibem seus bônus em ciano. A escala é aplicada à arma, mas não é exibida no tooltip.
+### Projéteis bônus
+
+A cada 10 níveis, uma arma que dispara projéteis lança um projétil extra a cada uso. Cada projétil bônus:
+
+- causa **10% do dano da arma** (mínimo de 1)
+- surge com uma leve variação aleatória de posição
+- acerta cada inimigo apenas uma vez
+
+Projéteis bônus não se aplicam a armas sem projétil, nem a armas de invocação (Summon), sentinelas (Sentry), canalizadas ou que invocam por buff. O tooltip só mostra a linha de projétil bônus em armas que podem dispará-los.
+
+### Tooltip
+
+O tooltip da arma mostra o nível e a EXP, o dano resultante, a chance crítica, o custo de mana e a velocidade de uso, com a quantidade ganha em ciano. A escala é aplicada às armas corpo a corpo, mas não é exibida no tooltip.
 
 ## Experiência
 
