@@ -1,3 +1,7 @@
+1.3.8.9
+
+- Fixed a crash (NullReferenceException) when ghost arrows (Spirit Arrows, Aurelite Arrow, Possessed Arrow) hit an enemy: the ghost form is now set through the projectile data instead of a cast.
+
 1.3.8.8
 
 - Portable bags (Adventurer's, Leather, Silk, ...) and the Alchemist's Bag were rebuilt: contents are stored as plain data instead of long-lived item objects, which fixes duplicated / vanished items.
