@@ -4072,15 +4072,14 @@
     },
     {
       "uid": "a1c6e8d2-7f43-4b91-9d52-6e3a8f0c2b71",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-WeaponLevel-v1.1.0/WeaponLevel.bl",
-        "sha256": "89f7d9485685b17daccd94f10b706773ed2078d7390ba0d819e78f8a89b02aa2",
-        "size": 22117
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-WeaponLevel-v1.2.0/WeaponLevel.bl",
+        "sha256": "8e05c08f91eb963e326fa907414817677590cbd6929350281acbf9776fdcf170",
+        "size": 42331
       },
       "files": [
         "manifest.json",
-        "icon.png",
         "description.md",
         "changelog.md",
         "license.md",
@@ -4091,12 +4090,17 @@
         "uid": "a1c6e8d2-7f43-4b91-9d52-6e3a8f0c2b71",
         "id": "WeaponLevel",
         "name": "Weapon Level",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "authors": [
           {
             "name": "Zayah",
             "role": "Developer",
             "color": "#800FFF"
+          },
+          {
+            "name": "Niltz",
+            "role": "Artist",
+            "color": "#00FFFF"
           }
         ],
         "type": "mod",
