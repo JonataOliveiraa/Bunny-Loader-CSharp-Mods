@@ -1,4 +1,12 @@
 # Update
+## 1.5.0
+- Added Barrel support
+- accessories and potions inside barrels work like the Piggy Bank
+- Multiplayer support for dressers and barrels
+- clients ask the server for the dressers/barrels contents (a client can't see them otherwise)
+- works on a dedicated server, on a phone host and on joining clients
+- Armor pieces in dressers and barrels count for the stored set bonus
+- Vanity-only items no longer count as accessories
 ## 1.4.1
 - Fixed compile error (CS1612) that kept the mod from loading in 1.4.0
 

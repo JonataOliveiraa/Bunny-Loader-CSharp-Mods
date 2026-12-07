@@ -1,5 +1,5 @@
 Every accessory in your inventory, Piggy Bank (and Chester, the Eye Bone pet that
-opens the Piggy Bank), Safe, Defender's Forge, Void Vault or a dresser in the world
+opens the Piggy Bank), Safe, Defender's Forge, Void Vault, or a dresser or barrel in the world
 counts as if it were equipped.
 
 An accessory identical to one you already wear is not counted twice.

@@ -3,11 +3,11 @@
   "mods": [
     {
       "uid": "8d0280c2-dbf5-4c66-a2fb-a1e5708dfa7d",
-      "version": "1.4.1",
+      "version": "1.5.0",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-AccessoriesEverywhere-v1.4.1/AccessoriesEverywhere.bl",
-        "sha256": "bec4967ed35560e125d34199c84134840187e79da075974eb02a7d332452a1ab",
-        "size": 91216
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-AccessoriesEverywhere-v1.5.0/AccessoriesEverywhere.bl",
+        "sha256": "15ddc958b48c69cf18aeba1bfd040ef366b9b9493d465cc4fc7f68ba8e66a0d1",
+        "size": 92921
       },
       "files": [
         "manifest.json",
@@ -20,7 +20,7 @@
         "uid": "8d0280c2-dbf5-4c66-a2fb-a1e5708dfa7d",
         "id": "AccessoriesEverywhere",
         "name": "Accessories Everywhere",
-        "version": "1.4.1",
+        "version": "1.5.0",
         "authors": [
           {
             "name": "Sacola [ King of Kings ]",
@@ -29,8 +29,8 @@
           }
         ],
         "category": "Jogabilidade",
-        "summary": "Accessories and potions in your inventory, Piggy Bank, Safe, Defender's Forge, Void Vault and dressers also give their effect, and stored armor gives its set bonus.",
-        "updated": "2026-12-06",
+        "summary": "Accessories and potions in your inventory, Piggy Bank, Safe, Defender's Forge, Void Vault, dressers and barrels also give their effect, and stored armor gives its set bonus.",
+        "updated": "2026-12-07",
         "blVersion": 3,
         "gameVersion": [
           301720,

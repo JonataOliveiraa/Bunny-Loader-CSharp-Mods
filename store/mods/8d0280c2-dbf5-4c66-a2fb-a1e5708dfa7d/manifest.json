@@ -2,7 +2,7 @@
   "uid": "8d0280c2-dbf5-4c66-a2fb-a1e5708dfa7d",
   "id": "AccessoriesEverywhere",
   "name": "Accessories Everywhere",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "authors": [
     {
       "name": "Sacola [ King of Kings ]",
@@ -11,8 +11,8 @@
     }
   ],
   "category": "Jogabilidade",
-  "summary": "Accessories and potions in your inventory, Piggy Bank, Safe, Defender's Forge, Void Vault and dressers also give their effect, and stored armor gives its set bonus.",
-  "updated": "2026-12-06",
+  "summary": "Accessories and potions in your inventory, Piggy Bank, Safe, Defender's Forge, Void Vault, dressers and barrels also give their effect, and stored armor gives its set bonus.",
+  "updated": "2026-12-07",
   "blVersion": 3,
   "gameVersion": [
     301720,
