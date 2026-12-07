@@ -1,3 +1,7 @@
+# ⚠️ PORT NÃO OFICIAL / UNOFFICIAL PORT
+
+---
+
                     GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
 

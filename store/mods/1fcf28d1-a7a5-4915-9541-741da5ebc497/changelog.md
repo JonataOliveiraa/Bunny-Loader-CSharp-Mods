@@ -1,5 +1,9 @@
 # Novidades
 
+## 2.4.10 - 2026-12-07
+
+- Aviso de port não oficial adicionado na descrição e na licença.
+
 ## 2.4.6 - 2026-12-06
 
 - Bugs arrumados.

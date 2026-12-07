@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.4.10 - 2026-12-07
+
+- Unofficial port notice added to the description and the license.
+
 ## 2.4.6 - 2026-12-06
 
 - Bugs fixed.

@@ -717,11 +717,11 @@
     },
     {
       "uid": "1fcf28d1-a7a5-4915-9541-741da5ebc497",
-      "version": "2.4.6",
+      "version": "2.4.10",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-DartGunsPlus-v2.4.6/DartGunsPlus.bl",
-        "sha256": "3e9741014d5701cffd1482f49429eb9200428e19a6b2b0b9fee34fb41562db94",
-        "size": 1288402
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-DartGunsPlus-v2.4.10/DartGunsPlus.bl",
+        "sha256": "b6c801a7c422fefcf8d38547037984184254ad962e1c523a2017e366902ff48f",
+        "size": 1288877
       },
       "files": [
         "manifest.json",
@@ -741,7 +741,7 @@
         "uid": "1fcf28d1-a7a5-4915-9541-741da5ebc497",
         "id": "DartGunsPlus",
         "name": "DartGuns+",
-        "version": "2.4.6",
+        "version": "2.4.10",
         "authors": [
           {
             "name": "itstruce",
