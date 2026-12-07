@@ -3527,6 +3527,31 @@
       "publishedAt": "2026-12-02T11:50:55Z"
     },
     {
+      "uid": "a8f4c21e-6d93-4b7a-9e12-5c8b3f41d90a",
+      "version": "50.2.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-teditmobile-v50.2.0/teditmobile.bl",
+        "sha256": "d270de7c9371c1e698a8d45cd468a9d918a22fd63c1a752dc4de1fecf591fb2d",
+        "size": 501604
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md"
+      ],
+      "manifest": {
+        "uid": "a8f4c21e-6d93-4b7a-9e12-5c8b3f41d90a",
+        "id": "teditmobile",
+        "name": "TEdit Mobile",
+        "version": "50.2.0",
+        "author": "nethargith & FR",
+        "type": "mod",
+        "blVersion": 3
+      },
+      "publishedAt": "2026-12-07T10:17:49Z"
+    },
+    {
       "uid": "8de902a2-3816-4a6b-91f8-ab80a0ce0f57",
       "version": "2.0.3",
       "download": {
