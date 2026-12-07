@@ -1,3 +1,9 @@
+1.3.8.10
+
+- Fixed a crash (KeyNotFoundException) in the Witch enchantment code when an enemy died while the held item had no enchantment data.
+
+- The mod description now says that Abyssal mode works only in Master mode.
+
 1.3.8.9
 
 - Fixed a crash (NullReferenceException) when ghost arrows (Spirit Arrows, Aurelite Arrow, Possessed Arrow) hit an enemy: the ghost form is now set through the projectile data instead of a cast.
