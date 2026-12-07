@@ -3486,11 +3486,11 @@
     },
     {
       "uid": "ed077a6f-3370-4f36-b9fb-9b3d802c98f9",
-      "version": "1.3.4",
+      "version": "1.3.6",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-dmctaleslite-v1.3.4/dmctaleslite.bl",
-        "sha256": "1a012bb8aecf5134af8dee59a1b4fd9cf94e18a96c7b0587bb2fc1f755524e71",
-        "size": 11054262
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-dmctaleslite-v1.3.6/dmctaleslite.bl",
+        "sha256": "69bf88f57e57a6515c8e0511e1f824427a0b5a6029335851ff19ae73e00606ad",
+        "size": 11004806
       },
       "files": [
         "manifest.json",
@@ -3504,7 +3504,7 @@
         "uid": "ed077a6f-3370-4f36-b9fb-9b3d802c98f9",
         "id": "dmctaleslite",
         "name": "Tales of Devil May Cry: Lite Version",
-        "version": "1.3.4",
+        "version": "1.3.6",
         "authors": [
           {
             "name": "kanevoid20",
@@ -3513,7 +3513,7 @@
         ],
         "category": "Itens",
         "summary": "The lite edition of Tales of DMC: only Vergil's Yamato (forged from boss fragments) and the Vergil boss fight with his Qliphoth arena.",
-        "license": "All original (inspired by Bury the Light, Stars Above)",
+        "license": "Original code and art; all music belongs to Capcom (fan project, not for sale)",
         "updated": "2026-12-01",
         "blVersion": 3,
         "gameVersion": [

@@ -1,3 +1,10 @@
+## 1.3.6
+- Performance with lighting mods: the Yamato's slashes and their dust no longer light the scene one by one. A small system lights at most 6 of them per tick (lag was reported with Lights And Shadows and shaders on, when a swing hit about 50 slimes).
+
+## 1.3.5
+- Performance: hit effects now have a per-tick budget, so a swing that hits dozens of enemies at once no longer spawns dozens of dust rings and Judgement follow-up flurries in the same moment (the damage is unchanged). Reported as lag when fighting about 50 slimes.
+- Credits: the license and description now say that all music in the mod belongs to Capcom and is not original work.
+
 ## 1.3.4
 - The Qliphoth sky no longer depends on the subworld library: while you are in the arena the game is told the surface reaches below it, so it draws the Qliphoth sky itself, and the night is held. Both are restored when you return to the overworld.
 
