@@ -2488,45 +2488,6 @@
       "publishedAt": "2026-12-04T04:05:24Z"
     },
     {
-      "uid": "7b0d1f3c-5a2e-4c6e-9d11-3a8e5c0f2b71",
-      "version": "0.93.1",
-      "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-novaremnant-v0.93.1/novaremnant.bl",
-        "sha256": "179f03ec1298cb7fecedf404ddd849a40ae7aced843ddf32b4a52152888b85cd",
-        "size": 29345732
-      },
-      "files": [
-        "manifest.json",
-        "icon.png"
-      ],
-      "manifest": {
-        "uid": "7b0d1f3c-5a2e-4c6e-9d11-3a8e5c0f2b71",
-        "id": "novaremnant",
-        "name": "Nova Remnant",
-        "version": "0.93.1",
-        "authors": [
-          {
-            "name": "kanevoid20",
-            "role": "Creator"
-          }
-        ],
-        "category": "Itens",
-        "summary": "A celestial pre-Hardmode mod: the Fallen Expanse biome, the Hollow Star boss and four Starforged weapons.",
-        "license": "Original (beam assets used with permission, see Credits.txt)",
-        "updated": "2026-12-01",
-        "blVersion": 3,
-        "gameVersion": [
-          301720,
-          301720
-        ],
-        "entry": "novaremnant.cs",
-        "dependencies": [
-          "SubworldAPI"
-        ]
-      },
-      "publishedAt": "2026-11-30T21:56:42Z"
-    },
-    {
       "uid": "421e4df1-c2d7-45ec-86ec-563ccc597273",
       "version": "2.0.2",
       "download": {
