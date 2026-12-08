@@ -310,6 +310,36 @@
       "publishedAt": "2026-11-16T08:58:17Z"
     },
     {
+      "uid": "56f99731-dd30-4eb6-b14c-fc9bc7d4a812",
+      "version": "1.0.18",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-cain_better_mobile_experience-v1.0.18/cain_better_mobile_experience.bl",
+        "sha256": "d450c591b883fe6b29ec4737b233ac5af40aca778068416d5b5974173d6cea8a",
+        "size": 9633
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md"
+      ],
+      "manifest": {
+        "uid": "56f99731-dd30-4eb6-b14c-fc9bc7d4a812",
+        "id": "cain_better_mobile_experience",
+        "name": "better mobile experience",
+        "version": "1.0.18",
+        "author": "cain",
+        "type": "mod",
+        "blVersion": 3,
+        "links": [
+          {
+            "title": "GitHub",
+            "url": "https://github.com/lei1737524550/Better-Mobile-Experience"
+          }
+        ]
+      },
+      "publishedAt": "2026-12-08T18:28:35Z"
+    },
+    {
       "uid": "5bd9553e-8439-4ddb-a12c-805b34b855e8",
       "version": "2.0.4",
       "download": {
