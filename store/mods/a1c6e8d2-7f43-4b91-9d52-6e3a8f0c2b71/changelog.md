@@ -1,12 +1,17 @@
 # Changelog
 
-## 1.2.0
+## 1.2.3
 
 # New
 
 • Socket System: At levels 10, 25, and 50, it unlocks socket slots where gems can be placed.
 
 • Items:  Socket Anvil and Forge Hammer
+
+# Fixes
+• Summon and Sentry Damages
+
+• Anvil Duplication and Ghost Items
 
 ## 1.1.0
 
