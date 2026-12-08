@@ -3834,15 +3834,16 @@
     },
     {
       "uid": "a1c6e8d2-7f43-4b91-9d52-6e3a8f0c2b71",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-WeaponLevel-v1.2.2/WeaponLevel.bl",
-        "sha256": "c9661e544395f12a7f41457deede888bd1f69e12025e22309209a77bb5683120",
-        "size": 42831
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-WeaponLevel-v1.2.3/WeaponLevel.bl",
+        "sha256": "6f0aea2728c8cd9b0ae38562f8f11d0b244c206d6cefaf0acb73bfc1f7a7621e",
+        "size": 53505
       },
       "files": [
         "manifest.json",
         "icon.png",
+        "banner.png",
         "description.md",
         "changelog.md",
         "license.md",
@@ -3853,7 +3854,7 @@
         "uid": "a1c6e8d2-7f43-4b91-9d52-6e3a8f0c2b71",
         "id": "WeaponLevel",
         "name": "Weapon Level",
-        "version": "1.2.2",
+        "version": "1.2.3",
         "authors": [
           {
             "name": "Zayah",
