@@ -1,0 +1,92 @@
+{
+  "uid": "9d13fa55-cd9b-4f63-8bd7-fc6f570ac237",
+  "id": "ruyipreview",
+  "name": "Ruyi Golden Cudgel - Mobile",
+  "version": "1.0.0",
+  "type": "mod",
+  "authors": [
+    {
+      "name": "诡异妖刀",
+      "role": "Original PC mod creator · code, art, sound, effects",
+      "color": "#FFD046",
+      "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3350746441"
+    },
+    {
+      "name": "Falb",
+      "role": "Mobile port, touch controls, mobile balance · Discord: falb26",
+      "color": "#7FD4FF",
+      "link": "https://steamcommunity.com/profiles/76561199246450766/"
+    }
+  ],
+  "category": "Gameplay",
+  "summary": "Original PC mod · 诡异妖刀 (3350746441)\nMobile port and support · Falb · Bunny Loader Community",
+  "updated": "2026-12-10",
+  "blVersion": 3,
+  "dependencies": [],
+  "links": [
+    {
+      "title": "Original Steam Workshop mod",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3350746441"
+    },
+    {
+      "title": "Report a bug · Falb on Steam",
+      "url": "https://steamcommunity.com/profiles/76561199246450766/"
+    },
+    {
+      "title": "Falb on TikTok",
+      "url": "https://www.tiktok.com/@sentientego"
+    }
+  ],
+  "localizedSummaries": {
+    "en-US": "Original PC mod · 诡异妖刀 (3350746441)\nMobile port and support · Falb · Bunny Loader Community",
+    "de-DE": "PC-Original · 诡异妖刀 (3350746441)\nMobilport und Support · Falb · Bunny Loader Community",
+    "it-IT": "Mod originale per PC · 诡异妖刀 (3350746441)\nPort mobile e assistenza · Falb · Bunny Loader Community",
+    "fr-FR": "Mod PC original · 诡异妖刀 (3350746441)\nPortage mobile et assistance · Falb · Bunny Loader Community",
+    "es-ES": "Mod original de PC · 诡异妖刀 (3350746441)\nVersión móvil y soporte · Falb · Bunny Loader Community",
+    "ru-RU": "Автор оригинала для ПК · 诡异妖刀 (3350746441)\nМобильная версия и поддержка · Falb · Bunny Loader Community",
+    "pt-BR": "Mod original de PC · 诡异妖刀 (3350746441)\nVersão móvel e suporte · Falb · Bunny Loader Community",
+    "pl-PL": "Oryginalny mod na PC · 诡异妖刀 (3350746441)\nWersja mobilna i pomoc · Falb · Bunny Loader Community",
+    "ja-JP": "PC原作 · 诡异妖刀 (3350746441)\n移植・サポート · Falb · Bunny Loader Community",
+    "ko-KR": "PC 원작 · 诡异妖刀 (3350746441)\n모바일 이식 및 지원 · Falb · Bunny Loader Community",
+    "zh-Hans": "PC原作者 · 诡异妖刀 (3350746441)\n移动移植与支持 · Falb · Bunny Loader Community",
+    "zh-Hant": "PC原作者 · 诡异妖刀 (3350746441)\n移動移植與支持 · Falb · Bunny Loader Community",
+    "zh-TW": "PC原作者 · 诡异妖刀 (3350746441)\n移動移植與支持 · Falb · Bunny Loader Community",
+    "th-TH": "ม็อดต้นฉบับบน PC · 诡异妖刀 (3350746441)\nพอร์ตมือถือและการสนับสนุน · Falb · Bunny Loader Community",
+    "vi-VN": "Mod gốc trên PC · 诡异妖刀 (3350746441)\nBản chuyển sang di động và hỗ trợ · Falb · Bunny Loader Community"
+  },
+  "localizedNames": {
+    "en-US": "Ruyi Golden Cudgel · Mobile",
+    "de-DE": "Ruyis Goldstab · Mobile",
+    "it-IT": "Bastone dorato Ruyi · Mobile",
+    "fr-FR": "Bâton doré Ruyi · Mobile",
+    "es-ES": "Bastón dorado Ruyi · Mobile",
+    "ru-RU": "Золотой посох Жуи · Mobile",
+    "pt-BR": "Bastão dourado Ruyi · Mobile",
+    "pl-PL": "Złoty kij Ruyi · Mobile",
+    "ja-JP": "如意金箍棒 · Mobile",
+    "ko-KR": "여의금고봉 · Mobile",
+    "zh-Hans": "如意金箍棒 · Mobile",
+    "zh-Hant": "如意金箍棒 · Mobile",
+    "zh-TW": "如意金箍棒 · Mobile",
+    "th-TH": "ไม้เท้าทองคำรูยี · Mobile",
+    "vi-VN": "Như Ý Kim Cô Bổng · Mobile"
+  },
+  "license": "All rights reserved",
+  "theme": {
+    "accent": "#FFD046",
+    "panel": "#33141A",
+    "text": "#F4E7D2",
+    "heading": "#FFE08A",
+    "button": "#7C2228",
+    "buttonText": "#FFEFC2",
+    "background": "background.jpg",
+    "backgroundMode": "cover",
+    "backgroundDim": 0.4
+  },
+  "pages": [
+    {
+      "title": "Balance",
+      "file": "docs/balance.md"
+    }
+  ]
+}
