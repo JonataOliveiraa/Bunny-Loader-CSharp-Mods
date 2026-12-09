@@ -43,43 +43,51 @@
     },
     {
       "uid": "7d2e5b90-3a14-4c8f-9e61-b5a0c4d7f213",
-      "version": "1.1.5",
+      "version": "1.2.0",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-aimbotmod-v1.1.5/aimbotmod.bl",
-        "sha256": "e8f6222f19889956dab4d5a412fea63d042ed41d08e072785910005eb7e8cc8d",
-        "size": 112485
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-aimbotmod-v1.2.0/aimbotmod.bl",
+        "sha256": "11a32518a3837283ecb957bed7a1885b28ba5c20b12a9ccbce77214677457ee7",
+        "size": 83729
       },
       "files": [
         "manifest.json",
         "icon.png",
         "description.md",
-        "changelog.md",
-        "license.md"
+        "license.md",
+        "authors/rayan.png"
       ],
       "manifest": {
         "uid": "7d2e5b90-3a14-4c8f-9e61-b5a0c4d7f213",
         "id": "aimbotmod",
         "name": "Aimbot",
-        "version": "1.1.5",
+        "type": "mod",
+        "version": "1.2.0",
         "authors": [
           {
             "name": "Rayan",
             "role": "Creator & Developer",
-            "color": "#46ff78"
+            "avatar": "rayan.png",
+            "color": "#46ff78",
+            "link": "https://youtube.com/@moon_r19"
           }
         ],
         "category": "Content",
-        "summary": "A touch-button toggle that redirects eligible friendly projectiles once toward the nearest valid enemy.",
-        "description": "Aimbot for Terraria Mobile using Bunny Loader 3. Tap the in-game touch button to toggle aiming ON or OFF.",
-        "license": "MIT",
-        "updated": "2026-12-01",
+        "summary": "A touch-button toggle that redirects eligible friendly projectiles toward valid enemies, with configurable range, priority, line-of-sight, prediction, and soft homing.",
+        "description": "Aimbot for Terraria Mobile using Bunny Loader 3. Tap the in-game touch button to toggle aiming ON or OFF, and customize options in Mod Configuration.",
+        "license": "All Rights Reserved",
+        "updated": "2026-12-09",
         "blVersion": 3,
         "gameVersion": [
           301720,
           301720
         ],
         "dependencies": [],
-        "links": []
+        "links": [
+          {
+            "title": "YouTube",
+            "url": "https://youtube.com/@moon_r19"
+          }
+        ]
       },
       "publishedAt": "2026-11-30T21:57:01Z"
     },

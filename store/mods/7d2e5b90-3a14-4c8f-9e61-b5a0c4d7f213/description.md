@@ -1,43 +1,47 @@
-# Aimbot
+Never miss a shot in the heat of battle. **Aimbot** brings smart, customizable projectile targeting to **Terraria Mobile**, letting you toggle auto-aim on or off with a single tap and tailor every rule to your playstyle.
 
-A projectile-aiming toggle for Terraria Mobile running with Bunny Loader 3.
+> [!IMPORTANT]
+> **Aimbot v1.2.0** — Built in C# for Bunny Loader 3 and tuned for mobile play.
+> Includes full **Mod Configuration** support with adjustable range, target priority, line-of-sight checks, movement prediction, and optional soft homing. Open **Pause > Mod Configuration** to customize it anytime.
 
-Tap the in-game Aimbot button to switch the feature ON or OFF. When enabled, eligible friendly projectiles fired by the local player are redirected once, on their first AI update, toward the nearest valid enemy within 1100 pixels. This is one-time redirection, not continuous homing.
+> [!TIP]
+> Add **AimbotToggle** to your **Custom** touch layout so you can switch aiming ON or OFF instantly during boss fights or farming.
 
-## Creator
-Rayan — Creator & Developer.
+## Controls
 
-## Add the Aimbot Button to Your Screen
+| Button | How it works |
+|:---|:---|
+| **AimbotToggle** | Tap once to switch Aimbot **ON** or **OFF** |
 
-The mod must already be enabled in Bunny Loader. These steps place its button in your Terraria touch controls.
+## Targeting Modes
 
-1. Open a world in Terraria.
-2. Open the in-game **Pause** menu.
-3. Tap **Controls**.
-4. Choose a **Custom** control layout. The Simple and Advanced layouts cannot be edited.
-5. Tap **Edit**.
-6. At the top of the editor, tap **Button**.
-7. Tap the part of the screen where you want the Aimbot button to appear.
-8. In the button settings panel, tap **Unbound**.
-9. Open **Mod buttons** in the action list.
-10. Find and select **AimbotToggle** (the Aimbot mod button).
-11. Adjust the button size or move it to a convenient position.
-12. Tap **Apply** to save the layout.
-13. Return to the world. The Aimbot button should now be visible on your screen.
+- **Nearest** — Locks onto the closest valid enemy within your configured range.
+- **Bosses First** — Prioritizes active bosses over regular enemies so your shots stay focused on the main threat.
+- **Lowest HP** — Targets the weakest nearby enemy first to clear crowds faster.
 
-## Move or Remove the Button
+## Features & Settings
 
-- To move it, reopen **Pause > Controls > Custom > Edit**, then hold and drag the button.
-- To change its size or assigned action, tap the button in the editor.
-- To remove it from the screen, select it in the editor and choose **Delete Control**.
+All options can be adjusted live from **Pause > Mod Configuration**:
 
-## Use the Button
+- **Target Range** — Adjust lock-on distance from `300` to `2500` pixels (default: `1100`).
+- **Line of Sight** — Ignores enemies behind solid blocks for non-piercing projectiles so shots aren't wasted on walls.
+- **Lead Target** — Predicts enemy velocity to intercept fast-moving targets and bosses.
+- **Ignore Critters** — Skips harmless critters such as bunnies and birds.
+- **Soft Homing** — Smoothly curves projectiles toward the target over time instead of a single instant redirect, with adjustable **Turn Speed**.
+- **Floating Toggle Text** — Displays **ON / OFF** text above your character instead of flooding chat.
 
-- Tap once: **Aimbot ON**.
-- Tap again: **Aimbot OFF**.
-- The game chat displays the current state.
+## Setup Guide
 
-If the button does not appear, confirm that Aimbot is enabled, that you selected a Custom layout, and that **AimbotToggle** was selected under **Mod buttons**. After editing, use **Save & Exit** when leaving the world so the game keeps the new control layout.
+1. Open a world in Terraria and tap **Pause > Controls**.
+2. Choose the **Custom** layout (Simple and Advanced cannot be edited) and tap **Edit**.
+3. Tap **Button** at the top, then tap where you want the toggle button on your screen.
+4. Tap **Unbound > Mod buttons** and select **AimbotToggle**.
+5. Adjust its size and position, tap **Apply**, and use **Save & Exit** when leaving the world so your layout stays saved.
 
 ## Compatibility
-Bunny Loader 3. Game version metadata: 301720.
+
+Minions, sentries, and special projectiles (yoyos, boomerangs, and held weapons) are automatically excluded so they keep their normal behavior.
+
+## Credits
+
+**Aimbot** is created by **Rayan** for Bunny Loader (Terraria Mobile).
