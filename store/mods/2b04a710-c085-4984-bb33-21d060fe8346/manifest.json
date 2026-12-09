@@ -1,0 +1,31 @@
+{
+  "uid": "2b04a710-c085-4984-bb33-21d060fe8346",
+  "id": "prism_light",
+  "name": "Prism Light",
+  "version": "1.0.0",
+  "authors": [
+      {
+          "name": "OVX",
+          "role": "Owner",
+          "color": "#211d35",
+          "link": "https://discord.gg/bZkh5GpR",
+          "avatar": "ovx.png"
+      }
+  ],
+  "type": "mod",
+  "blVersion": 3,
+  "category": "Shader",
+  "license": "All rights reserved",
+"theme": {
+  "accent": "#A78BFA",
+  "panel": "#211D35",
+  "text": "#E5E7EB",
+  "heading": "#C4B5FD",
+  "button": "#7C3AED",
+  "buttonText": "#FFFFFF",
+  "background": "#100D1C",
+  "backgroundMode": "",
+  "backgroundScale": null,
+  "backgroundDim": null
+  }
+}

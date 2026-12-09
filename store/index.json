@@ -2789,6 +2789,57 @@
       "publishedAt": "2026-11-16T09:00:01Z"
     },
     {
+      "uid": "2b04a710-c085-4984-bb33-21d060fe8346",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-prism_light-v1.0.0/prism_light.bl",
+        "sha256": "ae0d3b640dc6739c3d1f797b2dd72664eb878c65bb34e46ce3a8a228ca284c8c",
+        "size": 686441
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "authors/ovx.png",
+        "preview.jpg"
+      ],
+      "manifest": {
+        "uid": "2b04a710-c085-4984-bb33-21d060fe8346",
+        "id": "prism_light",
+        "name": "Prism Light",
+        "version": "1.0.0",
+        "authors": [
+          {
+            "name": "OVX",
+            "role": "Owner",
+            "color": "#211d35",
+            "link": "https://discord.gg/bZkh5GpR",
+            "avatar": "ovx.png"
+          }
+        ],
+        "type": "mod",
+        "blVersion": 3,
+        "category": "Shader",
+        "license": "All rights reserved",
+        "theme": {
+          "accent": "#A78BFA",
+          "panel": "#211D35",
+          "text": "#E5E7EB",
+          "heading": "#C4B5FD",
+          "button": "#7C3AED",
+          "buttonText": "#FFFFFF",
+          "background": "#100D1C",
+          "backgroundMode": "",
+          "backgroundScale": null,
+          "backgroundDim": null
+        }
+      },
+      "publishedAt": "2026-12-09T17:16:03Z"
+    },
+    {
       "uid": "d6e7c86f-ed27-441f-954b-6adc7b7da32a",
       "version": "0.1.5",
       "download": {
