@@ -13,6 +13,20 @@ Publicado com a permissão do autor original.
 
 Também pode funcionar junto com outros mods 😉
 
+## Onde estão os botões?
+
+> [!IMPORTANT]
+> O jogo não coloca sozinho os botões do bastão. Adicione-os uma vez assim:
+
+1. Abra as configurações ("Settings") e a aba "Touch".
+2. Abra "Touch Controls" (Edit).
+3. Escolha "Custom" e toque no ícone do lápis (Edit).
+4. Toque em "Button" e depois em qualquer ponto da tela: aparece um novo botão amarelo "Unbound".
+5. Toque nesse botão e defina o que ele faz: role até "Mod buttons" e escolha um botão do bastão.
+6. Repita para cada botão que quiser e arraste-os para onde seus polegares alcançam.
+
+Para começar, adicione estes quatro: Continuação, Ataque pesado, Golpe aéreo, Alternar postura. A lista completa está na tabela abaixo. O ataque em si usa o botão "Use Item" do próprio jogo.
+
 ## Controles
 
 | Controles | Guia de técnicas |

@@ -13,6 +13,20 @@ Pubblicato con il permesso dell'autore originale.
 
 Potrebbe funzionare anche insieme ad altre mod 😉
 
+## Dove sono i pulsanti?
+
+> [!IMPORTANT]
+> Il gioco non posiziona da solo i pulsanti del bastone. Aggiungili una volta così:
+
+1. Apri le impostazioni ("Settings") e la scheda "Touch".
+2. Apri "Touch Controls" (Edit).
+3. Scegli "Custom", poi tocca l'icona della matita (Edit).
+4. Tocca "Button", poi tocca un punto qualsiasi dello schermo: compare un nuovo pulsante giallo "Unbound".
+5. Tocca quel pulsante e scegli cosa fa: scorri fino a "Mod buttons" e scegli un pulsante del bastone.
+6. Ripeti per ogni pulsante che vuoi e trascinali dove arrivano i pollici.
+
+Per iniziare, aggiungi questi quattro: Colpo concatenato, Attacco pesante, Schianto, Cambia posizione. L'elenco completo è nella tabella qui sotto. L'attacco stesso usa il pulsante "Use Item" del gioco.
+
 ## Comandi
 
 | Comandi | Guida alle tecniche |

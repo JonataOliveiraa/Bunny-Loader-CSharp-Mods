@@ -13,6 +13,20 @@ Publié avec l'autorisation de l'auteur original.
 
 Peut aussi fonctionner avec d'autres mods 😉
 
+## Où sont les boutons ?
+
+> [!IMPORTANT]
+> Le jeu ne place pas lui-même les boutons du bâton. Ajoutez-les une fois, ainsi :
+
+1. Ouvrez les réglages ("Settings"), puis l'onglet "Touch".
+2. Ouvrez "Touch Controls" (Edit).
+3. Choisissez "Custom", puis touchez l'icône du crayon (Edit).
+4. Touchez "Button", puis touchez n'importe où sur l'écran : un nouveau bouton jaune "Unbound" apparaît.
+5. Touchez ce bouton et choisissez son rôle : faites défiler jusqu'à "Mod buttons" et prenez un bouton du bâton.
+6. Recommencez pour chaque bouton voulu et glissez-les là où vos pouces arrivent.
+
+Pour commencer, ajoutez ces quatre : Enchaînement, Attaque lourde, Frappe plongeante, Changer de posture. La liste complète est dans le tableau ci-dessous. L'attaque elle-même utilise le bouton "Use Item" du jeu.
+
 ## Commandes
 
 | Commandes | Guide des techniques |

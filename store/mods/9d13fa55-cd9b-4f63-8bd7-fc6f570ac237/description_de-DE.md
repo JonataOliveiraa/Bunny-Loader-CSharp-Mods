@@ -13,6 +13,20 @@ Mit Erlaubnis des Originalautors veröffentlicht.
 
 Funktioniert eventuell auch zusammen mit anderen Mods 😉
 
+## Wo sind die Tasten?
+
+> [!IMPORTANT]
+> Das Spiel platziert die Tasten des Stabs nicht von selbst. Einmal hinzufügen, so geht es:
+
+1. Öffne die Einstellungen ("Settings") und dann den Reiter "Touch".
+2. Öffne "Touch Controls" (Bearbeiten).
+3. Wähle "Custom" und tippe auf das Stiftsymbol (Bearbeiten).
+4. Tippe auf "Button" und dann irgendwo auf den Bildschirm: Dort erscheint eine neue gelbe Taste "Unbound".
+5. Tippe auf diese Taste und lege fest, was sie tut: Scrolle zu "Mod buttons" und wähle eine Stab-Taste.
+6. Wiederhole das für jede gewünschte Taste und ziehe sie dorthin, wo deine Daumen hinkommen.
+
+Zum Start diese vier: Folgeangriff, Schwerer Angriff, Sturzschlag, Haltung wechseln. Die vollständige Liste steht in der Tabelle unten. Der Angriff selbst nutzt die Taste "Use Item" des Spiels.
+
 ## Steuerung
 
 | Steuerung | Techniken |

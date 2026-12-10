@@ -1,4 +1,4 @@
-# cn914780
+# 如意金箍棒
 
 PC原作者 · 诡异妖刀 (3350746441)  
 移動移植與支持 · Falb · Bunny Loader Community  
@@ -9,27 +9,41 @@ PC原作者 · 诡异妖刀 (3350746441)
 > 玩家自製的移動版移植。招式、美術、音效與特效均為诡异妖刀的作品。
 
 > [!TIP]
-> 初次上手？長按攻擊，在任意輕cn6c891d後立刻按切手技。
+> 初次上手？長按攻擊，在任意輕棍後立刻按切手技。
 
 也許還能和其他模組一起使用 😉
+
+## 按鍵在哪裡？
+
+> [!IMPORTANT]
+> 遊戲不會自動放置棍的按鍵，需要你自己新增一次：
+
+1. 開啟設定（"Settings"），進入 "Touch" 分頁。
+2. 開啟 "Touch Controls"（Edit）。
+3. 選擇 "Custom"，然後點鉛筆圖示（Edit）。
+4. 點 "Button"，再點螢幕任意位置：那裡會出現一個黃色的新 "Unbound" 按鍵。
+5. 點這個按鍵並設定它的功能：捲動到 "Mod buttons"，選擇一個棍的按鍵。
+6. 想要幾個就重複幾次，並把它們拖到拇指搆得到的位置。
+
+新手先新增這四個：切手技、重棍、墜棍、切換棍式。完整清單見下表。 攻擊本身使用遊戲內建的 "Use Item" 按鍵。
 
 ## 操作
 
 | 操作 | 招式說明 |
 |:--|:--|
-| ![](Assets/TouchButtons/Cleave.png) 劈cn6c891d式 · ![](Assets/TouchButtons/Pillar.png) 立cn6c891d式 · ![](Assets/TouchButtons/Thrust.png) 戳cn6c891d式 · ![](Assets/TouchButtons/CycleStance.png) 切換cn6c891d式 | 先選cn6c891d式，再按重cn6c891d，連招中也可以。 |
-| ![](Assets/TouchButtons/Heavy.png) 重cn6c891d | 重cn6c891d消耗100cn6c891d勢，擊敗月總後減至50。 |
-| ![](Assets/TouchButtons/FollowUp.png) 切手技 | 輕cn6c891d後60刻內按切手技，消耗20cn6c891d勢。 |
-| ![](Assets/TouchButtons/Slam.png) 墜cn6c891d | 空中按墜cn6c891d消耗30，直直向下砸。 |
-| ![](Assets/TouchButtons/Whirl.png) cn6c891d花 · ![](Assets/TouchButtons/Throw.png) 投擲金箍棒 | 長按cn6c891d花60刻，鬆手飛cn6c891d。 提示就緒後，按攻擊或投擲也能飛cn6c891d。 cn6c891d花起手免費，反彈每枚敵彈消耗5。 設置可啓用原版起手消耗10cn6c891d勢。 |
-| ![](Assets/TouchButtons/Parry.png) 振刀 · ![](Assets/TouchButtons/Dodge.png) 翻滾 | 振刀成功回滿cn6c891d勢，翻滾消耗20。 |
+| ![](Assets/TouchButtons/Cleave.png) 劈棍式 · ![](Assets/TouchButtons/Pillar.png) 立棍式 · ![](Assets/TouchButtons/Thrust.png) 戳棍式 · ![](Assets/TouchButtons/CycleStance.png) 切換棍式 | 先選棍式，再按重棍，連招中也可以。 |
+| ![](Assets/TouchButtons/Heavy.png) 重棍 | 重棍消耗100棍勢，擊敗月總後減至50。 |
+| ![](Assets/TouchButtons/FollowUp.png) 切手技 | 輕棍後60刻內按切手技，消耗20棍勢。 |
+| ![](Assets/TouchButtons/Slam.png) 墜棍 | 空中按墜棍消耗30，直直向下砸。 |
+| ![](Assets/TouchButtons/Whirl.png) 棍花 · ![](Assets/TouchButtons/Throw.png) 投擲金箍棒 | 長按棍花60刻，鬆手飛棍。 提示就緒後，按攻擊或投擲也能飛棍。 棍花起手免費，反彈每枚敵彈消耗5。 設置可啓用原版起手消耗10棍勢。 |
+| ![](Assets/TouchButtons/Parry.png) 振刀 · ![](Assets/TouchButtons/Dodge.png) 翻滾 | 振刀成功回滿棍勢，翻滾消耗20。 |
 
-副攻擊加上爲重cn6c891d，加下爲空中墜cn6c891d。  
+副攻擊加上爲重棍，加下爲空中墜棍。  
 連招中不按上下，副攻擊即切手。
 
-## 輕cn6c891d連招與切手技
+## 輕棍連招與切手技
 
-長按攻擊，依次打出四段輕cn6c891d。
+長按攻擊，依次打出四段輕棍。
 
 - 一段→突進戳刺；長按攻擊繼續連刺。
 - 二段→騰身蓄力劈擊。

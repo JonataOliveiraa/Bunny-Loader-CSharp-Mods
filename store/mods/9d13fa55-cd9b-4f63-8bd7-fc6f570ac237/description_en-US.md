@@ -13,6 +13,20 @@ Released with the original author's permission.
 
 May also work alongside other mods 😉
 
+## Where are the buttons?
+
+> [!IMPORTANT]
+> The game does not place the staff's buttons for you. Add them once, like this:
+
+1. Open Settings, then the "Touch" tab.
+2. Open "Touch Controls" (Edit).
+3. Choose "Custom", then tap the pencil icon (Edit).
+4. Tap "Button", then tap anywhere on the screen: a new yellow "Unbound" button appears there.
+5. Tap that button and set what it does: scroll to "Mod buttons" and pick a staff button.
+6. Repeat for each button you want, and drag them where your thumbs reach.
+
+To start, add these four: Follow-Up, Heavy Attack, Slam, Cycle Stance. The full list is in the table below. The attack itself uses the game's own Use Item button.
+
 ## Controls
 
 | Controls | Technique guide |

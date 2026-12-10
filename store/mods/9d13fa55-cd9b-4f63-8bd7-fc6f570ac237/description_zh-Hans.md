@@ -1,4 +1,4 @@
-# cn914780
+# 如意金箍棒
 
 PC原作者 · 诡异妖刀 (3350746441)  
 移动移植与支持 · Falb · Bunny Loader Community  
@@ -9,27 +9,41 @@ PC原作者 · 诡异妖刀 (3350746441)
 > 玩家自制的移动版移植。招式、美术、音效与特效均为诡异妖刀的作品。
 
 > [!TIP]
-> 初次上手？长按攻击，在任意轻cn6c891d后立刻按切手技。
+> 初次上手？长按攻击，在任意轻棍后立刻按切手技。
 
 也许还能和其他模组一起使用 😉
+
+## 按键在哪里？
+
+> [!IMPORTANT]
+> 游戏不会自动放置棍的按键，需要你自己添加一次：
+
+1. 打开设置（"Settings"），进入 "Touch" 标签页。
+2. 打开 "Touch Controls"（Edit）。
+3. 选择 "Custom"，然后点铅笔图标（Edit）。
+4. 点 "Button"，再点屏幕任意位置：那里会出现一个黄色的新 "Unbound" 按键。
+5. 点这个按键并设置它的功能：滚动到 "Mod buttons"，选择一个棍的按键。
+6. 想要几个就重复几次，并把它们拖到拇指够得到的位置。
+
+新手先添加这四个：切手技、重棍、坠棍、切换棍式。完整列表见下表。 攻击本身使用游戏自带的 "Use Item" 按键。
 
 ## 操作
 
 | 操作 | 招式说明 |
 |:--|:--|
-| ![](Assets/TouchButtons/Cleave.png) 劈cn6c891d式 · ![](Assets/TouchButtons/Pillar.png) 立cn6c891d式 · ![](Assets/TouchButtons/Thrust.png) 戳cn6c891d式 · ![](Assets/TouchButtons/CycleStance.png) 切换cn6c891d式 | 先选cn6c891d式，再按重cn6c891d，连招中也可以。 |
-| ![](Assets/TouchButtons/Heavy.png) 重cn6c891d | 重cn6c891d消耗100cn6c891d势，击败月总后减至50。 |
-| ![](Assets/TouchButtons/FollowUp.png) 切手技 | 轻cn6c891d后60刻内按切手技，消耗20cn6c891d势。 |
-| ![](Assets/TouchButtons/Slam.png) 坠cn6c891d | 空中按坠cn6c891d消耗30，直直向下砸。 |
-| ![](Assets/TouchButtons/Whirl.png) cn6c891d花 · ![](Assets/TouchButtons/Throw.png) 投掷金箍棒 | 长按cn6c891d花60刻，松手飞cn6c891d。 提示就绪后，按攻击或投掷也能飞cn6c891d。 cn6c891d花起手免费，反弹每枚敌弹消耗5。 设置可启用原版起手消耗10cn6c891d势。 |
-| ![](Assets/TouchButtons/Parry.png) 振刀 · ![](Assets/TouchButtons/Dodge.png) 翻滚 | 振刀成功回满cn6c891d势，翻滚消耗20。 |
+| ![](Assets/TouchButtons/Cleave.png) 劈棍式 · ![](Assets/TouchButtons/Pillar.png) 立棍式 · ![](Assets/TouchButtons/Thrust.png) 戳棍式 · ![](Assets/TouchButtons/CycleStance.png) 切换棍式 | 先选棍式，再按重棍，连招中也可以。 |
+| ![](Assets/TouchButtons/Heavy.png) 重棍 | 重棍消耗100棍势，击败月总后减至50。 |
+| ![](Assets/TouchButtons/FollowUp.png) 切手技 | 轻棍后60刻内按切手技，消耗20棍势。 |
+| ![](Assets/TouchButtons/Slam.png) 坠棍 | 空中按坠棍消耗30，直直向下砸。 |
+| ![](Assets/TouchButtons/Whirl.png) 棍花 · ![](Assets/TouchButtons/Throw.png) 投掷金箍棒 | 长按棍花60刻，松手飞棍。 提示就绪后，按攻击或投掷也能飞棍。 棍花起手免费，反弹每枚敌弹消耗5。 设置可启用原版起手消耗10棍势。 |
+| ![](Assets/TouchButtons/Parry.png) 振刀 · ![](Assets/TouchButtons/Dodge.png) 翻滚 | 振刀成功回满棍势，翻滚消耗20。 |
 
-副攻击加上为重cn6c891d，加下为空中坠cn6c891d。  
+副攻击加上为重棍，加下为空中坠棍。  
 连招中不按上下，副攻击即切手。
 
-## 轻cn6c891d连招与切手技
+## 轻棍连招与切手技
 
-长按攻击，依次打出四段轻cn6c891d。
+长按攻击，依次打出四段轻棍。
 
 - 一段→突进戳刺；长按攻击继续连刺。
 - 二段→腾身蓄力劈击。
@@ -46,7 +60,7 @@ PC原作者 · 诡异妖刀 (3350746441)
 
 ## 其他物品
 
-- ![](cn2d711b/cnfc8bd0/cnb8b292.png) **cnb8b292** = 30 Soul of Flight + 30 [i:751] → [i:525] / [i:1220]
+- ![](cn2d711b/cnfc8bd0/cnb8b292.png) **筋斗云** = 30 Soul of Flight + 30 [i:751] → [i:525] / [i:1220]
 - ![](cn2d711b/cn750ccc/cnd6cc50.png) 诡异妖刀面具 · ![](cn2d711b/cn750ccc/cn1e48a9.png) 绿色章鱼面具: 与PC原版一样，没有合成配方。
 
 ## 平衡模式

@@ -13,6 +13,20 @@ Opublikowano za zgodą autora oryginału.
 
 Może działać także razem z innymi modami 😉
 
+## Gdzie są przyciski?
+
+> [!IMPORTANT]
+> Gra sama nie umieszcza przycisków kija. Dodaj je raz w ten sposób:
+
+1. Otwórz ustawienia ("Settings"), a potem kartę "Touch".
+2. Otwórz "Touch Controls" (Edit).
+3. Wybierz "Custom", potem dotknij ikony ołówka (Edit).
+4. Dotknij "Button", potem dotknij dowolnego miejsca na ekranie: pojawi się nowy żółty przycisk "Unbound".
+5. Dotknij tego przycisku i ustaw, co robi: przewiń do "Mod buttons" i wybierz przycisk kija.
+6. Powtórz dla każdego przycisku, który chcesz, i przeciągnij je tam, gdzie sięgają kciuki.
+
+Na początek dodaj te cztery: Kontynuacja, Ciężki atak, Uderzenie z powietrza, Zmień postawę. Pełna lista jest w tabeli poniżej. Sam atak używa przycisku "Use Item" z gry.
+
 ## Sterowanie
 
 | Sterowanie | Opis technik |

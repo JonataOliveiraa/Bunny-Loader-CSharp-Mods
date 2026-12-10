@@ -16,6 +16,20 @@ Phát hành với sự cho phép của tác giả gốc.
 
 Có thể dùng chung với các mod khác 😉
 
+## Các nút ở đâu?
+
+> [!IMPORTANT]
+> Trò chơi không tự đặt các nút của gậy. Bạn chỉ cần thêm một lần như sau:
+
+1. Mở cài đặt ("Settings"), rồi mở thẻ "Touch".
+2. Mở "Touch Controls" (Edit).
+3. Chọn "Custom", rồi chạm biểu tượng bút chì (Edit).
+4. Chạm "Button", rồi chạm vào bất kỳ chỗ nào trên màn hình: một nút "Unbound" màu vàng mới sẽ xuất hiện ở đó.
+5. Chạm vào nút đó và đặt chức năng: cuộn tới "Mod buttons" rồi chọn một nút của gậy.
+6. Lặp lại cho từng nút bạn muốn, rồi kéo chúng đến chỗ ngón cái với tới.
+
+Để bắt đầu, hãy thêm bốn nút này: Follow-Up, Heavy Attack, Slam, Cycle Stance. Danh sách đầy đủ ở bảng bên dưới. Bản thân đòn tấn công dùng nút "Use Item" có sẵn của trò chơi.
+
 ## Điều khiển
 
 | Điều khiển | Hướng dẫn chiêu thức |
