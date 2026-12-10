@@ -1,0 +1,21 @@
+{
+  "uid": "4ff40cf1-ef01-5f4f-bae3-bc47878f8b50",
+  "id": "cainandroidfonts",
+  "name": "Android Fonts",
+  "version": "0.2.0",
+  "type": "font",
+  "blVersion": 3,
+  "authors": [
+    {
+      "name": "Cain",
+      "link": "https://github.com/lei1737524550"
+    }
+  ],
+  "summary": "Android-style multilingual UI fonts",
+  "links": [
+    {
+      "title": "GitHub",
+      "url": "https://github.com/lei1737524550/terraria-android-fonts"
+    }
+  ]
+}

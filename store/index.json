@@ -131,6 +131,42 @@
       "publishedAt": "2026-11-30T21:56:53Z"
     },
     {
+      "uid": "4ff40cf1-ef01-5f4f-bae3-bc47878f8b50",
+      "version": "0.2.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-cainandroidfonts-v0.2.0/cainandroidfonts.bl",
+        "sha256": "977ed44854721f4a84b959809692ebf6d63b86e47f6b5757ebfb13841c45713c",
+        "size": 13148797
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md"
+      ],
+      "manifest": {
+        "uid": "4ff40cf1-ef01-5f4f-bae3-bc47878f8b50",
+        "id": "cainandroidfonts",
+        "name": "Android Fonts",
+        "version": "0.2.0",
+        "type": "font",
+        "blVersion": 3,
+        "authors": [
+          {
+            "name": "Cain",
+            "link": "https://github.com/lei1737524550"
+          }
+        ],
+        "summary": "Android-style multilingual UI fonts",
+        "links": [
+          {
+            "title": "GitHub",
+            "url": "https://github.com/lei1737524550/terraria-android-fonts"
+          }
+        ]
+      },
+      "publishedAt": "2026-12-10T20:50:18Z"
+    },
+    {
       "uid": "6062287e-8090-4a62-b5b1-a825c40f41a7",
       "version": "1.5.6.0",
       "download": {
