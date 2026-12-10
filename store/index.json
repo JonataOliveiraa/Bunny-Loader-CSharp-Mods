@@ -2906,11 +2906,11 @@
     },
     {
       "uid": "d6e7c86f-ed27-441f-954b-6adc7b7da32a",
-      "version": "0.1.5",
+      "version": "0.1.7",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-quality_of_life-v0.1.5/quality_of_life.bl",
-        "sha256": "1fec89b6c68480cd3efbf151b16dd285079295dd49b06832d60d15c3d38e1c97",
-        "size": 12852
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-quality_of_life-v0.1.7/quality_of_life.bl",
+        "sha256": "00b7dd50c917976c65477af71e3590743c20bb537b10adbe2f2dd37488af0c81",
+        "size": 17503
       },
       "files": [
         "manifest.json",
@@ -2921,7 +2921,7 @@
         "uid": "d6e7c86f-ed27-441f-954b-6adc7b7da32a",
         "id": "quality_of_life",
         "name": "Quality Of Life",
-        "version": "0.1.5",
+        "version": "0.1.7",
         "authors": [
           {
             "name": "ovx",

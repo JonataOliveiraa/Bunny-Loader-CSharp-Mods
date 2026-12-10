@@ -1,11 +1,9 @@
 # Make your life better!
 
 - Every Configs are off by default
-- please go to mod configuration to enable them
+- please go to mod configuration to enable them.
 
-## Quality Of Life
-
-### feature
+## feature
 
 **configuration**
 
@@ -20,7 +18,9 @@
 - Potion buffs stacking
 - Auto Fishing
 - Disable Furniture Climbing
+- Portable Workbench
+- Vein Miner
 
 **Buttons**
 
--Auto Trash
+- Auto Trash
