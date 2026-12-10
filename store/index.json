@@ -4484,6 +4484,32 @@
       "publishedAt": "2026-12-04T09:50:43Z"
     },
     {
+      "uid": "1309977f-51ec-45e4-9eaf-ae5bb61dcbb7",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-worldedit-v1.0.0/worldedit.bl",
+        "sha256": "6d4e928f598a84fdffab57057eb342dae9fc072039e75f476155cc3645076cb6",
+        "size": 587914
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md"
+      ],
+      "manifest": {
+        "uid": "1309977f-51ec-45e4-9eaf-ae5bb61dcbb7",
+        "id": "worldedit",
+        "name": "World Edit",
+        "version": "1.0.0",
+        "author": "nethargith & FR",
+        "type": "mod",
+        "blVersion": 3,
+        "license": "MIT"
+      },
+      "publishedAt": "2026-12-10T14:34:15Z"
+    },
+    {
       "uid": "55e1d4c5-3dc5-4c73-acaa-52a5bf0750f5",
       "version": "2.0.3",
       "download": {

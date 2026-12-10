@@ -1,0 +1,10 @@
+{
+  "uid": "1309977f-51ec-45e4-9eaf-ae5bb61dcbb7",
+  "id": "worldedit",
+  "name": "World Edit",
+  "version": "1.0.0",
+  "author": "nethargith & FR",
+  "type": "mod",
+  "blVersion": 3,
+  "license": "MIT"
+}
