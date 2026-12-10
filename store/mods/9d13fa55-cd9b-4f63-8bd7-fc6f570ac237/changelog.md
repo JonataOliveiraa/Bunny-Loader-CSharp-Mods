@@ -1,19 +1,17 @@
 # Changelog
 
-## 1.0.2 - bug-fix release
+## 1.0.4 - fixes on the 1.0.1 attack code
 
-Fixes for the problems players reported after 1.0.1. They apply with Balance mode on and off.
+Sorry: 1.0.2 broke the staff's attacks for some players (the hand swung but no staff appeared). This hotfix puts the attack code back to exactly what 1.0.1 had.
 
-- **Impact effect that stayed on screen:** the bright burst of a Slam could stay for many seconds. The Slam now makes one burst, and the staff's short effects have a hard time limit.
-- **Slam at a new character's full jump height:** it did not work without jump-height gear. The minimum height is now half of what it was. The Slam button is dimmed whenever a Slam cannot start (too low, not enough Focus, staff not in hand) and lights up when it can; a tap that cannot start a Slam costs nothing.
-- **One staff per character:** the staff now belongs to the character that owns it and keeps that character's last prefix. A second copy is kept in your inventory but cannot be used or reforged, and nothing is deleted. You cannot craft a second staff while you have one. A reforge updates the staff's prefix; crafting, moving, rejoining or switching worlds never rerolls it.
-- **Staff that seems to vanish:** a lost staff is brought back by itself, with the same prefix, only after the staff has been missing from everywhere you carry things for a few seconds, and only into an empty slot. With a full inventory it waits and tells you. Nothing in your inventory is overwritten.
-- **First Follow-Up dash:** checked against the original mod; its speed and distance are the same as the original's, so they are unchanged. A log line was added so a report can show how far each dash really went.
-- **Fall damage after a Follow-Up dash:** the guard against dying from a dash now also works with Balance mode off.
-- **Where are the buttons?** The game places no staff buttons by itself. A short hint now appears once per session (and in the staff's tooltip) while none is set, and the page has step-by-step instructions. You can turn the hint off in the staff settings.
+Kept from 1.0.2:
+- **Slam at a new character's full jump height:** the minimum height is half of what it was, and the Slam button is dimmed whenever a Slam cannot start.
+- **Slam impact:** one burst per Slam, with a capped life.
+- **Fall damage after a Follow-Up dash:** the guard also works with Balance mode off.
+- **Where are the buttons?** A short hint while no staff button is placed, a tooltip line, and steps on the page.
 - The License tab shows the title 如意金箍棒 again.
 
-Characters saved with 1.0.0 or 1.0.1 keep their growth, kills and bosses. If you own several staffs from before this update, each keeps its own prefix: the one you hold is the one that works.
+Taken out for now: the "one staff per character" rules. They will return after proper testing on phones. Your saves are safe.
 
 ## 1.0.0 - first public release
 
