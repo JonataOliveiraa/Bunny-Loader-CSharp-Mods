@@ -2072,64 +2072,6 @@
       "publishedAt": "2026-11-16T09:07:38Z"
     },
     {
-      "uid": "014c5e14-f5fb-4bba-af24-10221cb54e80",
-      "version": "1.0.12",
-      "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MEACWeapons-v1.0.12/MEACWeapons.bl",
-        "sha256": "d07f0ebe4dbc047e332b9300e7c490e427b177f81eff39d9b6140a37ce4ab9b3",
-        "size": 90586458
-      },
-      "files": [
-        "manifest.json",
-        "icon.png",
-        "description.md",
-        "changelog.md",
-        "license.md",
-        "changelog_en-US.md",
-        "changelog_pt-BR.md",
-        "description_en-US.md",
-        "description_pt-BR.md",
-        "authors/white_light_fairy.png"
-      ],
-      "manifest": {
-        "uid": "014c5e14-f5fb-4bba-af24-10221cb54e80",
-        "id": "MEACWeapons",
-        "name": "MEAC_原版内容重置",
-        "localizedNames": {
-          "en-US": "MEAC — Vanilla Content Overhaul",
-          "pt-BR": "MEAC — Reformulação de Conteúdo Vanilla"
-        },
-        "version": "1.0.12",
-        "authors": [
-          {
-            "name": "yiyang233",
-            "role": "MEAC 原作者"
-          },
-          {
-            "name": "白色灯泡小精灵",
-            "role": "移植与移动端适配",
-            "avatar": "white_light_fairy.png",
-            "color": "#88B8E6"
-          }
-        ],
-        "category": "Armas",
-        "summary": "原版内容重置",
-        "localizedSummaries": {
-          "en-US": "Vanilla weapon & boss overhaul with new bosses, skills, and Boss Rush.",
-          "pt-BR": "Reformulação de armas e chefes vanilla com novos chefes, habilidades e Boss Rush."
-        },
-        "updated": "2026-11-08",
-        "blVersion": 3,
-        "license": "All rights reserved",
-        "gameVersion": [
-          301720,
-          301720
-        ],
-        "notes": "本移植已取得原作者授权。未经允许不得擅自公开二改或在其他渠道分发。仅支持单人。"
-      },
-      "publishedAt": "2026-12-07T20:40:28Z"
-    },
-    {
       "uid": "5f2b4b68-210f-4d8a-ac8c-0b6028897cb0",
       "version": "1.0.2",
       "download": {
