@@ -1832,6 +1832,70 @@
       "publishedAt": "2026-12-10T03:20:58Z"
     },
     {
+      "uid": "9f5486e3-d22d-4fc7-a397-37f0dbf91365",
+      "version": "1.41.21",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-LumiWorld-v1.41.21/LumiWorld.bl",
+        "sha256": "2c338d137fd857e9c10f43affc36d8788a457d3b684cd897bbe74cd75d99b36a",
+        "size": 782902
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "showcase-jungle-night.jpg",
+        "showcase-jungle-meteorite.jpg",
+        "showcase-jungle-day.jpg",
+        "showcase-glass-house.jpg",
+        "showcase-cavern.jpg",
+        "showcase-hallow-edge.jpg",
+        "showcase-rain-light.jpg",
+        "showcase-rain-heavy.jpg"
+      ],
+      "manifest": {
+        "uid": "9f5486e3-d22d-4fc7-a397-37f0dbf91365",
+        "id": "LumiWorld",
+        "name": "LumiWorld: Heavy Shaders",
+        "version": "1.41.21",
+        "authors": [
+          {
+            "name": "kanevoid20",
+            "role": "Creator"
+          },
+          {
+            "name": "Callytails",
+            "role": "Contributor"
+          },
+          {
+            "name": "supchyan",
+            "role": "Inspiration: Rain Overhaul"
+          },
+          {
+            "name": "yiyang233",
+            "role": "Inspiration: Lights And Shadows"
+          },
+          {
+            "name": "RandomComputerUser",
+            "role": "Inspiration: Fancy Lighting"
+          },
+          {
+            "name": "Lucille Karma",
+            "role": "Inspiration: Realistic Sky"
+          }
+        ],
+        "category": "Shader",
+        "summary": "Realistic graphics for phones: sun light shafts, bloom and colour grade, glowing water with reflections, rain and storms, biome looks, tile glow, and many sliders with auto quality for weak devices.",
+        "license": "Original",
+        "updated": "2026-12-10",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ]
+      },
+      "publishedAt": "2026-12-10T12:51:35Z"
+    },
+    {
       "uid": "7c2f9a41-3b6e-4d2a-9f51-2ab0c7e64d13",
       "version": "1.5.5",
       "download": {

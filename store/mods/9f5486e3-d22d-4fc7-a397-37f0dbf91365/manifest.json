@@ -1,0 +1,41 @@
+{
+  "uid": "9f5486e3-d22d-4fc7-a397-37f0dbf91365",
+  "id": "LumiWorld",
+  "name": "LumiWorld: Heavy Shaders",
+  "version": "1.41.21",
+  "authors": [
+    {
+      "name": "kanevoid20",
+      "role": "Creator"
+    },
+    {
+      "name": "Callytails",
+      "role": "Contributor"
+    },
+    {
+      "name": "supchyan",
+      "role": "Inspiration: Rain Overhaul"
+    },
+    {
+      "name": "yiyang233",
+      "role": "Inspiration: Lights And Shadows"
+    },
+    {
+      "name": "RandomComputerUser",
+      "role": "Inspiration: Fancy Lighting"
+    },
+    {
+      "name": "Lucille Karma",
+      "role": "Inspiration: Realistic Sky"
+    }
+  ],
+  "category": "Shader",
+  "summary": "Realistic graphics for phones: sun light shafts, bloom and colour grade, glowing water with reflections, rain and storms, biome looks, tile glow, and many sliders with auto quality for weak devices.",
+  "license": "Original",
+  "updated": "2026-12-10",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ]
+}
