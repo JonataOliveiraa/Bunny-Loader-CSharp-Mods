@@ -2953,11 +2953,11 @@
     },
     {
       "uid": "5688abea-f4fd-4125-82a7-3ea2d8d8915f",
-      "version": "1.0.0",
+      "version": "1.0.7",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-RecipeBrowser-v1.0.0/RecipeBrowser.bl",
-        "sha256": "01cf15cde58ac9e5ba5e698168b84867b86409779091ab4e22aa6d701d0c7514",
-        "size": 763450
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-RecipeBrowser-v1.0.7/RecipeBrowser.bl",
+        "sha256": "6eccea130935879ccce9c096e7b0e35b02e65cf4f93f58900ca63516652d1844",
+        "size": 682154
       },
       "files": [
         "manifest.json",
@@ -2994,8 +2994,8 @@
         "summary": "Busque qualquer item e descubra como craftá-lo, de onde ele vem e o que ele permite criar — tudo pelo toque, em português, inglês ou espanhol.",
         "type": "mod",
         "uid": "5688abea-f4fd-4125-82a7-3ea2d8d8915f",
-        "updated": "2026-12-07",
-        "version": "1.0.0"
+        "updated": "2026-12-09",
+        "version": "1.0.7"
       },
       "publishedAt": "2026-12-07T13:32:29Z"
     },
