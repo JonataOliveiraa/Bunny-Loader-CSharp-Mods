@@ -1,0 +1,28 @@
+{
+  "uid": "7c1e9a52-0d4b-4f6e-b3a8-5e2d8c9f1b47",
+  "id": "BunnyShine",
+  "name": "BunnyShine",
+  "version": "0.9.13",
+  "authors": [
+    {
+      "name": "Callytails",
+      "role": "Creator"
+    },
+    {
+      "name": "yiyang233",
+      "role": "Inspired by: Lights and Shadows"
+    },
+    {
+      "name": "Rex",
+      "role": "Inspired by: Fancy Lighting"
+    },
+    {
+      "name": "supchyan",
+      "role": "Inspired by: Rain Overhaul"
+    }
+  ],
+  "category": "Visual",
+  "summary": "A visual enhancement mod for Terraria on Bunny Loader featuring cinematic lighting, biome colour grading, cave effects, water reflections, underwater visuals, motion blur, heat haze, ambient particles, health feedback, and configurable rain with six storm levels and wet-glass screen effects.",
+  "updated": "2026-12-10",
+  "blVersion": 3
+}
