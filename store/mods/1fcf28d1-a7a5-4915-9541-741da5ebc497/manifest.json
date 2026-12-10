@@ -2,7 +2,7 @@
   "uid": "1fcf28d1-a7a5-4915-9541-741da5ebc497",
   "id": "DartGunsPlus",
   "name": "DartGuns+",
-  "version": "2.4.15",
+  "version": "2.6.4",
   "authors": [
     {
       "name": "itstruce",
@@ -38,5 +38,14 @@
   "localizedSummaries": {
     "en-US": "54 items: dart guns, darts and accessories, ported to C# with the original shooting animations and effects.",
     "pt-BR": "54 itens: armas de dardo, dardos e acessórios, portados para C# com as animações e efeitos originais."
+  },
+  "theme": {
+    "accent": "#FF8A2A",
+    "panel": "#34150E",
+    "text": "#F6E6D2",
+    "heading": "#FFC27A",
+    "button": "#8A2C14",
+    "buttonText": "#FFE8C4",
+    "background": "#FFBE7A"
   }
 }

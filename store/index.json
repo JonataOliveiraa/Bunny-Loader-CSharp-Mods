@@ -713,11 +713,11 @@
     },
     {
       "uid": "1fcf28d1-a7a5-4915-9541-741da5ebc497",
-      "version": "2.4.15",
+      "version": "2.6.4",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-DartGunsPlus-v2.4.15/DartGunsPlus.bl",
-        "sha256": "a83cfb1abb6bd6ed1c8261769bf2e9d57f434508d317f4b0ee95f78ee3b5f382",
-        "size": 1288802
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-DartGunsPlus-v2.6.4/DartGunsPlus.bl",
+        "sha256": "3507e982dc1b98c688e81dcc715f3e3883c256b0134c0964f9072ecd0013a40c",
+        "size": 1917253
       },
       "files": [
         "manifest.json",
@@ -737,7 +737,7 @@
         "uid": "1fcf28d1-a7a5-4915-9541-741da5ebc497",
         "id": "DartGunsPlus",
         "name": "DartGuns+",
-        "version": "2.4.15",
+        "version": "2.6.4",
         "authors": [
           {
             "name": "itstruce",
@@ -773,6 +773,15 @@
         "localizedSummaries": {
           "en-US": "54 items: dart guns, darts and accessories, ported to C# with the original shooting animations and effects.",
           "pt-BR": "54 itens: armas de dardo, dardos e acessórios, portados para C# com as animações e efeitos originais."
+        },
+        "theme": {
+          "accent": "#FF8A2A",
+          "panel": "#34150E",
+          "text": "#F6E6D2",
+          "heading": "#FFC27A",
+          "button": "#8A2C14",
+          "buttonText": "#FFE8C4",
+          "background": "#FFBE7A"
         }
       },
       "publishedAt": "2026-12-03T17:59:24Z"

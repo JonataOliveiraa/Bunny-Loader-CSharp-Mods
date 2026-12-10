@@ -1,16 +1,14 @@
-# ⚠️ PORT NÃO OFICIAL
+> [!IMPORTANT]
+> Este é um port não oficial para o Bunny Loader.
 
-**Este é um port não oficial para o Bunny Loader.**
-
----
+> [!TIP]
+> • Para ter uma melhor jogatina é recomendado não usar o mod (Improved Moviment) porque ele não está funcionando com as animações do DartGuns+.
+>
+> • Caso você use os mods (Orycto (Alpha), Mediatekoptimizer, FPS Booster) ou qualquer mod que tira as partículas, é recomendado ativar as partículas para ter uma melhor experiência jogando.
 
 # DartGuns+
 
----
-
 54 itens · Armas de dardo · Dardos especiais · Acessórios
-
----
 
 > Port para Bunny Loader · Mod original de itstruce · Sprites de MysteriousCharacter
 

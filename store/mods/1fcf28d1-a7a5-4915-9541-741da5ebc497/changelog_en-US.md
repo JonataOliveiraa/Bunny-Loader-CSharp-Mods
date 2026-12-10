@@ -1,5 +1,25 @@
 # Changelog
 
+## 2.6.4 - 2026-12-09
+
+Big update
+• Reworked weapon animations:
+- Astral Amalgam
+- Katanakaze
+- Gore & Glory
+- Charybdis
+- Cherry Blossom
+- Crimson Cobra
+- Crown Cascade
+- Volatile Contraption
+- Dartarang
+- Glacial Geyser
+- Scatterhook
+- Serenity
+- Verdant Stalker
+- Stellar Frenzy
+- True Euphoria
+
 ## 2.4.15 - 2026-12-07
 
 - Extra damage bug fixed.

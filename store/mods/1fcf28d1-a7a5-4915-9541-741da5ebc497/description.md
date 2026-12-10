@@ -1,16 +1,14 @@
-# ⚠️ UNOFFICIAL PORT
+> [!IMPORTANT]
+> This is an unofficial port for Bunny Loader.
 
-**This is an unofficial port for Bunny Loader.**
-
----
+> [!TIP]
+> • For a better experience, it is recommended not to use the Improved Movement mod, because it does not work with the DartGuns+ animations.
+>
+> • If you use mods like Orycto (Alpha), Mediatekoptimizer, FPS Booster, or any mod that removes particles, it is recommended to enable particles for a better experience.
 
 # DartGuns+
 
----
-
 54 items · Dart guns · Special darts · Accessories
-
----
 
 > Bunny Loader port · Original mod by itstruce · Sprites by MysteriousCharacter
 
