@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.5
+
+- **Staff only swings, no attack:** with the game's Smart Interact control switched on, the attack went through the staff's secondary path and nothing came out unless a technique could start. It now does the normal light strike in that case.
+- **Reforge numbers:** the reforge window now shows what the prefix really gives, like on any sword (Godly: +15% damage, +5% critical strike chance). The prefix bonus itself was always applied.
+- **Fall damage after the first Follow-Up:** rushing upward with the first Follow-Up and falling back no longer counts the fall from the height reached. All Follow-Ups are covered now.
+
 ## 1.0.4 - fixes on the 1.0.1 attack code
 
 Sorry: 1.0.2 broke the staff's attacks for some players (the hand swung but no staff appeared). This hotfix puts the attack code back to exactly what 1.0.1 had.
