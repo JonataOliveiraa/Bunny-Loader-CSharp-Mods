@@ -921,11 +921,11 @@
     },
     {
       "uid": "5e8a2c41-7d1b-4f93-a0c6-2b9e4d7f1a38",
-      "version": "1.3.8.10",
+      "version": "1.3.9.0",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ExpandedTerraria-v1.3.8.10/ExpandedTerraria.bl",
-        "sha256": "0ecc03caf7e7a8a5d93a0cde75f268b63ec5d68c330760f973ccb0cf49091810",
-        "size": 15669851
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ExpandedTerraria-v1.3.9.0/ExpandedTerraria.bl",
+        "sha256": "9551e671817bca5d49d12b22f5c964b6a28fc78bedcb7d05d4fc277e0bc5416d",
+        "size": 15679659
       },
       "files": [
         "manifest.json",
@@ -939,12 +939,12 @@
         "id": "ExpandedTerraria",
         "name": "Expanded Terraria",
         "localizedSummaries": {
-          "en-US": "Bunny Loader port of Expanded Terraria: 1600+ new items, weapons, armor, accessories, enemies and the Abyssal mode (works only in Master mode).",
-          "ru-RU": "Порт Expanded Terraria для Bunny Loader: 1600+ новых предметов, оружия, брони, аксессуаров, врагов и режим «Бездна» (работает только в режиме Мастер).",
-          "pt-BR": "Port do Expanded Terraria para o Bunny Loader: mais de 1600 itens, armas, armaduras, acessórios, inimigos e o modo Abissal (funciona apenas no modo Mestre).",
-          "es-ES": "Port de Expanded Terraria para Bunny Loader: más de 1600 objetos, armas, armaduras, accesorios, enemigos y el modo Abismal (funciona solo en modo Maestro)."
+          "en-US": "Bunny Loader port of Expanded Terraria: 1600+ new items, weapons, armor, accessories, enemies and the Abyssal difficulty (a separate world difficulty with Master rules).",
+          "ru-RU": "Порт Expanded Terraria для Bunny Loader: 1600+ новых предметов, оружия, брони, аксессуаров, врагов и сложность «Бездна» (отдельная сложность мира с правилами Мастера).",
+          "pt-BR": "Port do Expanded Terraria para o Bunny Loader: mais de 1600 itens, armas, armaduras, acessórios, inimigos e a dificuldade Abissal (dificuldade de mundo separada com regras do modo Mestre).",
+          "es-ES": "Port de Expanded Terraria para Bunny Loader: más de 1600 objetos, armas, armaduras, accesorios, enemigos y la dificultad Abismal (dificultad de mundo aparte con reglas del modo Maestro)."
         },
-        "version": "1.3.8.10",
+        "version": "1.3.9.0",
         "authors": [
           {
             "name": "mvti",
@@ -964,7 +964,7 @@
           }
         ],
         "category": "Itens",
-        "summary": "Bunny Loader port of Expanded Terraria: new items, weapons, armor, accessories, enemies and Abyssal mode (Master mode only).",
+        "summary": "Bunny Loader port of Expanded Terraria: new items, weapons, armor, accessories, enemies and Abyssal difficulty (a separate world difficulty with Master rules).",
         "license": "All rights reserved. Port made with the permission of the original author.",
         "updated": "2026-11-10",
         "blVersion": 3,

@@ -1,3 +1,7 @@
+1.3.9.0
+
+- Fully working and complete release.
+
 1.3.8.10
 
 - Fixed a crash (KeyNotFoundException) in the Witch enchantment code when an enemy died while the held item had no enchantment data.
