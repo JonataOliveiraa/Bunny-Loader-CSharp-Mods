@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.3.4 - 2026-12-10
+
+- Fixed Astral Chaos not firing (the charge never spawned because the use animation was too short for the shot to trigger)
+
+## 1.3.3 - 2026-12-10
+
+- Fixed the Stranded Ship and Basalt locked chests: the 3 Frostbite chests on the ship now open without a key, each with a different main item (FrostyGlove, Starburst Staff, Klobbe), and the 7 locked chests open with a key — exactly 1 Champion chest (Memento Vivere, Epic Seth Lore, Seth Wings, Basalt Old Music Box) and 6 Tectonic chests with different weapons and accessories. Loot stays correct after reloading the world
+- The Stranded Ship now spawns buried inside the underground ice biome, with snow and ice around it
+- Mana Overflow golden stars now display correctly, sized to match the blue stars
+- Ability icons (Solstice flame, Ethereal Bond bar and minion gimmicks) now stay anchored to the player at any zoom
+- Fixed the Relay Mirror, Unity and Space Cell Phone teleport
+- Fixed the Potion Cauldron UI opening by itself while fighting near it — it now only opens when you tap it
+- Fixed item cooldowns getting stuck
+- Fixed the Breathtaker mini-boss not spawning (the match now drops correctly)
+- Several fixes to match the PC version of the mod
+
+- Fixed Astral Chaos not firing (only the book-raising animation played)
+- Fixed Celestial Globe not hiding the werewolf/merfolk transformation when hidden
+- Fixed Photography unlock notifications showing raw keys instead of text
+
 ## 1.3.2 - 2026-12-07
 
 - Fixed the stack overflow crash when equipping Brightstone Chunk or Alluring Skull at night and spawning a minion or sentry
