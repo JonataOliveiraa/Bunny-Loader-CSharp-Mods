@@ -2,7 +2,7 @@
   "uid": "493b4b83-a423-49fa-add3-12b86ffadf9e",
   "id": "sleephack",
   "name": "Sleep Hack",
-  "version": "0.0.6",
+  "version": "0.1.6",
   "type": "mod",
   "blVersion": 3,
   "authors": [
@@ -14,6 +14,6 @@
     "es-ES": "Elige cuántas horas dormir en la cama y mira pasar la noche rápido.",
     "en-US": "Choose how many hours to sleep in bed and watch the night fly by."
   },
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "license": "All rights reserved"
 }
