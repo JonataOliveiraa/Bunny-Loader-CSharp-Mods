@@ -1,3 +1,8 @@
+1.3.9.1
+
+- Fixed Abyssal defense: it is now properly halved (other difficulties are unaffected).
+- Updated the guide text on how to get an Abyssal world.
+
 1.3.9.0
 
 - Fully working and complete release.
