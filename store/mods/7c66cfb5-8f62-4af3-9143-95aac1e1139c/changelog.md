@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.3.6
+
+- Sentry class: the Old One's Army sentry staffs work anywhere and cost 10 Etherian Crystals, a new item that enemies drop while you play as a Sentry and that never disappears
+- Sentry class: bonus minion slots from armor and accessories become sentry slots
+- Added the config options Sentry Class Extra Slots and Etherian Crystal Drop Chance
+
+## v2.3.5
+
+- Added sub classes: Thrower, True Melee, Yoyo, Spear, Bow, Gun and Sentry, shown under a Sub Class heading in the class menu
+- True Melee: weapons that fire projectiles lose their projectile, even when another mod reworks them
+- The class menu shows the damage type of the selected class
+- Added the config option Sub Classes Lock: on by default, a sub class can only use its own weapon type; turn it off to let a sub class use every weapon of its main class
+
 ## v2.3.1
 
 - Added the config option Enable Second Class to turn the second class feature on or off
