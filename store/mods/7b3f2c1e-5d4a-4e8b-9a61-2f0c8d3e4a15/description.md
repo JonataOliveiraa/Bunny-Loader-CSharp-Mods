@@ -31,6 +31,7 @@ have a button with the same name, use `ModName/ButtonName`.
 
 - Bindings are saved per character.
 - Keys are ignored while the chat box is open or while you edit a sign.
+- The touch button does not need to be on your screen. Bound keys work either way.
 - Joysticks are not supported, they need a drag direction.
 - A key also keeps doing what the game already uses it for (W, A, S, D, space ...).
   Pick free keys.

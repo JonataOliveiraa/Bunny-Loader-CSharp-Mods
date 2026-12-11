@@ -4019,11 +4019,11 @@
     },
     {
       "uid": "7b3f2c1e-5d4a-4e8b-9a61-2f0c8d3e4a15",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-TouchKeybinds-v1.0.0/TouchKeybinds.bl",
-        "sha256": "76d385a760a12b5409ab90b8e2207055f6ef5e3fa0e12b0cb2cd5235e360e459",
-        "size": 20306
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-TouchKeybinds-v1.0.1/TouchKeybinds.bl",
+        "sha256": "9a3ffaaf5f5c0d525c3af780c20f5d8da848c80b122fd0280abaa0560a2885c5",
+        "size": 21384
       },
       "files": [
         "manifest.json",
@@ -4039,7 +4039,7 @@
         "localizedSummaries": {
           "en-US": "Map any mod touch button to a keyboard key with /keybind. Made for people who play with a keyboard."
         },
-        "version": "1.0.0",
+        "version": "1.0.1",
         "authors": [
           {
             "name": "Bloa",
