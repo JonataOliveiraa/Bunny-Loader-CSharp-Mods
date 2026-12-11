@@ -3415,6 +3415,46 @@
       "publishedAt": "2026-11-16T09:00:04Z"
     },
     {
+      "uid": "493b4b83-a423-49fa-add3-12b86ffadf9e",
+      "version": "0.0.6",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-sleephack-v0.0.6/sleephack.bl",
+        "sha256": "c4aa2d21b92656a72da321237b133c37a417fa5a673ec95a94c86e3756f6e2cd",
+        "size": 204397
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "changelog_es-ES.md"
+      ],
+      "manifest": {
+        "uid": "493b4b83-a423-49fa-add3-12b86ffadf9e",
+        "id": "sleephack",
+        "name": "Sleep Hack",
+        "version": "0.0.6",
+        "type": "mod",
+        "blVersion": 3,
+        "authors": [
+          {
+            "name": "Dannier",
+            "role": "Code"
+          }
+        ],
+        "category": "Utilidade",
+        "summary": "Choose how many hours to sleep in bed and watch the night fly by.",
+        "localizedSummaries": {
+          "es-ES": "Elige cuántas horas dormir en la cama y mira pasar la noche rápido.",
+          "en-US": "Choose how many hours to sleep in bed and watch the night fly by."
+        },
+        "updated": "2026-12-10",
+        "license": "All rights reserved"
+      },
+      "publishedAt": "2026-12-11T00:05:29Z"
+    },
+    {
       "uid": "2d5af93e-8103-4b07-b765-bb4f23b0a9f4",
       "version": "1.3.1",
       "download": {
