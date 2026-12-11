@@ -4018,6 +4018,50 @@
       "publishedAt": "2026-11-16T09:00:18Z"
     },
     {
+      "uid": "7b3f2c1e-5d4a-4e8b-9a61-2f0c8d3e4a15",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-TouchKeybinds-v1.0.0/TouchKeybinds.bl",
+        "sha256": "76d385a760a12b5409ab90b8e2207055f6ef5e3fa0e12b0cb2cd5235e360e459",
+        "size": 20306
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "license.md"
+      ],
+      "manifest": {
+        "uid": "7b3f2c1e-5d4a-4e8b-9a61-2f0c8d3e4a15",
+        "id": "TouchKeybinds",
+        "name": "Touch Keybinds",
+        "localizedSummaries": {
+          "en-US": "Map any mod touch button to a keyboard key with /keybind. Made for people who play with a keyboard."
+        },
+        "version": "1.0.0",
+        "authors": [
+          {
+            "name": "Bloa",
+            "role": "Author",
+            "color": "#FF0000"
+          }
+        ],
+        "category": "Utilities",
+        "summary": "Map any mod touch button to a keyboard key with /keybind. Made for people who play with a keyboard.",
+        "license": "MIT",
+        "updated": "2026-12-12",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": [],
+        "links": []
+      },
+      "publishedAt": "2026-12-11T22:45:00Z"
+    },
+    {
       "uid": "2465f295-e293-4742-93fe-73d86b92c6e5",
       "version": "2.0.3",
       "download": {
