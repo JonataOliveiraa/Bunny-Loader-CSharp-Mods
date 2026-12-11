@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 1.3.5 - 2026-12-11
+
+- Corregido un cierre al golpear con el Tomo del Monolito tras sesiones largas (un objeto en caché obsoleto podía anular la consulta del enfriamiento del escudo); revisados los enfriamientos de Zweihander, Chikage, Gran Gaboonga y Tijeras Excéntricas, que ya usan un objeto vivo/nuevo
+
 ## 1.3.4 - 2026-12-10
 
 - Corregido el Caos Astral que no disparaba (la carga nunca aparecía porque la animación de uso era demasiado corta para que se disparara el tiro)

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.5 - 2026-12-11
+
+- Fixed a crash when hitting with the Monolith Tome after long sessions (a stale cached item could make the shield cooldown lookup null); rechecked the Zweihander, Chikage, Big Gaboonga and Eccentric Scissors cooldowns, which already use a live/fresh item
+
 ## 1.3.4 - 2026-12-10
 
 - Fixed Astral Chaos not firing (the charge never spawned because the use animation was too short for the shot to trigger)

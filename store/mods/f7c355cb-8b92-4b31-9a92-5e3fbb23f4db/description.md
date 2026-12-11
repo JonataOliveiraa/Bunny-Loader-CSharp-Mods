@@ -1,7 +1,7 @@
 The **Split Mod** is a Terraria expansion that brings a fresh experience without losing the game's charm: fun weapons, bosses with bizarre personalities, new world structures and much more. This package is the **Bunny Loader port** of Split 1.0.11, rewritten in C# from the original code, with **all of the mod's content, from Spirit to Seth**.
 
 > [!IMPORTANT]
-> **Split 1.3.4.** Everything from Split is already here, tuned for phones. If something goes wrong, send the Bunny Loader report together with the log.
+> **Split 1.3.5.** Everything from Split is already here, tuned for phones. If something goes wrong, send the Bunny Loader report together with the log.
 
 > [!TIP]
 > Start in the Corruption or the Crimson: the **Twilight Walker** shows up there and sells the ![](Content/Bosses/TheSpirit/Drops/ShadowLocket.png) **Suspicious Looking Gizmo**, which calls the **Spirit** at night.

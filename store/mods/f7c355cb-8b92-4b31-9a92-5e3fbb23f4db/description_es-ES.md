@@ -1,7 +1,7 @@
 El **Split Mod** es una expansión de Terraria que ofrece una experiencia nueva sin perder el encanto del juego: armas divertidas, jefes con personalidades estrafalarias, nuevas estructuras en el mundo y mucho más. Este paquete es el **port para Bunny Loader** de Split 1.0.11, reescrito en C# a partir del código original, con **todo el contenido del mod, de Spirit a Seth**.
 
 > [!IMPORTANT]
-> **Split 1.3.4.** Todo lo de Split ya está aquí, ajustado para móviles. Si algo sale mal, envía el informe de Bunny Loader junto con el registro.
+> **Split 1.3.5.** Todo lo de Split ya está aquí, ajustado para móviles. Si algo sale mal, envía el informe de Bunny Loader junto con el registro.
 
 > [!TIP]
 > Empieza en la Corrupción o en el Carmesí: el **Caminante del Crepúsculo** aparece por allí y vende el ![](Content/Bosses/TheSpirit/Drops/ShadowLocket.png) **Artilugio de Aspecto Sospechoso**, que llama a **Spirit** de noche.

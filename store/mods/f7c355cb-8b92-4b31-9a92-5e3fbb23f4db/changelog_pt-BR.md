@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.5 - 2026-12-11
+
+- Corrigido um crash ao acertar com o Tomo Monólito após sessões longas (um item em cache obsoleto podia zerar a consulta do cooldown do escudo); cooldowns de Zweihander, Chikage, Big Gaboonga e Eccentric Scissors conferidos, já usam item vivo/fresco
+
 ## 1.3.4 - 2026-12-10
 
 - Corrigido o Caos Astral que não atirava (a carga nunca nascia porque a animação de uso era curta demais para o tiro disparar)
