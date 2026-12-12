@@ -1,3 +1,9 @@
+<p style="font-size:60px;font-weight:bold;line-height:1.1">TURN OFF FRAME SKIP!!!</p>
+
+# TURN OFF FRAME SKIP!!!
+
+If the water or the screen looks jittery, open the regular game Settings and turn **Frame Skip** off.
+
 # BunnyShine
 
 **BunnyShine** is a visual enhancement mod for Terraria on Bunny Loader. It combines lighting, colour, atmosphere, water and weather effects into a configurable screen-effects pipeline, with options intended to let players balance visual quality and performance.
@@ -42,7 +48,7 @@ The rain and lens-droplet shader passes are based on the creator's LumiWorld v1.
 
 ## Configuration and performance
 
-The mod configuration provides switches and sliders for its visual effects. It also includes quality and automatic performance options that can reduce effects when the frame rate falls below the configured target, then restore them after performance stabilizes.
+The mod configuration provides switches and sliders (sliders are whole numbers, 100 is the normal amount) for its visual effects. It also includes quality and automatic performance options that can reduce effects when the frame rate falls below the configured target, then restore them after performance stabilizes.
 
 Available chat commands include:
 - `/shine preset low`

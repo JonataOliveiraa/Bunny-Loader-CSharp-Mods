@@ -486,11 +486,11 @@
     },
     {
       "uid": "7c1e9a52-0d4b-4f6e-b3a8-5e2d8c9f1b47",
-      "version": "0.9.13",
+      "version": "0.11.4",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-BunnyShine-v0.9.13/BunnyShine.bl",
-        "sha256": "06fa3c79c4df6fa8ae4e11f6e1d7c3fb94806ba1aea4ed10fe2b7e9eebfa70e1",
-        "size": 30685
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-BunnyShine-v0.11.4/BunnyShine.bl",
+        "sha256": "51630ea899a75434bc8e02490852e09e843f058e0db04690159a9e9e219201c3",
+        "size": 31977
       },
       "files": [
         "manifest.json",
@@ -501,7 +501,7 @@
         "uid": "7c1e9a52-0d4b-4f6e-b3a8-5e2d8c9f1b47",
         "id": "BunnyShine",
         "name": "BunnyShine",
-        "version": "0.9.13",
+        "version": "0.11.4",
         "authors": [
           {
             "name": "Callytails",
