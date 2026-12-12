@@ -1,0 +1,16 @@
+{
+  "uid":"0d3ab758-2810-438a-85c9-2d46a039c501",
+  "id":"MiniMapTrio",
+  "name":"MinimapTrio",
+  "version":"1.0.0",
+  "summary":"similar to PCMinimap.",
+  "authors":[
+  {
+      "name": "Infinity_Slime",
+      "role": "OriginalMod",
+      "avatar": "Infinity_Slime.png",
+      "color": "#00FFFF"
+    }
+    ],"category":"Qol","license":"MIT",
+  "blVersion":3,"gameVersion":[301720,301720],"dependencies":[]
+}

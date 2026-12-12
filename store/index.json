@@ -2554,6 +2554,44 @@
       "publishedAt": "2026-11-16T08:59:40Z"
     },
     {
+      "uid": "0d3ab758-2810-438a-85c9-2d46a039c501",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MiniMapTrio-v1.0.0/MiniMapTrio.bl",
+        "sha256": "cbf504667efd69357f36140a36aca8cf210c416ab6e18aefde2c18550e4daff9",
+        "size": 13633
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "authors/Infinity_Slime.png"
+      ],
+      "manifest": {
+        "uid": "0d3ab758-2810-438a-85c9-2d46a039c501",
+        "id": "MiniMapTrio",
+        "name": "MinimapTrio",
+        "version": "1.0.0",
+        "summary": "similar to PCMinimap.",
+        "authors": [
+          {
+            "name": "Infinity_Slime",
+            "role": "OriginalMod",
+            "avatar": "Infinity_Slime.png",
+            "color": "#00FFFF"
+          }
+        ],
+        "category": "Qol",
+        "license": "MIT",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": []
+      },
+      "publishedAt": "2026-12-12T19:48:33Z"
+    },
+    {
       "uid": "fc731e9a-2844-433b-ade1-5a0ab23165c4",
       "version": "2.0.2",
       "download": {
