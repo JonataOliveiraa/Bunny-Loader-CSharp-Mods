@@ -3965,6 +3965,50 @@
       "publishedAt": "2026-12-04T04:04:11Z"
     },
     {
+      "uid": "511bdfbf-3c7b-4e5c-ac6c-d5330c40be0c",
+      "version": "1.2.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-titlesultimate-v1.2.0/titlesultimate.bl",
+        "sha256": "235002b238ee242bc4dcaf1222785d43e88ed74a4628e3b9659bb24bce58d9ca",
+        "size": 528947
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "authors/Oblivionist.png"
+      ],
+      "manifest": {
+        "uid": "511bdfbf-3c7b-4e5c-ac6c-d5330c40be0c",
+        "id": "titlesultimate",
+        "name": "Titles Ultimate",
+        "version": "1.2.0",
+        "authors": [
+          {
+            "name": "Oblivionist",
+            "role": "Owner",
+            "color": "#D00000",
+            "avatar": "Oblivionist.png"
+          }
+        ],
+        "type": "mod",
+        "blVersion": 3,
+        "category": "Gameplay",
+        "license": "All rights reserved",
+        "theme": {
+          "accent": "#FFD60A",
+          "panel": "#2A0808",
+          "text": "#FFF4E0",
+          "heading": "#FFD60A",
+          "button": "#D00000",
+          "buttonText": "#FFFFFF",
+          "background": "#140505",
+          "backgroundMode": ""
+        }
+      },
+      "publishedAt": "2026-12-12T03:20:05Z"
+    },
+    {
       "uid": "5f0b0d15-6ee8-4e03-aafb-825d9ba5ca19",
       "version": "2.0.2",
       "download": {
