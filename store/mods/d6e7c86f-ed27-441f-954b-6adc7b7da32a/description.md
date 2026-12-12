@@ -24,3 +24,4 @@
 **Buttons**
 
 - Auto Trash
+- Quick Trash
