@@ -748,6 +748,46 @@
       "publishedAt": "2026-11-16T08:58:39Z"
     },
     {
+      "uid": "f56e2047-ce4d-4706-af7b-155bf370e197",
+      "version": "1.0.1",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ControlButtonOpacity-v1.0.1/ControlButtonOpacity.bl",
+        "sha256": "22167d66a00d153cbb28506841c19aace35022e40fbfc897a77b98f30ac3b792",
+        "size": 13695
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "authors/Infinity_Slime.png"
+      ],
+      "manifest": {
+        "uid": "f56e2047-ce4d-4706-af7b-155bf370e197",
+        "id": "ControlButtonOpacity",
+        "name": "ControlButtonOpicaty",
+        "version": "1.0.1",
+        "entry": "ControlButtonOpacity.cs",
+        "authors": [
+          {
+            "name": "Infinity_Slime",
+            "role": "OriginalMod",
+            "avatar": "Infinity_Slime.png",
+            "color": "#00FFFF"
+          }
+        ],
+        "summary": "Now you can adjust the opacity of each button individually",
+        "description": "Now you can adjust the opacity of each button individually",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": [],
+        "type": "mod",
+        "updated": "2026-12-12"
+      },
+      "publishedAt": "2026-12-12T03:19:38Z"
+    },
+    {
       "uid": "1fcf28d1-a7a5-4915-9541-741da5ebc497",
       "version": "2.6.4",
       "download": {

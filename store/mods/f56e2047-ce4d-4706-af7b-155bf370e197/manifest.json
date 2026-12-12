@@ -1,0 +1,22 @@
+{
+  "uid": "f56e2047-ce4d-4706-af7b-155bf370e197",
+  "id": "ControlButtonOpacity",
+  "name": "ControlButtonOpicaty",
+  "version": "1.0.1",
+  "entry": "ControlButtonOpacity.cs",
+  "authors": [
+  {
+      "name": "Infinity_Slime",
+      "role": "OriginalMod",
+      "avatar": "Infinity_Slime.png",
+      "color": "#00FFFF"
+    }
+  ],
+  "summary": "Now you can adjust the opacity of each button individually",
+  "description": "Now you can adjust the opacity of each button individually", 
+  "blVersion": 3,
+  "gameVersion": [301720,301720],
+  "dependencies": [],
+  "type": "mod",
+  "updated": "2026-12-12"
+}
