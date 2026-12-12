@@ -1,0 +1,44 @@
+{
+  "id": "miningcracks_take_on_luiafk",
+  "uid": "2fa9e633-f344-4514-8c34-5d6cf96bb999",
+  "name": "LuiAFK Reborn",
+  "version": "1.0.0",
+  "type": "mod",
+  "authors": [
+    {
+      "name": "Luiafk",
+      "role": "Original Creator"
+    },
+    {
+      "name": "miningcrack",
+      "role": "Ported and maintained (PC)",
+      "avatar": "miningcrack.jpg"
+    },
+    {
+      "name": "Brutaliaa",
+      "role": "Ported and maintained (PC)",
+      "avatar": "brutaliaa.jpg"
+    },
+    {
+      "name": "mantovani",
+      "role": "Bunny Loader port",
+      "avatar": "mantovani.jpg"
+    }
+  ],
+  "summary": "The LuiAFK Reborn quality-of-life collection on mobile: unlimited potions, ammo and consumables, autobuilders with placement preview, harvester chests, mobile merchants and banks, Combo Rod and much more, adapted for touch.",
+  "localizedSummaries": {
+    "es-ES": "La colección de calidad de vida de LuiAFK Reborn en el móvil: pociones, munición y consumibles ilimitados, autoconstructores con vista previa, cofres cosechadores, mercaderes y bancos móviles, Combo Rod y mucho más, adaptado al tacto.",
+    "pt-BR": "A coleção de qualidade de vida do LuiAFK Reborn no celular: poções, munição e consumíveis ilimitados, autobuilders com prévia de colocação, baús de colheita, mercadores e bancos móveis, Combo Rod e muito mais, adaptado para toque.",
+    "ru-RU": "Коллекция улучшений качества жизни LuiAFK Reborn на телефоне: бесконечные зелья, боеприпасы и расходники, автостроители с предпросмотром, сундуки-сборщики, мобильные торговцы и банки, Combo Rod и многое другое, адаптировано под сенсорное управление."
+  },
+  "links": [
+    {
+      "title": "Original Mod (Steam)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2831752947"
+    }
+  ],
+  "license": "MIT (see license.md; original code by Luiafk, published with permission)",
+  "category": "QoL",
+  "blVersion": 3,
+  "updated": "2026-12-11"
+}
