@@ -2,13 +2,12 @@
   "uid": "2b04a710-c085-4984-bb33-21d060fe8346",
   "id": "prism_light",
   "name": "Prism Light",
-  "version": "1.0.0",
+  "version": "1.2.1",
   "authors": [
       {
           "name": "OVX",
           "role": "Owner",
-          "color": "#211d35",
-          "link": "https://discord.gg/bZkh5GpR",
+          "color": "#B573D0",
           "avatar": "ovx.png"
       }
   ],
@@ -27,5 +26,11 @@
   "backgroundMode": "",
   "backgroundScale": null,
   "backgroundDim": null
-  }
+  },
+  "links": [
+      {
+      "title": "Discord Server (ovx studio)",
+      "url": "https://discord.gg/9NysNeuRm9"
+      }
+  ]
 }

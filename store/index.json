@@ -3171,11 +3171,11 @@
     },
     {
       "uid": "2b04a710-c085-4984-bb33-21d060fe8346",
-      "version": "1.0.0",
+      "version": "1.2.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-prism_light-v1.0.0/prism_light.bl",
-        "sha256": "ae0d3b640dc6739c3d1f797b2dd72664eb878c65bb34e46ce3a8a228ca284c8c",
-        "size": 686441
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-prism_light-v1.2.1/prism_light.bl",
+        "sha256": "eb380fb7640b75e0cbe8b1066b313dd239491232e2d5b199e26794e7cf938dda",
+        "size": 689073
       },
       "files": [
         "manifest.json",
@@ -3191,13 +3191,12 @@
         "uid": "2b04a710-c085-4984-bb33-21d060fe8346",
         "id": "prism_light",
         "name": "Prism Light",
-        "version": "1.0.0",
+        "version": "1.2.1",
         "authors": [
           {
             "name": "OVX",
             "role": "Owner",
-            "color": "#211d35",
-            "link": "https://discord.gg/bZkh5GpR",
+            "color": "#B573D0",
             "avatar": "ovx.png"
           }
         ],
@@ -3216,7 +3215,13 @@
           "backgroundMode": "",
           "backgroundScale": null,
           "backgroundDim": null
-        }
+        },
+        "links": [
+          {
+            "title": "Discord Server (ovx studio)",
+            "url": "https://discord.gg/9NysNeuRm9"
+          }
+        ]
       },
       "publishedAt": "2026-12-09T17:16:03Z"
     },
