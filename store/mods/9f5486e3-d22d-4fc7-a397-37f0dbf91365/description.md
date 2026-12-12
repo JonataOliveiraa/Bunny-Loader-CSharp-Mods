@@ -1,3 +1,9 @@
+<p style="font-size:60px;font-weight:bold;line-height:1.1">TURN OFF FRAME SKIP!!!</p>
+
+# TURN OFF FRAME SKIP!!!
+
+If the water or the screen looks jittery, open the regular game Settings and turn **Frame Skip** off.
+
 # LumiWorld: realistic lighting for Terraria Mobile
 
 LumiWorld turns up the graphics with soft sun beams, warm bloom, rich colour grading and a different look for every biome. It runs on Bunny Loader and is built to work on phones, from weak ones to flagships. Almost everything can be tuned with a slider or switched off, so you can build the look you like and still keep the game smooth.
@@ -70,6 +76,8 @@ These are suggestions, not measured frame rates. If your phone is not listed, st
 - **Target FPS:** the frame rate Auto Quality tries to hold. 30 is a good default for phones; raise it if your phone can hold more.
 
 ## Settings guide
+
+The number sliders use whole numbers. On the ones that go up to 200 or 300, 100 is the normal strength, so you can go lower or higher from there. Sliders that stop at 100 are a plain percentage.
 Every setting is listed below with what it does and how it affects smoothness. "Heavy", "medium" and "light" describe the relative cost on a phone, not exact numbers.
 
 ### General
@@ -77,7 +85,7 @@ Every setting is listed below with what it does and how it affects smoothness. "
 - **Auto Device Check:** see "Built for weak devices". Keep it on unless you know your phone is strong and it is wrongly flagging it.
 - **Nahh Brah I'm Too Low:** the emergency low mode. The single biggest saving, but it removes almost all of the look.
 - **Photo Mode:** puts everything at its best for a screenshot and turns motion blur off. Turn it off again to play; it is heavy.
-- **Shadow Lift (0 to 1):** a faint light added so black ground and caves keep a hint of shape. Raise it if parts of the ground turn pure black; lower it for a darker, moodier cave.
+- **Shadow Lift (0 to 100):** a faint light added so black ground and caves keep a hint of shape. Raise it if parts of the ground turn pure black; lower it for a darker, moodier cave.
 - **Tile Glow and Tile Glow Amount:** hallowed, mushroom, corruption, crimson, ice, jungle, hellstone and gem tiles glow. Medium cost. The amount slider changes how bright the glow is; on a weak phone turn Tile Glow off or lower the amount.
 - **Ore Glow:** ores shine in their own colour where they show in the open. Light cost.
 - **Ultra Bloom:** a bigger, brighter glow for hallow, mushroom biomes and shimmer. Medium cost; it is not available on Raw Potato or Low.
@@ -87,13 +95,14 @@ Every setting is listed below with what it does and how it affects smoothness. "
 - **Zoom Alignment:** makes the glows, water, lamp light and weather effects follow the game's zoom, so they stay on the tiles when you zoom in or out and cover the whole screen when zoomed out. Keep it on. If anything looks to be in the wrong place when you zoom, turn it off and tell the author.
 - **Sun Follows Zoom:** scales the sun light shafts with the game's zoom. The sun and moon glows fade out while you are zoomed in or out so they cannot drift away from the sun or moon. Turn this off only if the rays look misplaced when you zoom.
 - **Rain Clear Zone (0 to 12):** how many blocks around you the rain warp and drops do not reach. Raise it if rain over your character is distracting.
+- **Rain Style (Wavy or Straight):** Wavy bends the picture like water running down a window. Straight keeps the picture steady.
 - **Auto Quality and Target FPS:** see above.
 - **Debug and Benchmark:** tools for finding what costs frames; see "Finding what is slow".
 
 ### Sun
 - **Sun Shader:** the sun glow and the light shafts. This is one of the heavier parts. Turn it off for a big saving if you do not need the rays.
-- **Sun Shine (0 to 2):** the strength of the lens flare when the sun is on screen on a clear day.
-- **Sun Rays (0 to 2):** how strong the light shafts are. Lowering this does not save frames by itself; turn Sun Shader off for the saving. Lower it if the shafts feel too strong.
+- **Sun Shine (0 to 200, 100 is normal):** the strength of the lens flare when the sun is on screen on a clear day.
+- **Sun Rays (0 to 200, 100 is normal):** how strong the light shafts are. Lowering this does not save frames by itself; turn Sun Shader off for the saving. Lower it if the shafts feel too strong.
 
 ### Water
 - **Water Style (0 to 2):** 0 Regular is clean blue water with a soft reflection and no glow effects, and is the lightest. 1 Current is the full glowing water with light patterns on the lake floor. 2 Hyper adds twinkling sparkle on the ripples, deeper colour and stronger reflections, and costs the most. Graphics levels 1 to 6 set this for you; set Graphics to 0 to choose it yourself.
@@ -108,19 +117,22 @@ Every setting is listed below with what it does and how it affects smoothness. "
 - **Lightning:** the flash and colour shift when lightning strikes.
 
 ### Look
-- **Bloom (0 to 2):** how strongly bright things glow. Bloom is a heavy full-screen effect. Setting it to 0 turns it off and is one of the best ways to gain frames.
-- **Bloom Smoothness (0 to 1):** softens the edges of the bloom and calms the pulsing, which removes the fizzy shimmer on bright glows. Higher is calmer; 0 is the sharpest. If bright glows look fizzy, raise it. It costs almost nothing.
-- **Grade, Grade Strength (0 to 1):** the colour grade: cool shadows, warm highlights, haze and vignette. The strength slider goes from plain game colours (0) to the full cinematic look (1). Light to medium cost.
+- **Bloom (0 to 200, 100 is normal):** how strongly bright things glow. Bloom is a heavy full-screen effect. Setting it to 0 turns it off and is one of the best ways to gain frames.
+- **Bloom Smoothness (0 to 100):** softens the edges of the bloom and calms the pulsing, which removes the fizzy shimmer on bright glows. Higher is calmer; 0 is the sharpest. If bright glows look fizzy, raise it. It costs almost nothing.
+- **Grade, Grade Strength (0 to 100):** the colour grade: cool shadows, warm highlights, haze and vignette. The strength slider goes from plain game colours (0) to the full cinematic look (1). Light to medium cost.
+- **Color Tint (0 to 100):** how much blue shadow and warm highlight the grade adds. 0 keeps the original colours.
+- **Horizon Haze (0 to 100):** the pale wash along the ground line. 0 removes it.
 
 ### Atmosphere and detail
 - **Atmosphere:** haze, fog, wet look, rainbow, stars, underwater effect, heat shimmer, vignette and grain. A full-screen pass, medium to heavy. Turn it off on weak phones.
-- **Motion Blur (0 to 2):** a light streak when the camera moves fast. Light cost. Set it to 0 if you dislike it or want a little extra speed. It turns itself off when you stand still.
-- **Distance Haze (0 to 1):** a blue-green mist on far hills and mountains.
+- **Motion Blur (0 to 200, 100 is normal):** a light streak when the camera moves fast. Light cost. Set it to 0 if you dislike it or want a little extra speed. It turns itself off when you stand still.
+- **Motion Blur On/Off:** a switch for the motion blur. It overrides every Graphics level. Photo Mode also turns the blur off.
+- **Distance Haze (0 to 100):** a blue-green mist on far hills and mountains.
 - **Biomes:** the per-biome fog colour, tint and particles.
 - **Particles:** the small living details: fireflies, drips, splashes, dust devils, smoke. Light, but turn it off on a very weak phone.
 - **Light Spill:** bounce light from the ground and coloured light around torches and lava.
 - **Wet Ground:** a glossy sheen on wet ground and ice.
-- **Lamp Bloom (0 to 2):** the size and strength of the glow around torches, lanterns and gems.
+- **Lamp Bloom (0 to 200, 100 is normal):** the size and strength of the glow around torches, lanterns and gems.
 - **Smooth Lighting and Smooth Strength:** softens the blocky tile lighting. This is heavier, so it starts off. Turn it on only on a strong phone.
 - **Shader Quality (0 to 2):** how many screen samples the shaders take. 0 is the fastest, 2 the best. Lowering this is an easy way to gain frames with little visible change.
 - **Contact Shadows:** a soft shadow under you and nearby creatures. Off by default and not used until High.

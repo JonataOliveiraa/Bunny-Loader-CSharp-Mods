@@ -2085,11 +2085,11 @@
     },
     {
       "uid": "9f5486e3-d22d-4fc7-a397-37f0dbf91365",
-      "version": "1.41.21",
+      "version": "1.43.7",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-LumiWorld-v1.41.21/LumiWorld.bl",
-        "sha256": "2c338d137fd857e9c10f43affc36d8788a457d3b684cd897bbe74cd75d99b36a",
-        "size": 782902
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-LumiWorld-v1.43.7/LumiWorld.bl",
+        "sha256": "cd2255e9e0c233657224b5d0ef6b8a5a670bb094de1a60a7bd40f14c5af127ab",
+        "size": 786381
       },
       "files": [
         "manifest.json",
@@ -2108,7 +2108,7 @@
         "uid": "9f5486e3-d22d-4fc7-a397-37f0dbf91365",
         "id": "LumiWorld",
         "name": "LumiWorld: Heavy Shaders",
-        "version": "1.41.21",
+        "version": "1.43.7",
         "authors": [
           {
             "name": "kanevoid20",
