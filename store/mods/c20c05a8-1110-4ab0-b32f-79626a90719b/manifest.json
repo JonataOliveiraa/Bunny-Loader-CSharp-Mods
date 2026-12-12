@@ -1,0 +1,43 @@
+{
+  "uid": "c20c05a8-1110-4ab0-b32f-79626a90719b",
+  "id": "ore_glimmer",
+  "type": "mod",
+  "name": "Ore Glimmer",
+  "localizedNames": {
+    "en-US": "Ore Glimmer",
+    "es-ES": "Resplandor de Veta",
+    "pt-BR": "Brilho de Veta",
+    "en": "Ore Glimmer",
+    "es": "Resplandor de Veta",
+    "pt": "Brilho de Veta"
+  },
+  "localizedSummaries": {
+    "es-ES": "Baja a las cuevas con una luz y los minerales cercanos destellan con el color de cada uno, incluso los enterrados. Los corazones y frutos de vida brillan en rojo tenue. Las antorchas se pueden llevar en la cabeza como accesorio social.",
+    "en-US": "Head into the caves with a light and nearby ores sparkle in their own colors, even buried ones. Life crystals and life fruit glow a soft red. Torches can be worn on the head as a vanity accessory.",
+    "pt-BR": "Desça às cavernas com uma luz e os minérios próximos brilham com a cor de cada um, até os enterrados. Corações e frutos de vida brilham em vermelho suave. As tochas podem ser usadas na cabeça como acessório social.",
+    "en": "Head into the caves with a light and nearby ores sparkle in their own colors, even buried ones. Life crystals and life fruit glow a soft red. Torches can be worn on the head as a vanity accessory.",
+    "es": "Baja a las cuevas con una luz y los minerales cercanos destellan con el color de cada uno, incluso los enterrados. Los corazones y frutos de vida brillan en rojo tenue. Las antorchas se pueden llevar en la cabeza como accesorio social.",
+    "pt": "Desça às cavernas com uma luz e os minérios próximos brilham com a cor de cada um, até os enterrados. Corações e frutos de vida brilham em vermelho suave. As tochas podem ser usadas na cabeça como acessório social."
+  },
+  "version": "0.2.4",
+  "authors": [
+    {
+      "name": "JonhLC",
+      "role": "Owner, idea, diseño y pruebas",
+      "color": "#E8C170"
+    }
+  ],
+  "category": "QoL",
+  "summary": "Los minerales cercanos destellan cuando llevas luz bajo tierra. Antorcha de cabeza como accesorio social.",
+  "license": "MIT",
+  "featured": false,
+  "updated": "2026-12-12",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": [],
+  "links": [],
+  "pages": []
+}
