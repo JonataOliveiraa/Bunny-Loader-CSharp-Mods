@@ -1,46 +1,46 @@
 {
   "format": 1,
-  "updatedAt": "2026-12-11T15:26:06Z",
+  "updatedAt": "2026-12-12T09:46:30Z",
   "mods": [
     {
       "uid": "5e8a2c41-7d1b-4f93-a0c6-2b9e4d7f1a38",
-      "downloads": 19909
+      "downloads": 22775
     },
     {
       "uid": "f7c355cb-8b92-4b31-9a92-5e3fbb23f4db",
-      "downloads": 17225
+      "downloads": 20276
     },
     {
       "uid": "014c5e14-f5fb-4bba-af24-10221cb54e80",
-      "downloads": 16321
+      "downloads": 17230
     },
     {
       "uid": "ed06a60f-5b26-47ab-b684-e801ff88f2aa",
-      "downloads": 14328
+      "downloads": 15287
     },
     {
       "uid": "cefdf353-c563-4845-b253-85a851e5d84c",
-      "downloads": 12418
+      "downloads": 13325
     },
     {
       "uid": "f16fc5fd-5b01-42dc-bdbc-669bfda6c090",
-      "downloads": 10707
+      "downloads": 11476
     },
     {
       "uid": "5bd9553e-8439-4ddb-a12c-805b34b855e8",
-      "downloads": 9076
+      "downloads": 9718
     },
     {
       "uid": "47f60fb6-0b46-453e-b19e-389867412da8",
-      "downloads": 8211
+      "downloads": 8778
     },
     {
       "uid": "66fe0c38-fc1d-4bbb-8e08-0d849c25ce91",
-      "downloads": 7857
+      "downloads": 8271
     },
     {
       "uid": "ff3c9951-6fe1-4219-96bf-ddb85446a749",
-      "downloads": 7640
+      "downloads": 8120
     }
   ]
 }
