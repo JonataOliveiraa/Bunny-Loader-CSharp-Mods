@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.0.2 (2026-12-12)
+
+- Fixed a possible "Begin cannot be called again until End" draw error: every effect that opens the SpriteBatch now closes it in a finally block, effects that restart the batch always restore the game's batch state, and a leftover open batch from a failed draw is closed before the next frame draws. No visual changes.
+
+## 1.0.1 (2026-12-12)
+
+Stability fixes around world saving, found while investigating a native crash on map save. That crash was traced to an old world carrying many kept map cells from mods that are no longer loaded (in the loader's map-save path), not to this mod: in a clean world, saving works normally with Juicy! and LuiAFK Reborn together. These fixes close real paths found along the way.
+
+- Tiles hidden during block/chest/door/furniture animations are now always restored before any world save (save & quit and autosave), when the game pauses, and when the mod unloads — a save can no longer record a tile as invisible because of an animation
+- An error while drawing an animation can no longer leave a tile stuck invisible
+- No visual or gameplay changes
+
 ## 1.0.0
 
 First Bunny Loader release of Juicy! by bodywasher, ported to Terraria Mobile.

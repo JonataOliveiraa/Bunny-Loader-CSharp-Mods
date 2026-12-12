@@ -1729,11 +1729,11 @@
     },
     {
       "uid": "5481a9d8-dcd0-4631-9a1f-2a41725daf36",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-JuicyMod-v1.0.0/JuicyMod.bl",
-        "sha256": "6254a64ca6f644f70cb484b9b9c3d2214e64fb93cba0645ad324d8a09fa33fe7",
-        "size": 273671
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-JuicyMod-v1.0.2/JuicyMod.bl",
+        "sha256": "89e81e3308d8bc6b2606055ce33f4322ab81a82a22f5a09a9e07f6ae415b9613",
+        "size": 277638
       },
       "files": [
         "manifest.json",
@@ -1751,7 +1751,7 @@
         "id": "JuicyMod",
         "uid": "5481a9d8-dcd0-4631-9a1f-2a41725daf36",
         "name": "Juicy!",
-        "version": "1.0.0",
+        "version": "1.0.2",
         "type": "mod",
         "authors": [
           {
