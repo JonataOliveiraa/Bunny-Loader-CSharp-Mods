@@ -1,0 +1,28 @@
+{
+  "uid": "aec74d53-8d61-41a1-8d52-cea08e55d961",
+  "id": "rgbhealthbars",
+  "name": "RGB Health Bars",
+  "version": "1.1.0",
+  "authors": [
+    {
+      "name": "Oblivionist",
+      "role": "Owner",
+      "color": "#D00000",
+      "avatar": "Oblivionist.png"
+    }
+  ],
+  "type": "mod",
+  "blVersion": 3,
+  "category": "Visual",
+  "license": "All rights reserved",
+  "theme": {
+    "accent": "#FFD60A",
+    "panel": "#2A0808",
+    "text": "#FFF4E0",
+    "heading": "#FFD60A",
+    "button": "#D00000",
+    "buttonText": "#FFFFFF",
+    "background": "#140505",
+    "backgroundMode": ""
+  }
+}

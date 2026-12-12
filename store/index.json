@@ -3425,6 +3425,51 @@
       "publishedAt": "2026-12-07T13:32:29Z"
     },
     {
+      "uid": "aec74d53-8d61-41a1-8d52-cea08e55d961",
+      "version": "1.1.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-rgbhealthbars-v1.1.0/rgbhealthbars.bl",
+        "sha256": "6d25c956c964c6b4eda72699eb60d2250f23da892134309a4e3bd8dc48ce9d6d",
+        "size": 261362
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "authors/Oblivionist.png"
+      ],
+      "manifest": {
+        "uid": "aec74d53-8d61-41a1-8d52-cea08e55d961",
+        "id": "rgbhealthbars",
+        "name": "RGB Health Bars",
+        "version": "1.1.0",
+        "authors": [
+          {
+            "name": "Oblivionist",
+            "role": "Owner",
+            "color": "#D00000",
+            "avatar": "Oblivionist.png"
+          }
+        ],
+        "type": "mod",
+        "blVersion": 3,
+        "category": "Visual",
+        "license": "All rights reserved",
+        "theme": {
+          "accent": "#FFD60A",
+          "panel": "#2A0808",
+          "text": "#FFF4E0",
+          "heading": "#FFD60A",
+          "button": "#D00000",
+          "buttonText": "#FFFFFF",
+          "background": "#140505",
+          "backgroundMode": ""
+        }
+      },
+      "publishedAt": "2026-12-12T12:59:20Z"
+    },
+    {
       "uid": "552ef0a7-da91-4e3c-a6fa-7a83a2a61d15",
       "version": "1.0.0",
       "download": {
