@@ -2080,11 +2080,11 @@
     },
     {
       "uid": "2fa9e633-f344-4514-8c34-5d6cf96bb999",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-miningcracks_take_on_luiafk-v1.0.0/miningcracks_take_on_luiafk.bl",
-        "sha256": "66203e51ac50bba4c5dc9ad5213aabc2d6404b2387d5963d45a5c516aee9ead6",
-        "size": 1220621
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-miningcracks_take_on_luiafk-v1.0.1/miningcracks_take_on_luiafk.bl",
+        "sha256": "0fcdc49213edc09d3223742c24f4015acf074f961acc96d099f7cf7c345f95b3",
+        "size": 1221066
       },
       "files": [
         "manifest.json",
@@ -2103,7 +2103,7 @@
         "id": "miningcracks_take_on_luiafk",
         "uid": "2fa9e633-f344-4514-8c34-5d6cf96bb999",
         "name": "LuiAFK Reborn",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "type": "mod",
         "authors": [
           {
@@ -2139,9 +2139,9 @@
           }
         ],
         "license": "MIT (see license.md; original code by Luiafk, published with permission)",
-        "category": "QoL",
+        "category": "Utility",
         "blVersion": 3,
-        "updated": "2026-12-11"
+        "updated": "2026-12-12"
       },
       "publishedAt": "2026-12-12T03:23:00Z"
     },

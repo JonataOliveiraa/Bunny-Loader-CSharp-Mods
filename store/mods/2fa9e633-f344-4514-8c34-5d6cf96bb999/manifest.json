@@ -2,7 +2,7 @@
   "id": "miningcracks_take_on_luiafk",
   "uid": "2fa9e633-f344-4514-8c34-5d6cf96bb999",
   "name": "LuiAFK Reborn",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "mod",
   "authors": [
     {
@@ -38,7 +38,7 @@
     }
   ],
   "license": "MIT (see license.md; original code by Luiafk, published with permission)",
-  "category": "QoL",
+  "category": "Utility",
   "blVersion": 3,
-  "updated": "2026-12-11"
+  "updated": "2026-12-12"
 }
