@@ -4464,6 +4464,35 @@
       "publishedAt": "2026-11-16T09:00:25Z"
     },
     {
+      "uid": "c3e8a1d4-52b7-4f9a-8e60-1d7b94a2f5c3",
+      "version": "0.1.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-trajevacio-v0.1.0/trajevacio.bl",
+        "sha256": "723cd7c4eb8c97bc27c5fcc9df9e901ac4dddf7a315da138ba8a012feaa33b17",
+        "size": 11737
+      },
+      "files": [
+        "manifest.json",
+        "icon.png"
+      ],
+      "manifest": {
+        "uid": "c3e8a1d4-52b7-4f9a-8e60-1d7b94a2f5c3",
+        "id": "trajevacio",
+        "type": "mod",
+        "name": "Traje del Vacío",
+        "version": "0.1.0",
+        "authors": [
+          "VOIDEN.05"
+        ],
+        "category": "Gameplay",
+        "summary": "Tres objetos de vanidad: Vasija, Capa de ala de polilla y Piernas de vacío.",
+        "license": "Personal use",
+        "blVersion": 3,
+        "dependencies": []
+      },
+      "publishedAt": "2026-12-12T18:17:55Z"
+    },
+    {
       "uid": "628fa4c5-8211-4b39-a7d6-ac827426a3fd",
       "version": "2.0.3",
       "download": {

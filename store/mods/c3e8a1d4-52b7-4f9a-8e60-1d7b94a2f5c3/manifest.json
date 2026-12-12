@@ -1,0 +1,13 @@
+{
+  "uid": "c3e8a1d4-52b7-4f9a-8e60-1d7b94a2f5c3",
+  "id": "trajevacio",
+  "type": "mod",
+  "name": "Traje del Vacío",
+  "version": "0.1.0",
+  "authors": ["VOIDEN.05"],
+  "category": "Gameplay",
+  "summary": "Tres objetos de vanidad: Vasija, Capa de ala de polilla y Piernas de vacío.",
+  "license": "Personal use",
+  "blVersion": 3,
+  "dependencies": []
+}
