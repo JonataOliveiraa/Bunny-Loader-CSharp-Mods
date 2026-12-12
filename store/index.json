@@ -1728,6 +1728,63 @@
       "publishedAt": "2026-11-30T21:56:12Z"
     },
     {
+      "uid": "5481a9d8-dcd0-4631-9a1f-2a41725daf36",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-JuicyMod-v1.0.0/JuicyMod.bl",
+        "sha256": "6254a64ca6f644f70cb484b9b9c3d2214e64fb93cba0645ad324d8a09fa33fe7",
+        "size": 273671
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "description_es-ES.md",
+        "description_pt-BR.md",
+        "description_ru-RU.md",
+        "authors/bodywasher.png",
+        "authors/mantovani.jpg"
+      ],
+      "manifest": {
+        "id": "JuicyMod",
+        "uid": "5481a9d8-dcd0-4631-9a1f-2a41725daf36",
+        "name": "Juicy!",
+        "version": "1.0.0",
+        "type": "mod",
+        "authors": [
+          {
+            "name": "bodywasher",
+            "role": "Original Creator",
+            "avatar": "bodywasher.png"
+          },
+          {
+            "name": "mantovani",
+            "role": "Bunny Loader port",
+            "avatar": "mantovani.jpg"
+          }
+        ],
+        "summary": "Purely visual juice for Terraria Mobile: hits flash and squash, enemies break into pieces, weapons swing with weight, doors and chests bounce, and the world gets soft light rays. Every effect can be toggled in the config.",
+        "localizedSummaries": {
+          "pt-BR": "Suco puramente visual para o Terraria Mobile: golpes piscam e amassam, inimigos quebram em pedaços, armas balançam com peso, portas e baús quicam e o mundo ganha raios de luz suaves. Cada efeito pode ser ligado ou desligado no config.",
+          "es-ES": "Jugo puramente visual para Terraria Mobile: los golpes destellan y aplastan, los enemigos se rompen en pedazos, las armas se balancean con peso, las puertas y cofres rebotan y el mundo recibe rayos de luz suaves. Cada efecto se puede activar o desactivar en la configuración.",
+          "ru-RU": "Чисто визуальный сок для Terraria Mobile: удары вспыхивают и сплющивают, враги разлетаются на куски, оружие качается с весом, двери и сундуки подпрыгивают, а мир получает мягкие лучи света. Каждый эффект можно включить или выключить в настройках."
+        },
+        "links": [
+          {
+            "title": "Original Mod (Steam)",
+            "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854326851"
+          }
+        ],
+        "license": "MIT No Attribution (see license.md)",
+        "category": "Utility",
+        "blVersion": 3,
+        "updated": "2026-12-12"
+      },
+      "publishedAt": "2026-12-12T05:19:47Z"
+    },
+    {
       "uid": "e00b2600-6060-5ef5-8959-dc15eb7bad1b",
       "version": "1.7.0",
       "download": {
