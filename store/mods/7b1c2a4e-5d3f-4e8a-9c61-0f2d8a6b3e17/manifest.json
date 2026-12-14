@@ -1,0 +1,39 @@
+{
+  "uid": "7b1c2a4e-5d3f-4e8a-9c61-0f2d8a6b3e17",
+  "id": "BetterSwings",
+  "name": "Better Swings",
+  "version": "1.0.0",
+  "localizedSummaries": {
+    "en-US": "Enchanced visuals",
+    "pt-BR": "Melhorias visuais",
+    "es-ES": "Mejoras visuales"
+  },
+  "authors": [
+    {
+      "name": "Zayah",
+      "role": "Developer",
+      "color": "#800FFF"
+    },
+    {
+      "name": "Niltz",
+      "role": "Artist",
+      "color": "#00FFFF"
+    }
+  ],
+  "type": "Mod",
+  "category": "Visual",
+  "license": "Restricted Use License",
+  "blVersion": 3,
+  "theme": {
+    "accent": "#FFC94A",
+    "panel": "#0F1A3D",
+    "text": "#E8ECF5",
+    "heading": "#FFC94A",
+    "button": "#C9962B",
+    "buttonText": "#0B1230",
+    "background": "#070D24",
+    "backgroundMode": "",
+    "backgroundScale": null,
+    "backgroundDim": null
+  }
+}

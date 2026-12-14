@@ -399,6 +399,65 @@
       "publishedAt": "2026-12-08T18:28:35Z"
     },
     {
+      "uid": "7b1c2a4e-5d3f-4e8a-9c61-0f2d8a6b3e17",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-BetterSwings-v1.0.0/BetterSwings.bl",
+        "sha256": "6f45c68f0d414b439333041af35cf9cf3025a309b4acdc8d444e8dd5871745e9",
+        "size": 1684476
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "license.md",
+        "description_es-ES.md",
+        "description_pt-BR.md",
+        "Assets/Description/TrailShowcase.png"
+      ],
+      "manifest": {
+        "uid": "7b1c2a4e-5d3f-4e8a-9c61-0f2d8a6b3e17",
+        "id": "BetterSwings",
+        "name": "Better Swings",
+        "version": "1.0.0",
+        "localizedSummaries": {
+          "en-US": "Enchanced visuals",
+          "pt-BR": "Melhorias visuais",
+          "es-ES": "Mejoras visuales"
+        },
+        "authors": [
+          {
+            "name": "Zayah",
+            "role": "Developer",
+            "color": "#800FFF"
+          },
+          {
+            "name": "Niltz",
+            "role": "Artist",
+            "color": "#00FFFF"
+          }
+        ],
+        "type": "Mod",
+        "category": "Visual",
+        "license": "Restricted Use License",
+        "blVersion": 3,
+        "theme": {
+          "accent": "#FFC94A",
+          "panel": "#0F1A3D",
+          "text": "#E8ECF5",
+          "heading": "#FFC94A",
+          "button": "#C9962B",
+          "buttonText": "#0B1230",
+          "background": "#070D24",
+          "backgroundMode": "",
+          "backgroundScale": null,
+          "backgroundDim": null
+        }
+      },
+      "publishedAt": "2026-12-14T01:22:39Z"
+    },
+    {
       "uid": "5bd9553e-8439-4ddb-a12c-805b34b855e8",
       "version": "2.0.4",
       "download": {
