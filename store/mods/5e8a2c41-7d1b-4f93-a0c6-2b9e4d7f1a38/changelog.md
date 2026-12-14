@@ -1,3 +1,7 @@
+1.3.9.2
+
+- Fixed multiplayer: the Abyssal difficulty is now synced to joining players, so Abyssal effects (post-Plantera curses, halved defense and others) apply to everyone, not only the host.
+
 1.3.9.1
 
 - Fixed Abyssal defense: it is now properly halved (other difficulties are unaffected).
