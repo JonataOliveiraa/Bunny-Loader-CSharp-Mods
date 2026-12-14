@@ -3724,11 +3724,11 @@
     },
     {
       "uid": "aec74d53-8d61-41a1-8d52-cea08e55d961",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-rgbhealthbars-v1.1.0/rgbhealthbars.bl",
-        "sha256": "6d25c956c964c6b4eda72699eb60d2250f23da892134309a4e3bd8dc48ce9d6d",
-        "size": 261362
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-rgbhealthbars-v1.2.0/rgbhealthbars.bl",
+        "sha256": "ed38c45c90b98061ae84e07a9055d0cfcfeaf912deeaab108747f0c1a2315f35",
+        "size": 262874
       },
       "files": [
         "manifest.json",
@@ -3740,8 +3740,8 @@
       "manifest": {
         "uid": "aec74d53-8d61-41a1-8d52-cea08e55d961",
         "id": "rgbhealthbars",
-        "name": "RGB Health Bars",
-        "version": "1.1.0",
+        "name": "RGB Ultimate",
+        "version": "1.2.0",
         "authors": [
           {
             "name": "Oblivionist",
