@@ -1,5 +1,17 @@
 # Registro de cambios
 
+## 1.3.6 - 2026-12-13
+
+- Nuevo botón táctil 'Furia del Vampiro': aparece con el vampiro del Báculo Escarlata invocado y desata su furia (el combo antiguo de Mayús + doble toque abajo sigue funcionando)
+- Las habilidades de los conjuntos de armadura y el ataque de ejecución de La Hummer ahora indican el botón 'Habilidad de armadura' en sus descripciones; el botón también aparece montado en La Hummer con su mejora
+- Sobres, cajas y bolsas del tesoro ahora dicen que toques 'Usar' en el inventario para abrir, en vez de clic derecho
+- Corregido el Sobre de mazmorra que no se abría: vuelve a mostrar la opción de abrir y se abre con una llave dorada (sin llave, no se consume nada ni se da recompensa)
+- Las descripciones de los objetos ahora indican el botón de ataque secundario en vez de clic derecho
+- Corregida la centinela Grieta Cuántica de la Smart Stick que no causaba daño (al relámpago en cadena le faltaba la marca friendly; el relámpago del látigo Sparky tenía el mismo problema y se corrigió también)
+- Corregido el spam de excepciones al dibujar armaduras cuando un valor de ranura de equipamiento caía fuera del rango válido (reportado con la JellySlimeplate; la misma protección se añadió al dibujo de la Crab Breastplate, la mascota Froglet y el Phantom Hat)
+- Corregido el planeo de las armas heavy melee al caer con el analógico en diagonal hacia abajo (eliminado el freno de caída durante los balanceos)
+- La reforja de armadura de Vulcano ahora usa la interfaz del Pulidor de armaduras: las piezas equipadas aparecen y se seleccionan tocando, con el coste en monedas mostrado antes de reforjar
+
 ## 1.3.5 - 2026-12-11
 
 - Corregido un cierre al golpear con el Tomo del Monolito tras sesiones largas (un objeto en caché obsoleto podía anular la consulta del enfriamiento del escudo); revisados los enfriamientos de Zweihander, Chikage, Gran Gaboonga y Tijeras Excéntricas, que ya usan un objeto vivo/nuevo
@@ -19,7 +31,6 @@
 - Se han corregido los enfriamientos de los objetos que se quedaban atascados
 - Se ha corregido que el minijefe Breathtaker no apareciera (la cerilla ahora cae correctamente)
 - Varias correcciones para igualar la versión de PC del mod
-
 - Corregido el Caos Astral que no disparaba (solo se veía la animación de levantar el libro)
 - Corregido el Globo Celestial que no ocultaba la transformación de hombre lobo/tritón al cerrar el ojo
 - Corregidas las notificaciones de desbloqueo de foto, que aparecían como claves sin traducir en lugar de texto

@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.3.6 - 2026-12-13
+
+- New 'Vampire's Rage' touch button: it appears while the Scarlet Staff's vampire is summoned and unleashes her rage (the old Shift + double-tap down combo still works)
+- Armor set abilities and The Hummer's execution attack now point to the 'Armor ability' button in their descriptions; the button also shows up while riding The Hummer with its upgrade
+- Envelopes, crates and treasure bags now say to tap 'Use' in the inventory to open, instead of right click
+- Fixed the Dungeon Envelope not opening: it shows the Open option again and opens when you have a Golden Key (without a key, nothing is consumed and no reward is given)
+- Item descriptions now mention the secondary attack button instead of right click
+- Fixed the Smart Stick's Quantum Rift sentry dealing no damage (its chain lightning was missing the friendly flag; the Sparky whip's chain lightning had the same issue and was fixed too)
+- Fixed exception spam when drawing armor if an equipment slot value fell outside the valid range (reported with the JellySlimeplate; the same guard was added to the Crab Breastplate, Froglet pet and Phantom Hat drawing)
+- Fixed heavy melee weapons letting you hover while falling with the stick held diagonally down (removed the fall brake during swings)
+- Vulcan's armor reforge now uses the Armor Polisher interface: your equipped pieces show up and are selected by tapping, with the coin cost shown before reforging
+
 ## 1.3.5 - 2026-12-11
 
 - Fixed a crash when hitting with the Monolith Tome after long sessions (a stale cached item could make the shield cooldown lookup null); rechecked the Zweihander, Chikage, Big Gaboonga and Eccentric Scissors cooldowns, which already use a live/fresh item
@@ -19,7 +31,6 @@
 - Fixed item cooldowns getting stuck
 - Fixed the Breathtaker mini-boss not spawning (the match now drops correctly)
 - Several fixes to match the PC version of the mod
-
 - Fixed Astral Chaos not firing (only the book-raising animation played)
 - Fixed Celestial Globe not hiding the werewolf/merfolk transformation when hidden
 - Fixed Photography unlock notifications showing raw keys instead of text
