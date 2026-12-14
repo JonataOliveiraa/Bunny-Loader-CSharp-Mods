@@ -1,0 +1,64 @@
+{
+  "uid": "8f1c2d3e-4a5b-4c6d-9e0f-112233445566",
+  "id": "DDmod",
+  "name": "DawnMod: Rising Days（黎明:初升）",
+  "version": "1.0.0",
+  "type": "mod",
+  "authors": [
+    {
+      "name": "Devil_Slime",
+      "role": "原版模组作者（DawnMod: Rising Days）",
+      "color": "#7FC8FF"
+    },
+    {
+      "name": "小x",
+      "role": "移动端移植与维护",
+      "color": "#E8C170",
+      "avatar": "xiaox.jpg"
+    },
+    {
+      "name": "Pan（旅人归途）",
+      "role": "原版图像处理致谢",
+      "color": "#9AE6B4"
+    }
+  ],
+  "category": "Conteúdo",
+  "summary": "DawnMod: Rising Days（黎明:初升）v0.4.4.3 全量移动端移植版（子世界除外）：含 750+ 物品、原版武器重制、20 个 Boss、17 个小 Boss、Boss 血条与全部 21 份原版 FXC 着色器还原及移动端性能优化。原作者 Devil_Slime，小x移动端移植与维护。",
+  "localizedSummaries": {
+    "zh-Hans": "DawnMod: Rising Days（黎明:初升）v0.4.4.3 全量移动端移植版（子世界除外）：含 750+ 物品、原版武器重制、20 个 Boss、17 个小 Boss、Boss 血条与全部 21 份原版 FXC 着色器还原及移动端性能优化。原作者 Devil_Slime，小x移动端移植与维护。",
+    "en-US": "Full mobile port of DawnMod: Rising Days (v0.4.4.3, excluding subworlds) for Bunny Loader Beta: 750+ items, vanilla weapon reworks, 20 Bosses, 17 MiniBosses, Boss health bar, all 21 original FXC shaders restored, and mobile performance optimizations. Original author: Devil_Slime. Mobile port & maintenance by 小x.",
+    "pt-BR": "Versão móvel completa de DawnMod: Rising Days v0.4.4.3, exceto submundos: mais de 750 itens, armas reformuladas, 20 chefes, 17 minichefes, barras de vida de chefes, 21 shaders FXC originais e otimizações. Autor: Devil_Slime. Adaptação e manutenção: 小x.",
+    "ru-RU": "Полная мобильная адаптация DawnMod: Rising Days v0.4.4.3 без подмиров: более 750 предметов, переработанное оружие, 20 боссов, 17 мини-боссов, полосы здоровья боссов, 21 оригинальный шейдер FXC и оптимизация. Автор: Devil_Slime. Адаптация и поддержка: 小x.",
+    "ja-JP": "DawnMod: Rising Days v0.4.4.3のモバイル移植版（サブワールドを除く）。750種以上のアイテム、既存武器の改修、20体のボスと17体のミニボス、ボスHPバー、元のFXCシェーダー21種、モバイル向け最適化を収録。原作者：Devil_Slime。移植・保守：小x。",
+    "es-ES": "Adaptación móvil completa de DawnMod: Rising Days v0.4.4.3, salvo submundos: más de 750 objetos, armas rediseñadas, 20 jefes, 17 minijefes, barras de vida de jefes, 21 sombreadores FXC originales y optimizaciones. Autor: Devil_Slime. Adaptación y mantenimiento: 小x.",
+    "ko-KR": "DawnMod: Rising Days v0.4.4.3 모바일 이식판입니다(서브월드 제외). 아이템 750종 이상, 기존 무기 개편, 보스 20종, 미니 보스 17종, 보스 체력 바, 원본 FXC 셰이더 21종과 모바일 최적화를 포함합니다. 원작자: Devil_Slime. 이식 및 유지보수: 小x.",
+    "de-DE": "Vollständige mobile Umsetzung von DawnMod: Rising Days v0.4.4.3 ohne Unterwelten: über 750 Gegenstände, überarbeitete Waffen, 20 Bosse, 17 Minibosse, Boss-Lebensleisten, alle 21 ursprünglichen FXC-Shader und Optimierungen. Original: Devil_Slime. Umsetzung und Wartung: 小x.",
+    "it-IT": "Adattamento mobile completo di DawnMod: Rising Days v0.4.4.3, esclusi i sottomondi: oltre 750 oggetti, armi rivisitate, 20 boss, 17 miniboss, barre della vita dei boss, tutti i 21 shader FXC originali e ottimizzazioni. Autore: Devil_Slime. Adattamento e manutenzione: 小x.",
+    "zh-Hant": "DawnMod: Rising Days（黎明：初升）v0.4.4.3 完整行動版移植（子世界除外）：含750多種物品、原版武器重製、20個Boss、17個小Boss、Boss血條、全部21份原版FXC著色器及行動裝置效能最佳化。原作者Devil_Slime，小x移植與維護。",
+    "pl-PL": "Pełna wersja mobilna DawnMod: Rising Days v0.4.4.3, bez podświatów: ponad 750 przedmiotów, przerobione bronie, 20 bossów, 17 minibossów, paski zdrowia bossów, wszystkie 21 oryginalnych shaderów FXC i optymalizacje. Autor: Devil_Slime. Adaptacja i utrzymanie: 小x.",
+    "fr-FR": "Adaptation mobile complète de DawnMod: Rising Days v0.4.4.3, hors sous-mondes : plus de 750 objets, armes remaniées, 20 boss, 17 mini-boss, barres de vie des boss, les 21 shaders FXC d'origine et des optimisations. Auteur : Devil_Slime. Adaptation et maintenance : 小x.",
+    "zh-TW": "DawnMod: Rising Days（黎明：初升）v0.4.4.3 完整行動版移植（子世界除外）：含750多種物品、原版武器重製、20個Boss、17個小Boss、Boss血條、全部21份原版FXC著色器及行動裝置效能最佳化。原作者Devil_Slime，小x移植與維護。"
+  },
+  "updated": "2026-12-10",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "entry": "DDmod.dll",
+  "dependencies": [],
+  "license": "All rights reserved",
+  "localizedNames": {
+    "pt-BR": "DawnMod: Rising Days",
+    "ru-RU": "DawnMod: Rising Days",
+    "ja-JP": "DawnMod: Rising Days（黎明：昇る日々）",
+    "es-ES": "DawnMod: Rising Days",
+    "ko-KR": "DawnMod: Rising Days（새벽: 떠오르는 날들）",
+    "de-DE": "DawnMod: Rising Days",
+    "it-IT": "DawnMod: Rising Days",
+    "zh-Hant": "DawnMod: Rising Days（黎明：初升）",
+    "pl-PL": "DawnMod: Rising Days",
+    "fr-FR": "DawnMod: Rising Days",
+    "zh-TW": "DawnMod: Rising Days（黎明：初升）"
+  }
+}
