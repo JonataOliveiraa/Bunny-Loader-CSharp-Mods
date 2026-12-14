@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.7.0 - 2026-12-13
+
+- Invisible projectiles bug fixed
+- Laser weapons animation bug fixed
+
 ## 2.6.4 - 2026-12-09
 
 Big update
@@ -20,12 +25,12 @@ Big update
 - Stellar Frenzy
 - True Euphoria
 
-## 2.4.15 - 2026-12-07
+## 2.5.6 - 2026-12-07
 
 - Extra damage bug fixed.
 - Compatible with mods that change animations: Directional Swing, Weapon Out Lite.
 
-## 2.4.10 - 2026-12-07
+## 2.5.0 - 2026-12-07
 
 - Unofficial port notice added to the description and the license.
 
