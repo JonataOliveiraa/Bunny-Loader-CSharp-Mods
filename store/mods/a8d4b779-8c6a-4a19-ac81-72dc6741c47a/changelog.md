@@ -1,3 +1,7 @@
+## 3.1.1
+
+Añadida la licencia (derechos reservados, por Dannier), colores del mod en Bunny Loader (tema dorado y azul oscuro) y colores en la descripción. Esta sección de Novedades se mantiene en changelog.md: cada versión nueva va arriba.
+
 ## 3.1.0
 
 Cada opción ahora dice en su nombre y descripción si SUBE los FPS (y cuánto) o si solo mejora la suavidad.

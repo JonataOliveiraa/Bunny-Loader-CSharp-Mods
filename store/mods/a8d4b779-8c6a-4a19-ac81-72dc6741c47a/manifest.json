@@ -2,16 +2,37 @@
   "uid": "a8d4b779-8c6a-4a19-ac81-72dc6741c47a",
   "id": "PixelBooster",
   "name": "PixelBooster",
-  "version": "3.1.0",
+  "version": "3.1.1",
   "authors": [
     {
       "name": "Dannier",
-      "role": "Creator"
+      "role": "Creator",
+      "color": "#FFC94A"
     }
   ],
   "category": "Utility",
   "summary": "Más FPS y más fluidez para Terraria móvil: 90 y 120 FPS sin tirones y control total de partículas en cualquier mod. Creado por Dannier.",
-  "license": "",
+  "license": "Derechos reservados (Dannier)",
   "updated": "2026-12-15",
-  "blVersion": 3
+  "blVersion": 3,
+  "type": "Mod",
+  "localizedSummaries": {
+    "en-US": "More FPS and smoothness: 90/120 FPS, particle control for any mod. By Dannier.",
+    "es-ES": "Más FPS y fluidez: 90/120 FPS y control de partículas en cualquier mod. Por Dannier.",
+    "es-419": "Más FPS y fluidez: 90/120 FPS y control de partículas en cualquier mod. Por Dannier.",
+    "es-MX": "Más FPS y fluidez: 90/120 FPS y control de partículas en cualquier mod. Por Dannier.",
+    "es-US": "Más FPS y fluidez: 90/120 FPS y control de partículas en cualquier mod. Por Dannier."
+  },
+  "theme": {
+    "accent": "#FFC94A",
+    "panel": "#0F1A3D",
+    "text": "#E8ECF5",
+    "heading": "#FFC94A",
+    "button": "#C9962B",
+    "buttonText": "#0B1230",
+    "background": "#070D24",
+    "backgroundMode": "",
+    "backgroundScale": null,
+    "backgroundDim": null
+  }
 }
