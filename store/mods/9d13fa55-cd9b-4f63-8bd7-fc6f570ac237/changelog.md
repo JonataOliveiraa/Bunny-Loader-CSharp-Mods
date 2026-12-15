@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.6
+
+- **Basic attack started Follow-Ups, Heavies or Slams by itself:** pressing the game's Interact button while holding the staff switched the attack button to the staff's secondary attacks, and it stayed that way. The Interact button is now a normal Interact button while you hold the staff, and the attack button always does the light strike. Follow-Up, Heavy and Slam are on their own buttons, as before.
+- **New setting, off by default:** "Alternate attack on the Interact button" brings the old behaviour back for players who used it.
+- **New setting, off by default:** "Hide the staff's buttons without the staff" hides the staff's touch buttons, and ignores taps on them, while you hold another item. Hold the staff when you arrange its buttons in the controls editor.
+
 ## 1.0.5
 
 - **Staff only swings, no attack:** with the game's Smart Interact control switched on, the attack went through the staff's secondary path and nothing came out unless a technique could start. It now does the normal light strike in that case.

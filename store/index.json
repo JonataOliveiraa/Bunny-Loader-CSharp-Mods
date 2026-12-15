@@ -3849,11 +3849,11 @@
     },
     {
       "uid": "9d13fa55-cd9b-4f63-8bd7-fc6f570ac237",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ruyipreview-v1.0.5/ruyipreview.bl",
-        "sha256": "d34e0f7b8fe7e8974477123c360454575d981769b3ac2e1b1dfb7a2f5849c534",
-        "size": 5168178
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ruyipreview-v1.0.6/ruyipreview.bl",
+        "sha256": "0e69921c5c23edcda1e46f0835e77365c0e37f4a4084f98b3a950931baa584b2",
+        "size": 5172152
       },
       "files": [
         "manifest.json",
@@ -3898,7 +3898,7 @@
         "uid": "9d13fa55-cd9b-4f63-8bd7-fc6f570ac237",
         "id": "ruyipreview",
         "name": "Ruyi Golden Cudgel - Mobile",
-        "version": "1.0.5",
+        "version": "1.0.6",
         "type": "mod",
         "authors": [
           {
