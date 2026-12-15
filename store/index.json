@@ -3446,6 +3446,40 @@
       "publishedAt": "2026-11-16T08:59:30Z"
     },
     {
+      "uid": "a8d4b779-8c6a-4a19-ac81-72dc6741c47a",
+      "version": "3.1.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-PixelBooster-v3.1.0/PixelBooster.bl",
+        "sha256": "bda9481bf5c7601e0894d2296b03537fea69b623cf9ab0449e0d30a842aca18b",
+        "size": 25573
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "description_es-ES.md"
+      ],
+      "manifest": {
+        "uid": "a8d4b779-8c6a-4a19-ac81-72dc6741c47a",
+        "id": "PixelBooster",
+        "name": "PixelBooster",
+        "version": "3.1.0",
+        "authors": [
+          {
+            "name": "Dannier",
+            "role": "Creator"
+          }
+        ],
+        "category": "Utility",
+        "summary": "Más FPS y más fluidez para Terraria móvil: 90 y 120 FPS sin tirones y control total de partículas en cualquier mod. Creado por Dannier.",
+        "license": "",
+        "updated": "2026-12-15",
+        "blVersion": 3
+      },
+      "publishedAt": "2026-12-15T23:22:41Z"
+    },
+    {
       "uid": "ae7c31e7-a0d5-4064-995d-acedf7fd5afc",
       "version": "2.0.3",
       "download": {

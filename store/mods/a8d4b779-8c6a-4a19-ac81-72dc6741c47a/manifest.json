@@ -1,0 +1,17 @@
+{
+  "uid": "a8d4b779-8c6a-4a19-ac81-72dc6741c47a",
+  "id": "PixelBooster",
+  "name": "PixelBooster",
+  "version": "3.1.0",
+  "authors": [
+    {
+      "name": "Dannier",
+      "role": "Creator"
+    }
+  ],
+  "category": "Utility",
+  "summary": "Más FPS y más fluidez para Terraria móvil: 90 y 120 FPS sin tirones y control total de partículas en cualquier mod. Creado por Dannier.",
+  "license": "",
+  "updated": "2026-12-15",
+  "blVersion": 3
+}
