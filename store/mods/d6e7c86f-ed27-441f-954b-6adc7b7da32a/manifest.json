@@ -2,7 +2,7 @@
   "uid": "d6e7c86f-ed27-441f-954b-6adc7b7da32a",
   "id": "quality_of_life",
   "name": "Quality Of Life",
-  "version": "0.1.8",
+  "version": "0.2.1",
   "authors": [
       {
       "name": "ovx",
@@ -23,5 +23,11 @@
         "backgroundScale": null,
         "backgroundDim": null
     },
+      "pages": [
+    {
+      "title": "Boss Dealer Api",
+      "file": "BossTraderAPI.md"
+    }
+  ],
   "blVersion": 3
 }

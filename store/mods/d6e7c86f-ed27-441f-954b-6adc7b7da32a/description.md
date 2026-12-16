@@ -25,3 +25,11 @@
 
 - Auto Trash
 - Quick Trash
+
+**NPCs**
+
+- Boss trader
+
+**Items**
+
+- Death Recall
