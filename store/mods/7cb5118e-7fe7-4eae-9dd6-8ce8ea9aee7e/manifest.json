@@ -1,0 +1,26 @@
+{
+  "uid": "7cb5118e-7fe7-4eae-9dd6-8ce8ea9aee7e",
+  "id": "BossRush",
+  "name": "Boss Rush",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "PedrudozinBR",
+      "role": "Author",
+      "avatar": "PedrudozinBR.png"
+    }
+  ],
+  "category": "Gameplay",
+  "summary": "Enfrente todos os chefes do jogo em sequência, um atrás do outro.",
+  "blVersion": 3,
+  "dependencies": [],
+  "theme": {
+    "accent": "#FF3B30",
+    "panel": "#220C0C",
+    "text": "#F8E3E0",
+    "heading": "#FF9A90",
+    "button": "#9A1D14",
+    "buttonText": "#FFE6E2",
+    "background": "#3A0F0F"
+  }
+}
