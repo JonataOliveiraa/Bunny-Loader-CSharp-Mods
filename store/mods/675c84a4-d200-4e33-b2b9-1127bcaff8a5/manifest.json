@@ -1,0 +1,50 @@
+{
+ "uid": "675c84a4-d200-4e33-b2b9-1127bcaff8a5",
+ "id": "Mahoraga",
+ "name": "Mahoraga: Adaptation System",
+ "version": "0.9.0",
+ "updated": "2026-12-17",
+ "blVersion": 3,
+ "gameVersion": [
+  301720,
+  301720
+ ],
+ "category": "Itens",
+ "authors": [
+  {
+   "name": "Umgallego",
+   "role": "Autor",
+   "color": "#E8C170",
+   "avatar": "Umgallego.png"
+  }
+ ],
+ "summary": "Aprende com o que te fere e transforma o dano em resistência. Ganha Energia Amaldiçoada, com reforço corporal e energia reversa. Inclui a Roda da Adaptação e a Espada do Extermínio.",
+ "localizedSummaries": {
+  "en-US": "Learns from what hurts you and turns damage into resistance. Adds Cursed Energy with body reinforcement and reverse energy. Includes the Wheel of Adaptation and the Sword of Extermination.",
+  "pt-BR": "Aprende com o que te fere e transforma o dano em resistência. Adiciona Energia Amaldiçoada, com reforço corporal e energia reversa. Inclui a Roda da Adaptação e a Espada do Extermínio.",
+  "es-ES": "Aprende de lo que te daña y convierte el daño en resistencia. Añade energía maldita, con refuerzo corporal y energía inversa. Incluye la Rueda de Adaptación y la Espada del Exterminio.",
+  "ru-RU": "Учится на том, что вам вредит, и превращает урон в сопротивление. Добавляет проклятую энергию, телесное укрепление и обратную энергию. Включает Колесо Адаптации и Меч Истребления.",
+  "zh-Hans": "从伤害你的事物中学习，并把伤害转化为抗性。新增咒力、身体强化与反转咒力。包含适应之轮与灭杀之剑。"
+ },
+ "license": "Uso pessoal permitido; redistribuição restrita. Ver license.md.",
+ "dependencies": [],
+ "pages": [
+  {
+   "title": "FAQ",
+   "file": "faq.md"
+  },
+  {
+   "title": "Guia",
+   "file": "guia.md"
+  }
+ ],
+ "theme": {
+  "accent": "#E8C170",
+  "panel": "#241436",
+  "text": "#EDE3FF",
+  "heading": "#FFFFFF",
+  "button": "#6B2E7A",
+  "buttonText": "#FFFFFF",
+  "background": "#160A24"
+ }
+}
