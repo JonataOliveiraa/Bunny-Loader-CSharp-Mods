@@ -1,8 +1,13 @@
 # Changelog
 
+## 1.0.2 (2026-12-15)
+
+- Harvester chests (Tree, Cactus, GemCorn, Plant and Fish) now actually deposit what they collect: the deposit code was writing into a copy of the chest slot, so trees and cacti were harvested but the chest stayed empty
+- Tree Harvester replants the sapling again, GemCorn Harvester replants the gem sapling, and Cactus Harvester leaves a cactus base behind to regrow
+
 ## 1.0.1 (2026-12-12)
 
-Stability fixes. A native crash while saving the map (reported with this mod and Juicy! together) is still under investigation; these fixes close real paths found while investigating it, they are not yet a confirmed cure.
+Stability fixes. A native crash while saving the map (reported with this mod and Juicy! together) was traced to an old world carrying many kept map cells from mods that are no longer loaded (in the loader's map-save path), not to either mod: in a clean world, saving works normally with both together. The fixes below close real paths found while investigating it.
 
 - Item panels (Arena Platform Builder and the other builder/tool panels) no longer close instantly in non-English languages: the panel now checks the held item's internal name instead of its localized display name
 - Harvester chests already placed in a world get their chest name normalized on load, not only when placed
