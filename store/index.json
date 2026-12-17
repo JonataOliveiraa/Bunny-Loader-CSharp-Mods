@@ -995,11 +995,11 @@
     },
     {
       "uid": "1fcf28d1-a7a5-4915-9541-741da5ebc497",
-      "version": "2.7.0",
+      "version": "2.7.6",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-DartGunsPlus-v2.7.0/DartGunsPlus.bl",
-        "sha256": "175dcf145525b2fd38f9e49b54a55e45b0f5cd7237a52e1a619dee6a0fe7496d",
-        "size": 1918940
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-DartGunsPlus-v2.7.6/DartGunsPlus.bl",
+        "sha256": "46177fd70e56342131d943d8f77eb1cccf42369cc5f1ab9c64d8fa522bf03e3d",
+        "size": 1966559
       },
       "files": [
         "manifest.json",
@@ -1009,17 +1009,26 @@
         "changelog.md",
         "license.md",
         "changelog_en-US.md",
+        "changelog_es-ES.md",
         "changelog_pt-BR.md",
+        "changelog_ru-RU.md",
+        "changelog_zh-CN.md",
+        "changelog_zh-Hans.md",
         "description_en-US.md",
+        "description_es-ES.md",
         "description_pt-BR.md",
+        "description_ru-RU.md",
+        "description_zh-CN.md",
+        "description_zh-Hans.md",
         "authors/PedrudozinBR.webp",
-        "authors/itstruce.webp"
+        "authors/itstruce.webp",
+        "background.jpg"
       ],
       "manifest": {
         "uid": "1fcf28d1-a7a5-4915-9541-741da5ebc497",
         "id": "DartGunsPlus",
         "name": "DartGuns+",
-        "version": "2.7.0",
+        "version": "2.7.6",
         "authors": [
           {
             "name": "itstruce",
@@ -1054,7 +1063,11 @@
         ],
         "localizedSummaries": {
           "en-US": "54 items: dart guns, darts and accessories, ported to C# with the original shooting animations and effects.",
-          "pt-BR": "54 itens: armas de dardo, dardos e acessórios, portados para C# com as animações e efeitos originais."
+          "pt-BR": "54 itens: armas de dardo, dardos e acessórios, portados para C# com as animações e efeitos originais.",
+          "es-ES": "54 objetos: armas de dardos, dardos y accesorios, portados a C# con las animaciones y efectos originales.",
+          "zh-CN": "54 件物品：飞镖枪、飞镖和饰品，已移植到 C#，保留原版射击动画与特效。",
+          "ru-RU": "54 предмета: дротиковые орудия, дротики и аксессуары, портированные на C# с оригинальными анимациями и эффектами.",
+          "zh-Hans": "54 件物品：飞镖枪、飞镖和饰品，已移植到 C#，保留原版射击动画与特效。"
         },
         "theme": {
           "accent": "#FF8A2A",
@@ -1063,7 +1076,7 @@
           "heading": "#FFC27A",
           "button": "#8A2C14",
           "buttonText": "#FFE8C4",
-          "background": "#FFBE7A"
+          "background": "background.jpg"
         }
       },
       "publishedAt": "2026-12-03T17:59:24Z"

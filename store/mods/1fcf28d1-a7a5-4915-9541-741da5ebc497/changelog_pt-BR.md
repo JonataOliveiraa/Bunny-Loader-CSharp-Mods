@@ -1,5 +1,10 @@
 # Novidades
 
+## 2.7.6 - 2026-12-16
+
+- Dardos do jogo Vanilla agora compatível com as armas do mod
+- Suporte para os idiomas [Espanhol, Russo e Chinês Simplificado]
+
 ## 2.7.0 - 2026-12-13
 
 - Bug dos projéteis invisível corrigido

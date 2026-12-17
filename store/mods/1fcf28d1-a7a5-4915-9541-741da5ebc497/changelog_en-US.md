@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.7.6 - 2026-12-16 
+
+- Vanilla game darts are now compatible with the mod's weapons
+- Support for the following languages: [Spanish, Russian, and Simplified Chinese]
+
 ## 2.7.0 - 2026-12-13
 
 - Invisible projectiles bug fixed
