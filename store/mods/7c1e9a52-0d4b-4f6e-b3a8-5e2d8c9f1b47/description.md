@@ -4,7 +4,7 @@
 
 If the water or the screen looks jittery, open the regular game Settings and turn **Frame Skip** off.
 
-# BunnyShine
+# BunnyShine: Visual Shaders
 
 **BunnyShine** is a visual enhancement mod for Terraria on Bunny Loader. It combines lighting, colour, atmosphere, water and weather effects into a configurable screen-effects pipeline, with options intended to let players balance visual quality and performance.
 
