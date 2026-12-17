@@ -1,0 +1,27 @@
+{
+  "uid": "d26a2932-c28a-4a4c-bdca-95c5f50b9deb",
+  "id": "BiomeTitles",
+  "name": "Biome Titles",
+  "version": "1.0.0",
+  "authors": [
+    { "name": "Dice", "role": "Original mod", "avatar": "Dice.jpg", "color": "#F9E141" },
+    { "name": "ppolar", "role": "Port to Bunny Loader", "avatar": "ppolar.jpg", "color": "#7CC4FF" }
+  ],
+  "type": "mod",
+  "category": "Interface",
+  "summary": "Shows the biome name, like in an RPG, when you enter it.",
+  "localizedSummaries": {
+    "pt-BR": "Mostra o nome do bioma, como num RPG, quando você entra nele.",
+    "es-ES": "Muestra el nombre del bioma, como en un RPG, al entrar en él.",
+    "ru-RU": "Показывает название биома, как в RPG, при входе в него.",
+    "zh-Hans": "进入生物群落时，像 RPG 一样显示它的名称。"
+  },
+  "description": "Port of the Biome Titles mod (tModLoader) to the Bunny Loader.",
+  "updated": "2026-12-16",
+  "blVersion": 3,
+  "dependencies": [],
+  "links": [
+    { "title": "Código original (tModLoader)", "url": "https://github.com/d-Dice/BTitles-1.4.3/tree/1.4.4" },
+    { "title": "Steam Workshop", "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2992680615" }
+  ]
+}
