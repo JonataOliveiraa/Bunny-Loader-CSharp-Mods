@@ -2148,6 +2148,50 @@
       "publishedAt": "2026-12-12T05:19:47Z"
     },
     {
+      "uid": "47386150-fe64-4a9e-8202-6dae667a24f5",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-KasaneTetoPet-v1.0.0/KasaneTetoPet.bl",
+        "sha256": "0deb03be41c16be114898f18ed0104b146068228ecb9060f1a37df8bb7919eba",
+        "size": 216661
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "description_pt-BR.md",
+        "authors/Gameplay.png"
+      ],
+      "manifest": {
+        "uid": "47386150-fe64-4a9e-8202-6dae667a24f5",
+        "id": "KasaneTetoPet",
+        "name": "Kasane Teto Pet",
+        "version": "1.0.0",
+        "authors": [
+          {
+            "name": "Gameplay",
+            "role": "Textures",
+            "avatar": "Gameplay.png"
+          },
+          {
+            "name": "Dark Nugget",
+            "role": "Original resource pack (Steam Workshop 3671208495)"
+          }
+        ],
+        "type": "mod",
+        "category": "Textura",
+        "summary": "The Baby Harpy pet becomes Kasane Teto and the Birdie Rattle becomes a baguette, with the new names and tooltips.",
+        "blVersion": 3,
+        "updated": "2026-12-18",
+        "localizedSummaries": {
+          "en-US": "The Baby Harpy pet becomes Kasane Teto and the Birdie Rattle becomes a baguette, with the new names and tooltips.",
+          "pt-BR": "O pet Baby Harpy vira a Kasane Teto e o Birdie Rattle vira uma baguette, com nomes e tooltips novos."
+        }
+      },
+      "publishedAt": "2026-12-18T11:56:22Z"
+    },
+    {
       "uid": "e00b2600-6060-5ef5-8959-dc15eb7bad1b",
       "version": "1.7.0",
       "download": {
