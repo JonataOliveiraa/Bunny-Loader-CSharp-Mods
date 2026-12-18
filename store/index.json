@@ -2965,6 +2965,54 @@
       "publishedAt": "2026-12-12T23:29:08Z"
     },
     {
+      "uid": "382c96a2-fba8-482a-b90d-9b3ce1071cea",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-MeguminStaff-v1.0.0/MeguminStaff.bl",
+        "sha256": "e02b3793377fb8e44e5d0eec2a4681682827f35d179b66efd068dc020110c67c",
+        "size": 103991
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "description_pt-BR.md",
+        "description_ru-RU.md",
+        "description_zh-Hans.md",
+        "authors/flashkirby99.jpg",
+        "authors/mantovani.jpg",
+        "Items/StaffOfExplosion.png"
+      ],
+      "manifest": {
+        "id": "MeguminStaff",
+        "uid": "382c96a2-fba8-482a-b90d-9b3ce1071cea",
+        "name": "Megumin's Staff",
+        "version": "1.0.0",
+        "type": "mod",
+        "authors": [
+          {
+            "name": "Flashkirby99",
+            "role": "Original Creator (WeaponOut)",
+            "avatar": "flashkirby99.jpg"
+          },
+          {
+            "name": "mantovani",
+            "role": "Bunny Loader standalone port",
+            "avatar": "mantovani.jpg"
+          }
+        ],
+        "summary": "Megumin's Staff of Explosion from WeaponOut, as a standalone mod: hold to channel a growing explosion at the aimed spot, release to cast it. Charging costs more and more mana, standing still charges faster, and a full charge is exactly as ridiculous as it sounds.",
+        "localizedSummaries": {
+          "pt-BR": "O Cajado da Explosão da Megumin, do WeaponOut, como mod standalone: segure para carregar uma explosão crescente no local mirado e solte para conjurar. Carregar custa cada vez mais mana, ficar parado carrega mais rápido, e a carga máxima é exatamente tão absurda quanto parece."
+        },
+        "category": "Weapons",
+        "blVersion": 3,
+        "updated": "2026-12-15"
+      },
+      "publishedAt": "2026-12-18T13:04:49Z"
+    },
+    {
       "uid": "7c1e9b52-3f0a-4d8e-9a64-5b2d8c6e1f47",
       "version": "2.1.1",
       "download": {

@@ -1,0 +1,26 @@
+{
+  "id": "MeguminStaff",
+  "uid": "382c96a2-fba8-482a-b90d-9b3ce1071cea",
+  "name": "Megumin's Staff",
+  "version": "1.0.0",
+  "type": "mod",
+  "authors": [
+    {
+      "name": "Flashkirby99",
+      "role": "Original Creator (WeaponOut)",
+      "avatar": "flashkirby99.jpg"
+    },
+    {
+      "name": "mantovani",
+      "role": "Bunny Loader standalone port",
+      "avatar": "mantovani.jpg"
+    }
+  ],
+  "summary": "Megumin's Staff of Explosion from WeaponOut, as a standalone mod: hold to channel a growing explosion at the aimed spot, release to cast it. Charging costs more and more mana, standing still charges faster, and a full charge is exactly as ridiculous as it sounds.",
+  "localizedSummaries": {
+    "pt-BR": "O Cajado da Explosão da Megumin, do WeaponOut, como mod standalone: segure para carregar uma explosão crescente no local mirado e solte para conjurar. Carregar custa cada vez mais mana, ficar parado carrega mais rápido, e a carga máxima é exatamente tão absurda quanto parece."
+  },
+  "category": "Weapons",
+  "blVersion": 3,
+  "updated": "2026-12-15"
+}
