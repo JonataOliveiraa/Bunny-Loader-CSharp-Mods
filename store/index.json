@@ -5496,57 +5496,6 @@
       "publishedAt": "2026-11-16T09:00:53Z"
     },
     {
-      "uid": "821a0c6b-ff63-437b-b3e7-da92f9eae0f8",
-      "version": "2.0.3",
-      "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-wikithis-v2.0.3/wikithis.bl",
-        "sha256": "307b0a8a3f0cb174418aa3e6fe2c9e24531546454065959b00f4d06ef8a557d8",
-        "size": 1448782
-      },
-      "files": [
-        "manifest.json",
-        "icon.png",
-        "banner.png",
-        "description.md",
-        "changelog.md",
-        "license.md",
-        "authors/lemon.webp",
-        "authors/steam.png"
-      ],
-      "manifest": {
-        "uid": "821a0c6b-ff63-437b-b3e7-da92f9eae0f8",
-        "id": "wikithis",
-        "name": "Wikithis",
-        "version": "2.0.3",
-        "authors": [
-          {
-            "name": "BasicallyIAmFox",
-            "role": "Original Creator",
-            "avatar": "steam.png",
-            "color": "#F0F0F0",
-            "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2832487441"
-          },
-          {
-            "name": "GST378",
-            "role": "Bunny Loader Port",
-            "avatar": "lemon.webp",
-            "color": "#FEFE00",
-            "link": "https://youtube.com/@gst_378?si=-18HzRizRpiFJrEP"
-          }
-        ],
-        "category": "QoL",
-        "summary": "Allows you to check the item wiki from within the game.",
-        "theme": {
-          "accent": "F0F0F0",
-          "heading": "#F0FOF0"
-        },
-        "license": "Apache-2.0",
-        "updated": "2026-12-01",
-        "blVersion": 3
-      },
-      "publishedAt": "2026-11-16T09:00:46Z"
-    },
-    {
       "uid": "3183ab40-81f1-477a-aa50-0df1dde68c58",
       "version": "2.0.2",
       "download": {
