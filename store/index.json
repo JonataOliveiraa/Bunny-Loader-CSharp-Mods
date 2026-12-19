@@ -1908,40 +1908,45 @@
     },
     {
       "uid": "8a8e7a80-b608-4280-a137-57469459f0b4",
-      "version": "2.0.2",
+      "version": "2.1.0",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-infinitypotionbuff-v2.0.2/infinitypotionbuff.bl",
-        "sha256": "be7b5be93c6cf0f582e7626b0d8b35aac083cc9b98ddc9f8e412ba19f83a1751",
-        "size": 8082
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-infinitypotionbuff-v2.1.0/infinitypotionbuff.bl",
+        "sha256": "8e41db4050253aa3e17b4add7645b57a8daa38a1414011d34b79e81b3bba036a",
+        "size": 22966
       },
       "files": [
         "manifest.json",
         "icon.png",
         "description.md",
         "changelog.md",
-        "license.md",
-        "authors/Zayah.png"
+        "license.md"
       ],
       "manifest": {
         "uid": "8a8e7a80-b608-4280-a137-57469459f0b4",
         "id": "infinitypotionbuff",
         "name": "Infinity Potion Buff",
-        "version": "2.0.2",
+        "version": "2.1.0",
         "authors": [
           {
             "name": "Zayah",
-            "role": "Author",
+            "role": "Developer",
             "avatar": "Zayah.png",
-            "color": "#FFAF00"
+            "color": "#800FFF"
+          },
+          {
+            "name": "Niltz",
+            "role": "Artwork",
+            "avatar": "Niltz.png",
+            "color": "#00FFFF"
           }
         ],
         "category": "Utilities",
-        "summary": "Store items in your Piggy Bank to get permanent buffs: potions (stack of 30+), campfire, sunflower, kites and more.",
+        "summary": "Store items in your Piggy Bank to get permanent buffs: potions (configurable stack, 10 to 50), campfire, sunflower, kites and more.",
         "localizedSummaries": {
-          "pt-BR": "Guarde itens no Cofrinho para ganhar buffs permanentes: poções (pilha de 30+), fogueira, girassol, pipas e outros."
+          "pt-BR": "Guarde itens no Cofrinho para ganhar buffs permanentes: poções (pilha configurável de 10 a 50), fogueira, girassol, pipas e outros."
         },
         "license": "MIT",
-        "updated": "2026-12-01",
+        "updated": "2026-12-19",
         "blVersion": 3
       },
       "publishedAt": "2026-11-16T08:59:23Z"
