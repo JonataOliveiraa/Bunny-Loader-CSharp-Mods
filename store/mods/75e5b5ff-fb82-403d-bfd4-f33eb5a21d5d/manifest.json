@@ -1,0 +1,59 @@
+{
+  "uid": "75e5b5ff-fb82-403d-bfd4-f33eb5a21d5d",
+  "id": "DoomMod",
+  "name": "Doom",
+  "localizedSummaries": {
+    "en-US": "Plays Doom on touch controls using the ManagedDoom C# engine (GPL-2.0). Bundles Freedoom; drop your own DOOM.WAD/DOOM2.WAD/DOOM1.WAD in the mod root to use it instead. Type /doom.
+sometimes I think about birds"
+  },
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Falis",
+      "role": "Porter",
+      "color": "#E8C170"
+    },
+    {
+      "name": "id Software",
+      "role": "Original Doom",
+      "color": "#FF6B5E",
+      "link": "https://github.com/id-Software/DOOM"
+    },
+    {
+      "name": "Nobuaki Tanaka",
+      "role": "ManagedDoom engine",
+      "color": "#7FC8FF",
+      "link": "https://github.com/sinshu/managed-doom"
+    },
+    {
+      "name": "Freedoom contributors",
+      "role": "Game data, music and sounds",
+      "color": "#8FD66B",
+      "link": "https://freedoom.github.io"
+    }
+  ],
+  "category": "Games",
+  "summary": "Doom for BunnyLoader (ManagedDoom engine). Type /doom.",
+  "license": "GPL-2.0",
+  "updated": "2026-12-13",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": [],
+  "links": [
+    {
+      "title": "ManagedDoom",
+      "url": "https://github.com/sinshu/managed-doom"
+    },
+    {
+      "title": "Freedoom",
+      "url": "https://freedoom.github.io"
+    },
+    {
+      "title": "doomgeneric",
+      "url": "https://github.com/ozkl/doomgeneric"
+    }
+  ]
+}
