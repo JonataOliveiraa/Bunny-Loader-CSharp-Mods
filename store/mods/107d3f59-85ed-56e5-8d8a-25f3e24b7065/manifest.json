@@ -1,0 +1,40 @@
+{
+  "uid": "107d3f59-85ed-56e5-8d8a-25f3e24b7065",
+  "id": "clickerclass",
+  "name": "The Clicker Class (port)",
+  "version": "1.4.0-bl3",
+  "type": "mod",
+  "authors": [
+    {
+      "name": "DivermanSam",
+      "role": "Original mod creator"
+    },
+    {
+      "name": "Barometz",
+      "role": "Original mod creator"
+    },
+    {
+      "name": "direwolf420",
+      "role": "Original mod creator"
+    },
+    {
+      "name": "Max",
+      "role": "Port a Bunny Loader 3 (C#)"
+    }
+  ],
+  "category": "Gameplay",
+  "summary": "Port personal de ClickerClass: 48 clickers con efectos visuales originales, 19 accesorios (drops, tiendas, bolsas, cofres), 4 armaduras con bono de set.",
+  "localizedSummaries": {
+    "en-US": "Personal port of ClickerClass: 48 clickers with original click-effect sprites, 19 accessories (drops, shops, boss bags, chests), 4 armor sets with set bonuses.",
+    "es-ES": "Port personal de ClickerClass: 48 clickers con efectos visuales originales, 19 accesorios (drops, tiendas, bolsas, cofres), 4 armaduras con bono de set."
+  },
+  "license": "Port hecho por Max con permiso de los autores originales (DivermanSam, Barometz y direwolf420). Contenido original de sus autores. Ver LICENSE.md.",
+  "updated": "2026-12-17",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "entry": "clickerclass.cs",
+  "dependencies": []
+}

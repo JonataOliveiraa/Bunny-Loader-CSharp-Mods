@@ -5021,6 +5021,61 @@
       "publishedAt": "2026-12-04T04:04:11Z"
     },
     {
+      "uid": "107d3f59-85ed-56e5-8d8a-25f3e24b7065",
+      "version": "1.4.0-bl3",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-clickerclass-v1.4.0-bl3/clickerclass.bl",
+        "sha256": "6d1911bf58debb7382399ada2bb923a746e9eb10aeca6b057b07e711959b970d",
+        "size": 218840
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md"
+      ],
+      "manifest": {
+        "uid": "107d3f59-85ed-56e5-8d8a-25f3e24b7065",
+        "id": "clickerclass",
+        "name": "The Clicker Class (port)",
+        "version": "1.4.0-bl3",
+        "type": "mod",
+        "authors": [
+          {
+            "name": "DivermanSam",
+            "role": "Original mod creator"
+          },
+          {
+            "name": "Barometz",
+            "role": "Original mod creator"
+          },
+          {
+            "name": "direwolf420",
+            "role": "Original mod creator"
+          },
+          {
+            "name": "Max",
+            "role": "Port a Bunny Loader 3 (C#)"
+          }
+        ],
+        "category": "Gameplay",
+        "summary": "Port personal de ClickerClass: 48 clickers con efectos visuales originales, 19 accesorios (drops, tiendas, bolsas, cofres), 4 armaduras con bono de set.",
+        "localizedSummaries": {
+          "en-US": "Personal port of ClickerClass: 48 clickers with original click-effect sprites, 19 accessories (drops, shops, boss bags, chests), 4 armor sets with set bonuses.",
+          "es-ES": "Port personal de ClickerClass: 48 clickers con efectos visuales originales, 19 accesorios (drops, tiendas, bolsas, cofres), 4 armaduras con bono de set."
+        },
+        "license": "Port hecho por Max con permiso de los autores originales (DivermanSam, Barometz y direwolf420). Contenido original de sus autores. Ver LICENSE.md.",
+        "updated": "2026-12-17",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "entry": "clickerclass.cs",
+        "dependencies": []
+      },
+      "publishedAt": "2026-12-20T11:15:22Z"
+    },
+    {
       "uid": "511bdfbf-3c7b-4e5c-ac6c-d5330c40be0c",
       "version": "1.2.0",
       "download": {
