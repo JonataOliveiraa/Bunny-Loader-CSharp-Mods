@@ -5356,6 +5356,59 @@
       "publishedAt": "2026-11-16T09:00:25Z"
     },
     {
+      "uid": "4665d7e2-b9d9-4cea-89f4-ad9b6a3b8a91",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ArabicLive-v1.0.0/ArabicLive.bl",
+        "sha256": "ac937d2a1d7090bb29126bc8994b7a6b4b70046f38f96760819bd67f012cad6c",
+        "size": 1263484
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "authors/sweft.png"
+      ],
+      "manifest": {
+        "uid": "4665d7e2-b9d9-4cea-89f4-ad9b6a3b8a91",
+        "id": "ArabicLive",
+        "name": "TR-العربية",
+        "version": "1.0.0",
+        "authors": [
+          {
+            "name": "SWEFT",
+            "role": "المطوّر والتعريب",
+            "avatar": "sweft.png",
+            "color": "#6E9CF9",
+            "link": "https://youtube.com/@moon_r19"
+          }
+        ],
+        "type": "mod",
+        "category": "Utilidade",
+        "summary": "تعريب كامل للعبة تيراريا الجوال (أكثر من 20,393 نصاً) مع تشكيل الحروف العربية والكتابة من اليمين لليسار والخطوط العربية في مود واحد.",
+        "description": "التعريب الكامل والشامل للعبة Terraria Mobile على Bunny Loader:\n- ترجمة أكثر من 20,393 نصاً (العناصر، الوحوش، الزعماء، الحوارات، الموسوعة، الإنجازات).\n- تشكيل الحروف العربية المتصلة والكتابة من اليمين لليسار (RTL) حتى مع الأرقام والمتغيرات.\n- 5 خطوط عربية مدمجة مخصصة للعبة.\n- تعريب قوائم الجوال وتبويبات الإعدادات واللعب المشترك (Crossplay).",
+        "license": "All Rights Reserved",
+        "updated": "2026-12-19",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": [],
+        "links": [
+          {
+            "title": "YouTube",
+            "url": "https://youtube.com/@moon_r19"
+          }
+        ],
+        "theme": {
+          "accent": "#6E9CF9",
+          "panel": "#120E16",
+          "heading": "#EEE5F5"
+        }
+      },
+      "publishedAt": "2026-12-20T19:06:08Z"
+    },
+    {
       "uid": "c3e8a1d4-52b7-4f9a-8e60-1d7b94a2f5c3",
       "version": "0.1.0",
       "download": {
