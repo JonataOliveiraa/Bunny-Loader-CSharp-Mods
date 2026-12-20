@@ -1,0 +1,38 @@
+{
+  "uid": "7b1d2c6e-4a3f-4c8e-9d52-1f0a5e9b7c31",
+  "id": "patpat",
+  "name": "PatPat",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "u6726",
+      "role": "Author",
+      "avatar": "u6726.png",
+      "color": "#FFFFFF"
+    },
+    {
+      "name": "mantovani",
+      "role": "C# update",
+      "avatar": "mantovani.jpg"
+    }
+  ],
+  "category": "Itens",
+  "summary": "Pat ANY NPC, mob, boss, pet or summoned minion with a separate Pat button: one click = one pat, hold to keep patting. Every creature squashes down and a random pat-pat sound plays. Inspired by the Minecraft PatPat mod.",
+  "localizedSummaries": {
+    "pt-BR": "Faça carinho em QUALQUER NPC, mob, chefe, pet ou minion invocado com um botão Pat separado: um toque = um carinho, segure para continuar. Toda criatura amassa para baixo e um som de pat-pat aleatório toca. Inspirado no mod PatPat do Minecraft.",
+    "es-ES": "Acaricia a CUALQUIER NPC, mob, jefe, mascota o esbirro invocado con un botón Pat aparte: un toque = una caricia, mantén pulsado para seguir acariciando. Cada criatura se aplasta hacia abajo y suena un pat-pat aleatorio. Inspirado en el mod PatPat de Minecraft.",
+    "th-TH": "ลูบหัว NPC มอนสเตอร์ บอส สัตว์เลี้ยง หรือมินเนียนที่เรียกออกมาได้ทุกตัว ด้วยปุ่ม Pat แยกต่างหาก: แตะหนึ่งครั้ง = ลูบหนึ่งครั้ง กดค้างไว้เพื่อลูบต่อเนื่อง สิ่งมีชีวิตทุกตัวจะยุบตัวลงและมีเสียง pat-pat แบบสุ่ม ได้รับแรงบันดาลใจจากม็อด PatPat ของ Minecraft",
+    "id-ID": "Elus NPC, mob, bos, hewan peliharaan, atau minion panggilan MANA PUN dengan tombol Pat terpisah: satu ketukan = satu elusan, tahan untuk terus mengelus. Setiap makhluk akan memipih ke bawah dan suara pat-pat acak akan terdengar. Terinspirasi dari mod PatPat Minecraft.",
+    "zh-Hans": "用单独的 Pat 按钮摸任何 NPC、怪物、Boss、宠物或召唤的仆从：点一下摸一次，按住可以一直摸。每只生物都会被压扁，并播放随机的 pat-pat 声音。灵感来自 Minecraft 的 PatPat 模组。",
+    "fil-PH": "Himasin ang KAHIT SINONG NPC, mob, boss, alaga, o tinawag na minion gamit ang hiwalay na Pat button: isang tap = isang himas, pindutin nang matagal para patuloy na humimas. Yayakapin pababa ang bawat nilalang at may tutunog na random na pat-pat. Hango sa PatPat mod ng Minecraft.",
+    "ru-RU": "Гладьте ЛЮБОГО NPC, моба, босса, питомца или призванного миньона отдельной кнопкой Pat: одно нажатие = одно поглаживание, удерживайте, чтобы гладить дальше. Каждое существо приминается вниз, и звучит случайный звук pat-pat. Вдохновлено модом PatPat для Minecraft."
+  },
+  "license": "MIT",
+  "updated": "2026-12-20",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": []
+}
