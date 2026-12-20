@@ -458,6 +458,77 @@
       "publishedAt": "2026-12-14T01:22:39Z"
     },
     {
+      "uid": "2a0d7766-93a2-464e-8081-bbc44f90e8f0",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-BetterMobileTerraria-v1.0.0/BetterMobileTerraria.bl",
+        "sha256": "071de4b9ee571ee09f2b176e47bfd6a9b08a459a415e729d36d3518f72ee4cf1",
+        "size": 7106239
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "changelog_de-DE.md",
+        "changelog_en-US.md",
+        "changelog_es-ES.md",
+        "changelog_fr-FR.md",
+        "changelog_it-IT.md",
+        "changelog_ja-JP.md",
+        "changelog_ko-KR.md",
+        "changelog_pl-PL.md",
+        "changelog_pt-BR.md",
+        "changelog_ru-RU.md",
+        "changelog_zh-Hans.md",
+        "changelog_zh-Hant.md",
+        "description_de-DE.md",
+        "description_en-US.md",
+        "description_es-ES.md",
+        "description_fr-FR.md",
+        "description_it-IT.md",
+        "description_ja-JP.md",
+        "description_ko-KR.md",
+        "description_pl-PL.md",
+        "description_pt-BR.md",
+        "description_ru-RU.md",
+        "description_zh-Hans.md",
+        "description_zh-Hant.md",
+        "authors/Infinity_Slime.jpg",
+        "intro/mobile.png",
+        "intro/vanity.png",
+        "intro/video.png",
+        "intro/languages.png"
+      ],
+      "manifest": {
+        "uid": "2a0d7766-93a2-464e-8081-bbc44f90e8f0",
+        "id": "BetterMobileTerraria",
+        "name": "BetterMobileTerraria",
+        "version": "1.0.0",
+        "type": "mod",
+        "category": "Qol",
+        "entry": "BetterMobileTerraria.dll",
+        "summary": "",
+        "authors": [
+          {
+            "name": "Infinity_Slime",
+            "role": "Original Creator",
+            "link": "https://discordapp.com/users/USERIDinfinity_slime",
+            "avatar": "Infinity_Slime.jpg",
+            "color": "#80E4BE"
+          }
+        ],
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": []
+      },
+      "publishedAt": "2026-12-20T11:14:53Z"
+    },
+    {
       "uid": "d26a2932-c28a-4a4c-bdca-95c5f50b9deb",
       "version": "1.0.0",
       "download": {

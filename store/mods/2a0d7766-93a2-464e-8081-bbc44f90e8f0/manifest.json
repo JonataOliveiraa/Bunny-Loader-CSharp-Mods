@@ -1,0 +1,25 @@
+{
+  "uid": "2a0d7766-93a2-464e-8081-bbc44f90e8f0",
+  "id": "BetterMobileTerraria",
+  "name": "BetterMobileTerraria",
+  "version": "1.0.0",
+  "type": "mod",
+  "category": "Qol",
+  "entry": "BetterMobileTerraria.dll",
+  "summary": "",
+  "authors": [
+    {
+      "name": "Infinity_Slime",
+      "role": "Original Creator",
+      "link": "https://discordapp.com/users/USERIDinfinity_slime",
+      "avatar": "Infinity_Slime.jpg",
+      "color": "#80E4BE"
+    }
+  ],
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": []
+}
