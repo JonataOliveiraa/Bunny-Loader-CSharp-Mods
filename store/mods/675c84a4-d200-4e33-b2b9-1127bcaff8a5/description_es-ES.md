@@ -1,7 +1,7 @@
 **Mahoraga: Adaptation System** trae la rueda del general divino a Terraria: **cuanto más te daña algo, más te adaptas a ello**, hasta que deja de dañarte. Equipa la ![](Content/Items/AdaptationWheel.png) **Rueda de Adaptación**, recibe los golpes, aprende y mira la rueda girar sobre tu cabeza en cada etapa.
 
 > [!IMPORTANT]
-> **Versión 0.9.0.** Adaptación al derrotar enemigos, familias de enemigos, categorías nuevas (maldición, sangrado, corrosión y empuje), inmunidad total al completar una adaptación, sprites rehechos en el estilo del juego, HUD arrastrable con el dedo y la rueda inclinada girando sobre tu cabeza, como en el anime.
+> **Versión 0.11.0.** Adaptación al derrotar enemigos, familias de enemigos, categorías nuevas (maldición, sangrado, corrosión y empuje), inmunidad total al completar una adaptación, sprites rehechos en el estilo del juego, HUD arrastrable con el dedo y la rueda inclinada girando sobre tu cabeza, como en el anime.
 
 > [!TIP]
 > Al entrar en un mundo recibes la Rueda y la Espada. Equipa la rueda, deja que un slime te golpee unas veces y mira el panel: al completar la adaptación, ese daño desaparece.

@@ -2751,15 +2751,16 @@
     },
     {
       "uid": "675c84a4-d200-4e33-b2b9-1127bcaff8a5",
-      "version": "0.9.0",
+      "version": "0.11.0",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-Mahoraga-v0.9.0/Mahoraga.bl",
-        "sha256": "846644fb614e92d388ee5d19d2abf54205bdca7066fae54b696f363b4c9571f9",
-        "size": 737690
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-Mahoraga-v0.11.0/Mahoraga.bl",
+        "sha256": "b1fcaf34bba7ee4a2fd7ba41d778a1c8a109503c4b2b7eb28cdfeb1515930602",
+        "size": 934503
       },
       "files": [
         "manifest.json",
         "icon.png",
+        "banner.jpg",
         "description.md",
         "changelog.md",
         "license.md",
@@ -2788,9 +2789,10 @@
       "manifest": {
         "uid": "675c84a4-d200-4e33-b2b9-1127bcaff8a5",
         "id": "Mahoraga",
+        "type": "mod",
         "name": "Mahoraga: Adaptation System",
-        "version": "0.9.0",
-        "updated": "2026-12-17",
+        "version": "0.11.0",
+        "updated": "2026-12-18",
         "blVersion": 3,
         "gameVersion": [
           301720,

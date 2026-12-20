@@ -1,7 +1,7 @@
 O **Mahoraga: Adaptation System** traz a roda do general divino para o Terraria: **quanto mais uma coisa te fere, mais você se adapta a ela** — até aquilo não te machucar mais. Equipe a ![](Content/Items/AdaptationWheel.png) **Roda da Adaptação**, apanhe, aprenda, e veja a roda girar sobre a sua cabeça a cada estágio vencido.
 
 > [!IMPORTANT]
-> **Versão 0.9.0.** Adaptação ao derrotar inimigos, famílias de inimigos, categorias novas (maldição, sangramento, corrosão e empurrão), imunidade total ao completar uma adaptação, sprites refeitos no padrão do jogo, HUD arrastável com o dedo e a roda inclinada girando sobre a cabeça, igual no anime.
+> **Versão 0.11.0.** Adaptação ao derrotar inimigos, famílias de inimigos, categorias novas (maldição, sangramento, corrosão e empurrão), imunidade total ao completar uma adaptação, sprites refeitos no padrão do jogo, HUD arrastável com o dedo e a roda inclinada girando sobre a cabeça, igual no anime.
 
 > [!TIP]
 > Ao entrar no mundo você já recebe a Roda e a Espada. Equipe a roda, deixe um slime te bater algumas vezes e acompanhe o painel: quando a adaptação completar, aquele dano some de vez.
@@ -23,7 +23,7 @@ A roda aprende com **uma fonte de cada vez**: cada categoria de dano, cada famí
 | ![](Assets/Textures/Icons/corrosion.png) **Corrosão** | Icor, armadura quebrada e fraqueza |
 | ![](Assets/Textures/Icons/control.png) **Controle** | Confusão, lentidão, teia, petrificação e silêncio |
 
-Além das categorias, a roda aprende com **empurrão**, **quedas**, **afogamento** (ao completar, você ganha guelras infinitas), **lava**, **famílias de inimigos** — slimes, zumbis, esqueletos e outras variações compartilham a mesma adaptação — e **projéteis** individuais. Chefes são sempre individuais.
+Além das categorias, a roda aprende com **empurrão**, **explosões**, **quedas**, **afogamento** (ao completar, você ganha guelras infinitas), **lava**, **famílias de inimigos** — slimes, zumbis, esqueletos e outras variações compartilham a mesma adaptação — e **projéteis** individuais. Chefes são sempre individuais.
 
 ## Energia Amaldiçoada
 
@@ -35,7 +35,7 @@ A ![](Content/Items/ExterminationSword.png) **Espada do Extermínio** começa co
 
 ## Evolução
 
-Cada adaptação completa também fortalece o personagem para sempre: **dano até +262%** e **defesa até +137**, de forma gradual. Golpes contra alvos já aprendidos causam dano extra.
+Cada adaptação completa também fortalece o personagem para sempre: **dano até +262%**, **defesa até +137** e uma **regeneração de vida passiva** pequena que cresce com cada adaptação, de forma gradual. Golpes contra alvos já aprendidos causam dano extra.
 
 ## HUD e comandos
 

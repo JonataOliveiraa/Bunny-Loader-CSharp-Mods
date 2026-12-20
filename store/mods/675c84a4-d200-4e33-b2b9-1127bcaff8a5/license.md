@@ -1,6 +1,6 @@
 # Licença — Mahoraga: Adaptation System
 
-Versão 0.12.0 · Copyright © 2026 Umgallego
+Versão 0.11.0 · Copyright © 2026 Umgallego
 
 ## 1. Uso permitido
 

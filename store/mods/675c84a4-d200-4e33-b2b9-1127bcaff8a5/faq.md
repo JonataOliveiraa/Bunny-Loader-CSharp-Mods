@@ -70,6 +70,3 @@ Pela HUD (painéis de adaptação, inimigos e energia) ou pelo comando `/mahorag
 ## 13. A IA foi usada no desenvolvimento?
 Sim, de forma pontual.
 A IA foi usada como ferramenta de apoio no desenvolvimento de algumas mecânicas deste mod. Ela ajudou em partes pontuais do processo, mas não define nem representa o projeto como um todo. O conceito, a estrutura e a identidade do mod continuam sendo trabalho humano.
-
-## 14. Por que aparece o erro “tipo do manifesto deve ser mod, texture ou font”?
-Isso acontece quando se tenta abrir o pacote .bl diretamente no BL Editor de forma incorreta. O arquivo precisa ser importado como pacote de mod (não como projeto de fonte solto).
