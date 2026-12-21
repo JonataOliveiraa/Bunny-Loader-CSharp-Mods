@@ -696,25 +696,36 @@
     },
     {
       "uid": "7cb5118e-7fe7-4eae-9dd6-8ce8ea9aee7e",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-BossRush-v1.0.0/BossRush.bl",
-        "sha256": "7c9948d2c2fd3bafaa352b9b995e2afcf514acf37a5bfb646ca406b7cb30462a",
-        "size": 107564
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-BossRush-v1.1.0/BossRush.bl",
+        "sha256": "134211003df58a3c4e0f9210a0a3222e8839a0e6996a3ac571551eeda5a12132",
+        "size": 134982
       },
       "files": [
         "manifest.json",
         "icon.png",
         "banner.png",
+        "changelog.md",
+        "changelog_en-US.md",
+        "changelog_es-ES.md",
+        "changelog_pt-BR.md",
+        "changelog_ru-RU.md",
+        "changelog_zh-CN.md",
+        "changelog_zh-Hans.md",
         "description_en-US.md",
+        "description_es-ES.md",
         "description_pt-BR.md",
+        "description_ru-RU.md",
+        "description_zh-CN.md",
+        "description_zh-Hans.md",
         "authors/PedrudozinBR.png"
       ],
       "manifest": {
         "uid": "7cb5118e-7fe7-4eae-9dd6-8ce8ea9aee7e",
         "id": "BossRush",
         "name": "Boss Rush",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "authors": [
           {
             "name": "PedrudozinBR",
@@ -734,7 +745,16 @@
           "button": "#9A1D14",
           "buttonText": "#FFE6E2",
           "background": "#3A0F0F"
-        }
+        },
+        "localizedSummaries": {
+          "pt-BR": "Enfrente todos os chefes do jogo em sequência, um atrás do outro.",
+          "en-US": "Face all the game's bosses in sequence, one after another.",
+          "es-ES": "Enfréntate a todos los jefes del juego en secuencia, uno tras otro.",
+          "zh-CN": "按顺序挑战游戏中的所有 Boss，一个接一个。",
+          "zh-Hans": "按顺序挑战游戏中的所有 Boss，一个接一个。",
+          "ru-RU": "Сразитесь со всеми боссами игры по порядку, одного за другим."
+        },
+        "updated": "2026-12-21"
       },
       "publishedAt": "2026-12-16T11:17:32Z"
     },
