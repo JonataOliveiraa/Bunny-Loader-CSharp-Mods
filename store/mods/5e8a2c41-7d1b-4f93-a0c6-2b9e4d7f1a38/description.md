@@ -59,5 +59,5 @@ Brazilian Portuguese: @Prupro, @serquesechamaalmir
 Simplified Chinese: @Subparman, @简境巧
 
 ---
-Bunny Loader port from likethescarletnight
+Bunny Loader port from Red swan
 Original mod: Expanded Terraria by mvti (rapidblaze), Eldermire theme song by Raxx.

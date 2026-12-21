@@ -1494,18 +1494,17 @@
     },
     {
       "uid": "5e8a2c41-7d1b-4f93-a0c6-2b9e4d7f1a38",
-      "version": "1.3.9.2",
+      "version": "1.3.9.5",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ExpandedTerraria-v1.3.9.2/ExpandedTerraria.bl",
-        "sha256": "3a60ab0329a0a299dde59c9fef157894bc91c15f164ae25b3848d59ff70c17be",
-        "size": 15679109
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ExpandedTerraria-v1.3.9.5/ExpandedTerraria.bl",
+        "sha256": "66da08d52254b153a10f6d5dadd3d285cb4039fa1308a1c5e04803ab82f5a1e4",
+        "size": 15544998
       },
       "files": [
         "manifest.json",
         "icon.png",
         "description.md",
-        "changelog.md",
-        "authors/likethescarletnight.png"
+        "changelog.md"
       ],
       "manifest": {
         "uid": "5e8a2c41-7d1b-4f93-a0c6-2b9e4d7f1a38",
@@ -1517,7 +1516,7 @@
           "pt-BR": "Port do Expanded Terraria para o Bunny Loader: mais de 1600 itens, armas, armaduras, acessórios, inimigos e a dificuldade Abissal (dificuldade de mundo separada com regras do modo Mestre).",
           "es-ES": "Port de Expanded Terraria para Bunny Loader: más de 1600 objetos, armas, armaduras, accesorios, enemigos y la dificultad Abismal (dificultad de mundo aparte con reglas del modo Maestro)."
         },
-        "version": "1.3.9.2",
+        "version": "1.3.9.5",
         "authors": [
           {
             "name": "mvti",
@@ -1530,16 +1529,16 @@
             "color": "#B5651D"
           },
           {
-            "name": "likethescarletnight",
+            "name": "Red swan",
             "role": "Bunny Loader port",
             "color": "#7FC8FF",
-            "avatar": "likethescarletnight.png"
+            "avatar": "redswan.png"
           }
         ],
         "category": "Itens",
         "summary": "Bunny Loader port of Expanded Terraria: new items, weapons, armor, accessories, enemies and Abyssal difficulty (a separate world difficulty with Master rules).",
         "license": "All rights reserved. Port made with the permission of the original author.",
-        "updated": "2026-11-10",
+        "updated": "2026-12-20",
         "blVersion": 3,
         "gameVersion": [
           301720,

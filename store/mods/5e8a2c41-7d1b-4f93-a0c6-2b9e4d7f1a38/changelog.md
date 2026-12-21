@@ -1,3 +1,20 @@
+1.3.9.5
+
+- Performance: removed two dead per-tick passes over the whole dust array (Aecor Sword rainbow dust and Golden Katana world-item update). Both called a helper that always returned false, so they never changed anything.
+- Performance: the two totem poison-immunity systems no longer scan all NPCs every tick. The scan runs only while a player wears the totem, plus one final pass to restore the NPCs afterwards.
+- Performance: debuff dust on enemies now spawns on every second tick only, which halves the dust work in big fights.
+- Performance: the Vampire Bullet projectile type is cached instead of looked up on every draw. The inventory icon frame cache is written only when the frame changes.
+- Exceptions in panels, bags, hooks and world generation are now written to the log without a blocking error dialog.
+
+1.3.9.4
+
+- Light, Wings and Master accessory slots now accept their items in any game language (they used to match the English item name only).
+- Fishing: biome checks now use the fishing player directly (fixes catches in some cases).
+
+1.3.9.3
+
+- Abyssal boss bonus (+10% defense, -10% damage taken) is now applied only once per boss, so it can no longer stack up.
+
 1.3.9.2
 
 - Fixed multiplayer: the Abyssal difficulty is now synced to joining players, so Abyssal effects (post-Plantera curses, halved defense and others) apply to everyone, not only the host.
