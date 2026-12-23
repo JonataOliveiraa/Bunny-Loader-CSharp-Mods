@@ -1,0 +1,65 @@
+{
+ "authors": [
+  {
+   "avatar": "mantovani.png",
+   "color": "#AF66DE",
+   "link": "https://github.com/MantovaniDevTrue",
+   "name": "Mantovani",
+   "role": "Port"
+  },
+  {
+   "avatar": "innovault.png",
+   "color": "#4FC3F7",
+   "link": "https://github.com/hocha113/CalamityEntropy",
+   "name": "HoCha113",
+   "role": "InnoVault"
+  }
+ ],
+ "blVersion": 3,
+ "category": "Utilidade",
+ "dependencies": [],
+ "description": "Biblioteca do port do Call of Void para celular: particulas PRT, maquinas de estado e registro de assets, reimplementada com permissao da equipe original. Original de HoCha113; port e suporte: Mantovani. Instale junto com o Call of Void, ela primeiro.",
+ "gameVersion": [
+  301720,
+  301720
+ ],
+ "id": "InnoVault",
+ "license": "MIT (codigo original); port com permissao da equipe",
+ "links": [
+  {
+   "title": "Original",
+   "url": "https://github.com/hocha113/CalamityEntropy"
+  }
+ ],
+ "localizedSummaries": {
+  "de-DE": "Call-of-Void-Bibliothek. Zusammen installieren, diese zuerst.",
+  "en-US": "Call of Void library. Install together, this one first.",
+  "es-ES": "Biblioteca de Call of Void. Instálala junto, esta primero.",
+  "fr-FR": "Bibliothèque de Call of Void. À installer ensemble, celle-ci en premier.",
+  "id-ID": "Pustaka Call of Void. Pasang bersama, yang ini dulu.",
+  "it-IT": "Libreria di Call of Void. Installale insieme, questa per prima.",
+  "ja-JP": "Call of Voidのライブラリ。一緒に、こちらを先にインストールしてください。",
+  "ko-KR": "Call of Void 라이브러리. 함께 설치하되 이것을 먼저 설치하세요.",
+  "pl-PL": "Biblioteka Call of Void. Instaluj razem, tę jako pierwszą.",
+  "pt-BR": "Biblioteca do Call of Void. Instale junto, ela primeiro.",
+  "ru-RU": "Библиотека Call of Void. Установите вместе, её первой.",
+  "th-TH": "ไลบรารีของ Call of Void ติดตั้งพร้อมกัน อันนี้ก่อน",
+  "vi-VN": "Thư viện của Call of Void. Cài cùng lúc, cái này trước.",
+  "zh-Hans": "Call of Void 库。请一起安装，先装这个。",
+  "zh-Hant": "Call of Void 庫。請一起安裝，先裝這個。"
+ },
+ "name": "InnoVault",
+ "summary": "Biblioteca do Call of Void. Instale junto, ela primeiro.",
+ "theme": {
+  "accent": "#4FC3F7",
+  "background": "#06141F",
+  "button": "#1565C0",
+  "buttonText": "#FFFFFF",
+  "heading": "#FFFFFF",
+  "panel": "#0B2233",
+  "text": "#E3F2FD"
+ },
+ "uid": "917089ba-a8f4-4238-b129-5d644f554516",
+ "updated": "2026-12-23",
+ "version": "0.1.0"
+}
