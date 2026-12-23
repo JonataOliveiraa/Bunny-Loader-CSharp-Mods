@@ -2259,6 +2259,64 @@
       "publishedAt": "2026-11-30T21:56:12Z"
     },
     {
+      "uid": "2925bf85-90af-454c-8909-6502b27db177",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ItemSearch-v1.0.0/ItemSearch.bl",
+        "sha256": "5e2507922cefdca9f14bb43802f6999b55204bc50688f6337a283bb3f431ca88",
+        "size": 62781
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "description_es-ES.md",
+        "description_pt-BR.md"
+      ],
+      "manifest": {
+        "uid": "2925bf85-90af-454c-8909-6502b27db177",
+        "id": "ItemSearch",
+        "name": "Item Search",
+        "version": "1.0.0",
+        "localizedSummaries": {
+          "en-US": "Find out how to get any item",
+          "pt-BR": "Descubra como conseguir qualquer item",
+          "es-ES": "Descubre cómo conseguir cualquier objeto"
+        },
+        "authors": [
+          {
+            "name": "Zayah",
+            "role": "Developer",
+            "color": "#800FFF"
+          },
+          {
+            "name": "Niltz",
+            "role": "Artist",
+            "color": "#00FFFF"
+          }
+        ],
+        "type": "Mod",
+        "category": "Utilitily",
+        "license": "Restricted Use License",
+        "blVersion": 3,
+        "theme": {
+          "accent": "#ADC5C7",
+          "panel": "#895129",
+          "text": "#E6E1DA",
+          "heading": "#D8EBEA",
+          "button": "#88A2AF",
+          "buttonText": "#895129",
+          "background": "#88A2AF",
+          "backgroundMode": "",
+          "backgroundScale": null,
+          "backgroundDim": null
+        }
+      },
+      "publishedAt": "2026-12-23T00:57:21Z"
+    },
+    {
       "uid": "5481a9d8-dcd0-4631-9a1f-2a41725daf36",
       "version": "1.0.2",
       "download": {
