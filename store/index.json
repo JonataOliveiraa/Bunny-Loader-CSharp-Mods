@@ -4008,6 +4008,82 @@
       "publishedAt": "2026-12-20T23:37:52Z"
     },
     {
+      "uid": "e84acfb3-07d5-46be-b2fe-b9525ffbb0dd",
+      "version": "1.2.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-PdaInfo-v1.2.0/PdaInfo.bl",
+        "sha256": "aceb0a91cb4adc37c1d24541e0062408ca759eee704d533add7bc4de90751737",
+        "size": 207500
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "description_es-ES.md",
+        "description_pt-BR.md",
+        "description_ru-RU.md",
+        "description_zh-Hans.md",
+        "authors/Umgallego.png",
+        "faq.md",
+        "guia.md"
+      ],
+      "manifest": {
+        "uid": "e84acfb3-07d5-46be-b2fe-b9525ffbb0dd",
+        "id": "PdaInfo",
+        "type": "mod",
+        "name": "PDA Info HUD",
+        "version": "1.2.0",
+        "updated": "2026-12-21",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "category": "Utilidade",
+        "authors": [
+          {
+            "name": "Umgallego",
+            "role": "Autor",
+            "color": "#3FBF9B",
+            "avatar": "Umgallego.png"
+          }
+        ],
+        "summary": "As informações do PDA sem precisar do item: tempo, navegação, combate e exploração num HUD sem fundo, com posição e tamanho configuráveis.",
+        "localizedSummaries": {
+          "en-US": "PDA readouts without the item: time, navigation, combat and exploration in a background-free HUD with configurable position and size.",
+          "pt-BR": "As informações do PDA sem precisar do item: tempo, navegação, combate e exploração num HUD sem fundo, com posição e tamanho configuráveis.",
+          "es-ES": "La información del PDA sin el objeto: tiempo, navegación, combate y exploración en un HUD sin fondo, con posición y tamaño configurables.",
+          "ru-RU": "Данные КПК без самого предмета: время, навигация, бой и исследование в HUD без фона с настраиваемыми положением и размером.",
+          "zh-Hans": "无需物品即可查看PDA信息：时间、导航、战斗与探索，HUD无背景，位置和大小可设置。"
+        },
+        "license": "Uso pessoal permitido; redistribuição restrita. Ver license.md.",
+        "dependencies": [],
+        "pages": [
+          {
+            "title": "FAQ",
+            "file": "faq.md"
+          },
+          {
+            "title": "Guia",
+            "file": "guia.md"
+          }
+        ],
+        "theme": {
+          "accent": "#3FBF9B",
+          "panel": "#17233F",
+          "text": "#E6F0F5",
+          "heading": "#FFFFFF",
+          "button": "#2E6F66",
+          "buttonText": "#FFFFFF",
+          "background": "#0C1326"
+        }
+      },
+      "publishedAt": "2026-12-23T17:36:21Z"
+    },
+    {
       "uid": "3cfaa0a0-6ddf-4484-900e-6c482ef4e1c7",
       "version": "2.0.2",
       "download": {
