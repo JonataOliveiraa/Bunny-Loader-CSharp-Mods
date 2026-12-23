@@ -2,7 +2,7 @@
   "uid": "2925bf85-90af-454c-8909-6502b27db177",
   "id": "ItemSearch",
   "name": "Item Search",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "localizedSummaries": {
     "en-US": "Find out how to get any item",
     "pt-BR": "Descubra como conseguir qualquer item",
@@ -21,7 +21,7 @@
     }
   ],
   "type": "Mod",
-  "category": "Utilitily",
+  "category": "Utility",
   "license": "Restricted Use License",
   "blVersion": 3,
   "theme": {

@@ -2260,17 +2260,16 @@
     },
     {
       "uid": "2925bf85-90af-454c-8909-6502b27db177",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ItemSearch-v1.0.0/ItemSearch.bl",
-        "sha256": "5e2507922cefdca9f14bb43802f6999b55204bc50688f6337a283bb3f431ca88",
-        "size": 62781
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ItemSearch-v1.0.1/ItemSearch.bl",
+        "sha256": "69e3a7dc734e5015791cc0a4e56dd2f8054d0d3c7a88a892b8388a4a655a485f",
+        "size": 61131
       },
       "files": [
         "manifest.json",
         "icon.png",
         "description.md",
-        "changelog.md",
         "license.md",
         "description_es-ES.md",
         "description_pt-BR.md"
@@ -2279,7 +2278,7 @@
         "uid": "2925bf85-90af-454c-8909-6502b27db177",
         "id": "ItemSearch",
         "name": "Item Search",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "localizedSummaries": {
           "en-US": "Find out how to get any item",
           "pt-BR": "Descubra como conseguir qualquer item",
@@ -2298,7 +2297,7 @@
           }
         ],
         "type": "Mod",
-        "category": "Utilitily",
+        "category": "Utility",
         "license": "Restricted Use License",
         "blVersion": 3,
         "theme": {
