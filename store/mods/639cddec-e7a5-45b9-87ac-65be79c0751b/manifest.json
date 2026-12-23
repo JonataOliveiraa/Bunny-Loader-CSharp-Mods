@@ -1,0 +1,67 @@
+{
+ "authors": [
+  {
+   "avatar": "mantovani.png",
+   "color": "#AF66DE",
+   "link": "https://github.com/MantovaniDevTrue",
+   "name": "Mantovani",
+   "role": "Port"
+  },
+  {
+   "avatar": "callofvoid.png",
+   "color": "#C86BFF",
+   "link": "https://github.com/hocha113/CalamityEntropy",
+   "name": "Serrat Antler, HoCha113 e equipe",
+   "role": "Call of Void"
+  }
+ ],
+ "blVersion": 3,
+ "category": "Conteudo",
+ "dependencies": [
+  "InnoVault"
+ ],
+ "description": "Port nao oficial do Call of Void para celular, com permissao da equipe original. Pre-hardmode completo: 212 itens, chefes Apsychos e Hell Acropolis Machine, cartas, prefixos e livros, sem Calamity. Hardmode em andamento. Original de Serrat Antler, HoCha113 e equipe: github.com/hocha113/CalamityEntropy. Port e suporte: Mantovani. Requer a biblioteca InnoVault instalada junto.",
+ "gameVersion": [
+  301720,
+  301720
+ ],
+ "id": "CallOfVoid",
+ "license": "MIT (codigo original); port com permissao da equipe",
+ "links": [
+  {
+   "title": "Original",
+   "url": "https://github.com/hocha113/CalamityEntropy"
+  }
+ ],
+ "localizedSummaries": {
+  "de-DE": "Call of Void auf dem Handy: komplettes Pre-Hardmode, 212 Gegenstände. InnoVault erforderlich.",
+  "en-US": "Call of Void on mobile: complete pre-hardmode, 212 items. Requires InnoVault.",
+  "es-ES": "Call of Void en el móvil: pre-hardmode completo, 212 objetos. Requiere InnoVault.",
+  "fr-FR": "Call of Void sur mobile : pré-Hardmode complet, 212 objets. InnoVault requis.",
+  "id-ID": "Call of Void di ponsel: pra-hardmode lengkap, 212 item. Membutuhkan InnoVault.",
+  "it-IT": "Call of Void su mobile: pre-Hardmode completo, 212 oggetti. Richiede InnoVault.",
+  "ja-JP": "スマホ版Call of Void：ハードモード前を完全収録、アイテム212種。InnoVaultが必要です。",
+  "ko-KR": "모바일 Call of Void: 하드모드 이전 완전 수록, 아이템 212종. InnoVault 필요.",
+  "pl-PL": "Call of Void na telefonie: kompletny pre-hardmode, 212 przedmiotów. Wymaga InnoVault.",
+  "pt-BR": "Call of Void no celular: pré-hardmode completo, 212 itens. Requer InnoVault.",
+  "ru-RU": "Call of Void на телефоне: полный пре-хардмод, 212 предметов. Требуется InnoVault.",
+  "th-TH": "Call of Void บนมือถือ: ช่วงก่อนฮาร์ดโหมดครบถ้วน 212 ไอเทม ต้องใช้ InnoVault",
+  "vi-VN": "Call of Void trên điện thoại: tiền Hardmode đầy đủ, 212 vật phẩm. Cần InnoVault.",
+  "zh-Hans": "手机版 Call of Void：完整的前困难模式，212 件物品。需要 InnoVault。",
+  "zh-Hant": "手機版 Call of Void：完整的前困難模式，212 件物品。需要 InnoVault。"
+ },
+ "name": "Call of Void",
+ "summary": "Call of Void no celular: pre-hardmode completo, 212 itens. Requer InnoVault.",
+ "theme": {
+  "accent": "#C86BFF",
+  "background": "#12071F",
+  "button": "#5B2A86",
+  "buttonText": "#FFFFFF",
+  "heading": "#FFFFFF",
+  "panel": "#1E0F33",
+  "text": "#EDE3FF"
+ },
+ "uid": "639cddec-e7a5-45b9-87ac-65be79c0751b",
+ "updated": "2026-12-23",
+ "version": "0.1.0"
+}
