@@ -4437,6 +4437,54 @@
       "publishedAt": "2026-12-05T12:20:43Z"
     },
     {
+      "uid": "dd6a8042-b4e3-56c8-879d-d897e48cee52",
+      "version": "1.0.2",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-rayquaza_wyvern-v1.0.2/rayquaza_wyvern.bl",
+        "sha256": "e7d15e96f940db86bd88d6036cace4a1ab0ed58bb482ec8f2b6b53ef46ce74eb",
+        "size": 30084
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "description_zh-Hans.md"
+      ],
+      "manifest": {
+        "uid": "dd6a8042-b4e3-56c8-879d-d897e48cee52",
+        "id": "rayquaza_wyvern",
+        "name": "rayquaza_wyvern",
+        "version": "1.0.2",
+        "authors": [
+          {
+            "name": "Cain",
+            "role": "Developer / Artist",
+            "link": "https://github.com/lei1737524550"
+          }
+        ],
+        "type": "mod",
+        "category": "Textura",
+        "summary": "Replaces the Wyvern with Rayquaza using eight sprites and seamless segmented rendering.",
+        "blVersion": 3,
+        "localizedNames": {
+          "zh-Hans": "烈空坐 · 小白龙材质"
+        },
+        "localizedSummaries": {
+          "zh-Hans": "八种独立贴图、十五节无缝拼接，将小白龙的外观替换为烈空坐。"
+        },
+        "links": [
+          {
+            "title": "GitHub / Source code",
+            "url": "https://github.com/lei1737524550/rayquaza-wyvern"
+          }
+        ],
+        "updated": "2026-12-16"
+      },
+      "publishedAt": "2026-12-23T17:38:46Z"
+    },
+    {
       "uid": "5688abea-f4fd-4125-82a7-3ea2d8d8915f",
       "version": "1.0.7",
       "download": {
