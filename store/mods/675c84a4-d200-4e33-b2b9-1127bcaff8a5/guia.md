@@ -21,7 +21,7 @@ Cada fonte de dano (um tipo de inimigo, o fogo, uma queda…) tem a sua própria
 O que muda ao longo do caminho:
 
 - **Enquanto aprende**, a fonte causa cada vez menos dano em você (até cerca de 50% a menos para inimigos e projéteis).
-- **Ao completar**, você fica **imune** àquela fonte e **recupera 520 de vida**.
+- **Ao completar**, você fica **imune** àquela fonte e **recupera 500 de vida**.
 - **Contra alvos que você já aprendeu**, seus golpes causam mais dano (até +25%).
 - O progresso fica salvo no personagem, mesmo que você tire a Roda.
 
@@ -35,6 +35,7 @@ Quantos pontos cada fonte exige (na dificuldade padrão, 125%):
 - **Queda, afogamento e lava**: 20 pontos cada
 - **Fogo** 45 · **Veneno** 40 · **Gelo** 40 · **Choque** 35 · **Controle** 35 · **Maldição** 40 · **Sangramento** 30 · **Corrosão** 35
 - **Empurrão**: 30 pontos
+- **Explosão**: 25 pontos (bombas, granadas, foguetes e outros projéteis explosivos hostis)
 
 Como ganhar pontos:
 
@@ -63,23 +64,50 @@ Variações do mesmo inimigo dividem uma adaptação. Todos os slimes (azul, ver
 
 É o recurso para as duas habilidades do mod.
 
-- Enche quando você **leva dano** (60% do dano, até 40 por golpe) e regenera devagar sozinha.
-- Máximo de **100**, +15 para cada adaptação completa, até **400**.
-- A barra de energia fica no canto superior esquerdo da tela.
+- Enche quando você **leva dano** (60% do dano, até 40 por golpe), regenera sozinha e devolve um pouco a cada golpe que você acerta.
+- Máximo de **100**, +15 para cada adaptação completa, até **500**. Nas configurações dá para ajustar a energia máxima e a velocidade de regeneração.
+- A regeneração acompanha a energia máxima, então os custos continuam leves no fim do jogo.
 
 ### Reforço Corporal (tecla Z)
 
 - Liga e desliga. Precisa de pelo menos 10 de energia e desliga sozinho quando ela acaba.
 - Aumenta o **dano em 15%** e a **defesa em 6**, e os bônus crescem com as adaptações (até +50% de dano e +20 de defesa).
-- Gasta cerca de 24 de energia por segundo e **a energia não regenera enquanto ele está ligado**. Com 100 de energia ele dura uns 4 segundos, então use nos momentos decisivos.
+- Gasta cerca de 24 de energia por segundo (menos com a maestria) e **a energia não regenera enquanto ele está ligado**, até você completar 8 adaptações. Use nos momentos decisivos.
 
 ### Energia Reversa (tecla X)
 
-- Custa **40** de energia e cura **80** de vida, mais 4% por adaptação completa.
-- Recarga de **15 segundos**. Depois de usar, a regeneração de energia fica pela metade por 5 segundos.
-- Não gasta nada se a vida já estiver cheia.
+- **Cura contínua**: liga e desliga. Precisa de pelo menos 15 de energia e não liga com a vida cheia.
+- Enquanto está ligada, cura de **1,5% a 6% da vida máxima por segundo** (cresce com as adaptações), gasta cerca de 18 de energia por segundo e **a energia não regenera**.
+- Você anda **15% mais devagar** e seus golpes **roubam 4% do dano como vida**.
+- Desliga sozinha quando a vida enche ou a energia acaba (neste caso a regeneração fica pela metade por 3 segundos). Há uma recarga de 1,5 segundo.
+- Com **10 adaptações completas**, ela remove um debuff a cada 2 segundos.
 
-**No celular:** use os botões flutuantes Z e X, ou digite `/mahoraga reforco` e `/mahoraga reversa` no chat.
+### Maestria da energia
+
+Cada adaptação completa melhora tudo isso:
+
+| Efeito | Por adaptação | Teto |
+|:---|:---|:---|
+| Custo de energia | 1,2% mais barato | 30% (25 adaptações) |
+| Regeneração de energia | +3% | +100% (34 adaptações) |
+| Cura da Reversa | +0,2% da vida máxima por segundo | 6% (23 adaptações) |
+
+Marcos: **8 adaptações**, o Reforço mantém 25% da regeneração. **10 adaptações**, a Reversa passa a remover debuffs.
+
+**No celular:** use os botões do painel da HUD, os botões flutuantes Z e X, ou digite `/mahoraga reforco` e `/mahoraga reversa` no chat.
+
+## Domínio de combate
+
+Um segundo medidor, **independente** do progresso de cada adaptação: mostra a sua experiência em combate (níveis 0 a 10, aparece no título do painel como "Dom. N").
+
+- **Como sobe**: ameaças diferentes que te causam dano relevante (+2 na primeira vez), lutas das quais você participa (+1), lutas longas (+3), adaptações completas durante a luta (+4) e uso do Reforço ou da Reversa na luta (+1).
+- **O que não conta**: golpes abaixo de 6 de dano ou 3% da vida máxima. Cada ameaça rende pontos de luta no máximo 4 vezes, e pontos de luta têm recarga de 30 s. Apanhar de uma fonte inofensiva não ajuda.
+- **Defesa**: até 6% menos dano e 20% menos repulsão contra ameaças em aprendizado, até +3% contra sequências repetidas, resistência a debuffs aprendidos até +20%. Gasta 1,5 de energia por golpe.
+- **Ataque**: até +5% de dano contra uma ameaça estudada que acabou de te atacar.
+- **Energia**: custos até 5% mais baratos. **Espada**: até +10% de dano.
+- Uma barra fina sob o título do painel mostra o progresso até o próximo nível.
+- Dano somado de Evolução e Reforço tem teto de ×4,5 e a defesa somada dos bônus do mod tem teto de +170, para nenhum atributo anular os outros.
+- Pode ser desligado em *Domínio de combate* nas configurações. Não é apagado ao morrer nem pelo comando de reset.
 
 ## Espada do Extermínio
 
@@ -100,11 +128,17 @@ Por isso vale a pena completar o máximo possível. A Evolução pode ser deslig
 
 ## Lendo a HUD
 
-- **Painel de adaptação** (topo, centro): mostra o efeito atual, o estágio, a barra de progresso e os ícones dos efeitos já completos. Fonte completa aparece como "Completo · imune".
-- **Painel de inimigos** (abaixo do anterior): o inimigo ou projétil atual, o estágio e quantos já foram completados.
-- **Painel de energia** (canto superior esquerdo): energia atual e máxima, ganho e gasto por segundo e a recarga da Energia Reversa.
+A HUD é **um único painel** que você pode arrastar com o mouse ou com o dedo. A posição fica salva no personagem; para restaurar a posição padrão, mude X ou Y nas configurações. O painel tem até três linhas:
 
-Os painéis de adaptação e de inimigos somem sozinhos depois de um tempo. Para deixá-los sempre visíveis, mude as configurações da aba HUD.
+- **Adaptação**: o efeito atual, o progresso e a porcentagem.
+- **Inimigo**: o inimigo ou a família atual e o progresso.
+- **Energia**: energia atual e máxima, ganho e gasto por segundo e a recarga da Energia Reversa.
+
+No título do painel aparecem o total de adaptações completas ("xN") e o nível do domínio de combate ("Dom. N").
+
+Abaixo delas ficam os **botões de Reforço e de Reversa** (clicáveis; podem ser desligados nas configurações). Ficam realçados quando ativos e escurecem durante a recarga.
+
+As linhas de adaptação e de inimigo somem sozinhas depois de um tempo. Para deixá-las sempre visíveis, mude as configurações da aba HUD.
 
 ## Dicas para evoluir mais rápido
 
@@ -113,7 +147,7 @@ Os painéis de adaptação e de inimigos somem sozinhos depois de um tempo. Para
 - **Derrotar vale mais do que apanhar** (+2 contra +1, e +8 contra chefes). Mate os inimigos em vez de só aguentar os golpes.
 - **Cada chefe é uma adaptação própria.** Os golpes dele ensinam a Roda aos poucos, e derrotá-lo vale +8.
 - **Debuffs e ambiente são lentos.** Estes pedem mais pontos, então ganhe-os naturalmente enquanto explora.
-- **Guarde a energia** para o Reforço Corporal em lutas difíceis e para a Energia Reversa quando a vida estiver baixa. Quanto mais adaptações, mais energia e mais cura.
+- **Use a Energia Reversa entre os golpes**, não no meio de um combo: ela é lenta, mas rouba vida enquanto você ataca. Guarde o Reforço Corporal para as lutas difíceis. Quanto mais adaptações, mais energia, mais regeneração e mais cura.
 - Use `/mahoraga status` para ver onde cada categoria está.
 
 ## Configurações úteis
@@ -124,16 +158,17 @@ Abra as configurações do mod para ajustar o ritmo ao seu estilo de jogo:
 - **Salvar adaptações** e **Reiniciar ao morrer**.
 - **Categorias**: ligue ou desligue cada tipo de adaptação.
 - **Adaptar ao derrotar** e **Agrupar variações**.
+- **Energia**: energia máxima (%) e regeneração (%).
 - **Evolução** e sua intensidade.
-- **Visual e HUD**: sons, brilho da roda, visibilidade e posição dos painéis.
+- **Visual e HUD**: sons, brilho da roda, visibilidade do painel, botões de energia e posição.
 
 ## Comandos
 
 - `/mahoraga status`: mostra o progresso de todas as categorias.
 - `/mahoraga reset all`: apaga todo o progresso.
-- `/mahoraga reset <categoria>`: reinicia uma categoria (fire, poison, frost, shock, control, curse, bleed, corrosion, knockback).
+- `/mahoraga reset <categoria>`: reinicia uma categoria (fire, poison, frost, shock, control, curse, bleed, corrosion, knockback, explosion).
 - `/mahoraga reforco`: liga ou desliga o Reforço Corporal.
-- `/mahoraga reversa`: usa a Energia Reversa.
+- `/mahoraga reversa`: liga ou desliga a Energia Reversa.
 
 ## Limitações atuais
 

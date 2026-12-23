@@ -1,7 +1,7 @@
 O **Mahoraga: Adaptation System** traz a roda do general divino para o Terraria: **quanto mais uma coisa te fere, mais você se adapta a ela** — até aquilo não te machucar mais. Equipe a ![](Content/Items/AdaptationWheel.png) **Roda da Adaptação**, apanhe, aprenda, e veja a roda girar sobre a sua cabeça a cada estágio vencido.
 
 > [!IMPORTANT]
-> **Versão 0.11.0.** Adaptação ao derrotar inimigos, famílias de inimigos, categorias novas (maldição, sangramento, corrosão e empurrão), imunidade total ao completar uma adaptação, sprites refeitos no padrão do jogo, HUD arrastável com o dedo e a roda inclinada girando sobre a cabeça, igual no anime.
+> **Versão 0.12.0.** A Energia Reversa agora é uma cura contínua (liga e desliga), a maestria da energia cresce com as adaptações, há botões de energia clicáveis, opções de energia no menu e a posição da HUD fica salva no personagem. Também: adaptação a explosões, famílias de inimigos, imunidade total ao completar e a roda girando sobre a cabeça.
 
 > [!TIP]
 > Ao entrar no mundo você já recebe a Roda e a Espada. Equipe a roda, deixe um slime te bater algumas vezes e acompanhe o painel: quando a adaptação completar, aquele dano some de vez.
@@ -27,7 +27,7 @@ Além das categorias, a roda aprende com **empurrão**, **explosões**, **quedas
 
 ## Energia Amaldiçoada
 
-Apanhar enche a sua **Energia Amaldiçoada**. Gaste com o ![](Assets/TouchButtons/ReinforcementButton.png) **Reforço Corporal** (tecla Z ou botão de toque), que aumenta dano e defesa enquanto estiver ligado, ou com a ![](Assets/TouchButtons/ReverseButton.png) **Energia Reversa** (tecla X), que converte energia em cura. No celular, os comandos `/mahoraga reforco` e `/mahoraga reversa` fazem o mesmo.
+Apanhar enche a sua **Energia Amaldiçoada**. Gaste com o ![](Assets/TouchButtons/ReinforcementButton.png) **Reforço Corporal** (tecla Z ou botão de toque), que aumenta dano e defesa enquanto estiver ligado, ou com a ![](Assets/TouchButtons/ReverseButton.png) **Energia Reversa** (tecla X), uma cura contínua que liga e desliga, gasta energia, deixa você mais lento e rouba vida dos seus golpes. A energia também volta um pouco a cada golpe que você acerta e, quanto mais adaptações completas, mais barato, rápido e forte tudo fica. No celular, use os botões do painel da HUD ou os comandos `/mahoraga reforco` e `/mahoraga reversa`.
 
 ## Espada do Extermínio
 
@@ -39,7 +39,7 @@ Cada adaptação completa também fortalece o personagem para sempre: **dano at�
 
 ## HUD e comandos
 
-Três painéis mostram a adaptação atual, o inimigo alvo e a energia — **arraste qualquer um com o dedo** para onde quiser na tela. Comandos: `/mahoraga status`, `/mahoraga reset`, `/mahoraga reforco` e `/mahoraga reversa`. O **Guia** e o **FAQ** dentro do mod explicam cada sistema em detalhe.
+Três painéis mostram a adaptação atual, o inimigo alvo e a energia — **arraste com o dedo** para onde quiser na tela; a posição fica salva no personagem. Comandos: `/mahoraga status`, `/mahoraga reset`, `/mahoraga reforco` e `/mahoraga reversa`. O **Guia** e o **FAQ** dentro do mod explicam cada sistema em detalhe.
 
 ## Configurações
 

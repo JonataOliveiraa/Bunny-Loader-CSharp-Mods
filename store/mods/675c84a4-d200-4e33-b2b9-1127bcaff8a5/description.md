@@ -1,7 +1,7 @@
 **Mahoraga: Adaptation System** brings the divine general's wheel to Terraria: **the more something hurts you, the more you adapt to it** — until it cannot hurt you at all. Equip the ![](Content/Items/AdaptationWheel.png) **Wheel of Adaptation**, take the hits, learn, and watch the wheel turn above your head with every stage you overcome.
 
 > [!IMPORTANT]
-> **Version 0.11.0.** Explosion adaptation, passive evolutionary life regeneration, fixed banner, full immunity on complete, enemy families, draggable HUD, sprites in the game's style and the wheel turning above your head.
+> **Version 0.12.0.** Reverse Energy is now a continuous heal (toggle), energy mastery grows with your adaptations, clickable energy buttons, energy options in the menu and a HUD position that is saved with your character. Also: explosion adaptation, enemy families, full immunity on complete and the wheel turning above your head.
 
 > [!TIP]
 > You receive the Wheel and the Sword when you enter a world. Equip the wheel, let a slime hit you a few times and watch the panel: once the adaptation completes, that damage is gone for good.
@@ -27,7 +27,7 @@ Beyond the categories, the wheel learns from **knockback**, **explosions**, **fa
 
 ## Cursed Energy
 
-Taking damage fills your **Cursed Energy**. Spend it on ![](Assets/TouchButtons/ReinforcementButton.png) **Body Reinforcement** (Z key or touch button), raising damage and defense while active, or on ![](Assets/TouchButtons/ReverseButton.png) **Reverse Energy** (X key), turning energy into healing. On mobile, `/mahoraga reforco` and `/mahoraga reversa` do the same.
+Taking damage fills your **Cursed Energy**. Spend it on ![](Assets/TouchButtons/ReinforcementButton.png) **Body Reinforcement** (Z key or touch button), raising damage and defense while active, or on ![](Assets/TouchButtons/ReverseButton.png) **Reverse Energy** (X key), a toggled heal-over-time that spends energy, slows you down and steals life from your hits. Energy also recovers a little with every hit you land, and the more adaptations you complete, the cheaper, faster and stronger it all gets. On mobile, use the buttons on the HUD panel, or `/mahoraga reforco` and `/mahoraga reversa`.
 
 ## Sword of Extermination
 
@@ -39,7 +39,7 @@ Every completed adaptation also strengthens your character for good: **damage up
 
 ## HUD and commands
 
-Three panels show your current adaptation, target enemy and energy — **drag any of them with your finger** anywhere on screen. Commands: `/mahoraga status`, `/mahoraga reset`, `/mahoraga reforco` and `/mahoraga reversa`. The in-mod **Guide** and **FAQ** explain every system in detail.
+Three panels show your current adaptation, target enemy and energy — **drag it with your finger** anywhere on screen; the position is saved with your character. Commands: `/mahoraga status`, `/mahoraga reset`, `/mahoraga reforco` and `/mahoraga reversa`. The in-mod **Guide** and **FAQ** explain every system in detail.
 
 ## Settings
 

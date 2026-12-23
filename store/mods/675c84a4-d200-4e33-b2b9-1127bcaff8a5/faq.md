@@ -1,7 +1,7 @@
 # FAQ - Dúvidas frequentes
 
 ## 1. O que esse mod faz?
-Ele adiciona um sistema de adaptação inspirado no Mahoraga, de Jujutsu Kaisen. Quanto mais você sofre um tipo de dano (ou derrota um tipo de inimigo), mais a Roda da Adaptação aprende. Quando a adaptação se completa, aquela fonte não te machuca mais (você fica imune a ela) e você recupera 520 de vida.
+Ele adiciona um sistema de adaptação inspirado no Mahoraga, de Jujutsu Kaisen. Quanto mais você sofre um tipo de dano (ou derrota um tipo de inimigo), mais a Roda da Adaptação aprende. Quando a adaptação se completa, aquela fonte não te machuca mais (você fica imune a ela) e você recupera 500 de vida.
 
 ## 2. Como eu pego a Roda e a Espada?
 - **Roda da Adaptação**: bigorna → 12 Barras de Ouro + 8 Obsidiana.
@@ -15,6 +15,7 @@ A Roda só aprende, protege e gera energia enquanto está **equipada em um slot 
 ## 4. A que a Roda consegue se adaptar?
 - **Debuffs**: Fogo, Veneno (inclui Fedor), Gelo, Choque, Controle, Maldição, Sangramento e Corrosão.
 - **Empurrão** (knockback), inclusive de aliados e outros jogadores.
+- **Explosões** (bombas, granadas e foguetes hostis).
 - **Eventos ambientais**: queda, afogamento e lava.
 - **Inimigos** (por família ou individualmente) e **projéteis**.
 
@@ -36,13 +37,17 @@ Chefes são sempre individuais. Inimigos de outros mods também podem entrar em 
 
 ## 7. O que é a Energia Amaldiçoada?
 É um recurso do mod inspirado na obra de Jujutsu Kaisen:
-- Enche quando você toma dano (60% do dano recebido, até 40 por golpe) e também regenera aos poucos.
-- Máximo base 100, +15 por adaptação completa, até 400.
+- Enche quando você toma dano (60% do dano recebido, até 40 por golpe), regenera aos poucos e devolve um pouco a cada golpe que você acerta.
+- Máximo base 100, +15 por adaptação completa, até 500 (ajustável nas configurações).
 - Serve para duas habilidades:
   - **Reforço Corporal (Z)**: aumenta dano e defesa enquanto estiver ativo.
-  - **Energia Reversa (X)**: gasta 40 de energia para curar.
+  - **Energia Reversa (X)**: cura contínua que gasta energia, deixa você 15% mais lento e rouba vida dos seus golpes.
+- As adaptações completas deixam tudo mais barato, mais rápido e mais forte (veja *Maestria da energia* no Guia). Com 8 adaptações o Reforço mantém parte da regeneração; com 10 a Reversa remove debuffs.
 
-## 8. Qual o dano máximo da Espada do Extermínio?
+## 9. Como uso a Energia Reversa?
+Aperte X (ou o botão **Reversa** do painel) para ligar. Ela cura sozinha e gasta energia até a vida encher, a energia acabar ou você apertar de novo. Não liga com a vida cheia. Depois de desligar, há uma recarga de 1,5 segundo.
+
+## 9. Qual o dano máximo da Espada do Extermínio?
 - Base: 21.
 - Crescimento próprio da espada: +20% por adaptação completa, até ×5 (105 de dano, com 20 adaptações).
 - Com a Evolução no máximo (+262%, com 27 adaptações): cerca de 380.
@@ -50,23 +55,26 @@ Chefes são sempre individuais. Inimigos de outros mods também podem entrar em 
 
 Valores aproximados, sem contar buffs, acessórios e críticos. A partir de 3 adaptações completas a espada também solta cortes de luz.
 
-## 9. Quais são os comandos?
+## O que é o domínio de combate?
+Um medidor de experiência (níveis 0 a 10) independente das adaptações. Ele cresce com ameaças diferentes, lutas longas e adaptações concluídas em combate, e dá bônus pequenos de defesa, ataque, energia e dano da Espada. Levar dano repetido de uma fonte inofensiva não faz ele subir. Veja o Guia.
+
+## 10. Quais são os comandos?
 - `/mahoraga status`: mostra o progresso de todas as categorias.
-- `/mahoraga reset all` ou `/mahoraga reset <categoria>`: reinicia o progresso. Categorias: fire, poison, frost, shock, control, curse, bleed, corrosion, knockback.
+- `/mahoraga reset all` ou `/mahoraga reset <categoria>`: reinicia o progresso. Categorias: fire, poison, frost, shock, control, curse, bleed, corrosion, knockback, explosion.
 - `/mahoraga reforco`: liga ou desliga o Reforço Corporal.
-- `/mahoraga reversa`: usa a Energia Reversa.
+- `/mahoraga reversa`: liga ou desliga a Energia Reversa.
 
 Os dois últimos servem para quem joga no celular, onde as teclas Z e X podem não existir.
 
-## 10. O progresso salva?
+## 11. O progresso salva?
 Sim. O progresso fica no personagem e não some se você tirar a Roda. Nas configurações de Jogabilidade dá para desligar o salvamento (**Salvar adaptações**) ou apagar tudo ao morrer (**Reiniciar ao morrer**).
 
-## 11. Funciona em multiplayer?
+## 12. Funciona em multiplayer?
 Ainda não. No momento só o jogador local aprende. A sincronização para multiplayer ainda não foi implementada.
 
-## 12. Como vejo o meu progresso?
-Pela HUD (painéis de adaptação, inimigos e energia) ou pelo comando `/mahoraga status`. Os painéis podem ser movidos ou desligados na aba HUD das configurações.
+## 13. Como vejo o meu progresso?
+Pela HUD (linhas de adaptação, inimigo e energia) ou pelo comando `/mahoraga status`. O painel pode ser arrastado (a posição fica salva no personagem) ou desligado na aba HUD das configurações.
 
-## 13. A IA foi usada no desenvolvimento?
+## 14. A IA foi usada no desenvolvimento?
 Sim, de forma pontual.
 A IA foi usada como ferramenta de apoio no desenvolvimento de algumas mecânicas deste mod. Ela ajudou em partes pontuais do processo, mas não define nem representa o projeto como um todo. O conceito, a estrutura e a identidade do mod continuam sendo trabalho humano.

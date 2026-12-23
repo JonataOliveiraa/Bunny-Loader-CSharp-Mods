@@ -1,7 +1,7 @@
 **Mahoraga: Adaptation System** trae la rueda del general divino a Terraria: **cuanto más te daña algo, más te adaptas a ello**, hasta que deja de dañarte. Equipa la ![](Content/Items/AdaptationWheel.png) **Rueda de Adaptación**, recibe los golpes, aprende y mira la rueda girar sobre tu cabeza en cada etapa.
 
 > [!IMPORTANT]
-> **Versión 0.11.0.** Adaptación al derrotar enemigos, familias de enemigos, categorías nuevas (maldición, sangrado, corrosión y empuje), inmunidad total al completar una adaptación, sprites rehechos en el estilo del juego, HUD arrastrable con el dedo y la rueda inclinada girando sobre tu cabeza, como en el anime.
+> **Versión 0.12.0.** La Energía inversa ahora es una curación continua (se activa y desactiva), la maestría de la energía crece con tus adaptaciones, hay botones de energía en el panel y la posición del HUD se guarda en el personaje. Además: adaptación al derrotar enemigos, familias de enemigos, categorías nuevas (maldición, sangrado, corrosión y empuje), inmunidad total al completar una adaptación, sprites rehechos en el estilo del juego, HUD arrastrable con el dedo y la rueda inclinada girando sobre tu cabeza, como en el anime.
 
 > [!TIP]
 > Al entrar en un mundo recibes la Rueda y la Espada. Equipa la rueda, deja que un slime te golpee unas veces y mira el panel: al completar la adaptación, ese daño desaparece.
@@ -27,7 +27,7 @@ Además, la rueda aprende del **empuje**, las **caídas**, el **ahogamiento** (a
 
 ## Energía Maldita
 
-Recibir daño llena tu **Energía Maldita**. Úsala en el ![](Assets/TouchButtons/ReinforcementButton.png) **Refuerzo Corporal** (tecla Z) o en la ![](Assets/TouchButtons/ReverseButton.png) **Energía Inversa** (tecla X), que convierte energía en curación. Comandos: `/mahoraga reforco` y `/mahoraga reversa`.
+Recibir daño llena tu **Energía Maldita**. Úsala en el ![](Assets/TouchButtons/ReinforcementButton.png) **Refuerzo Corporal** (tecla Z) o en la ![](Assets/TouchButtons/ReverseButton.png) **Energía Inversa** (tecla X), una curación continua que gasta energía, te ralentiza y roba vida con tus golpes. Cuantas más adaptaciones completes, más barato, rápido y fuerte es todo. También hay botones en el panel del HUD. Comandos: `/mahoraga reforco` y `/mahoraga reversa`.
 
 ## Espada del Exterminio
 
