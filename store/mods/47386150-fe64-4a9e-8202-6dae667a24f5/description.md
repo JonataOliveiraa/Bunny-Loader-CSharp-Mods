@@ -9,10 +9,9 @@ Kasane Teto from Vocaloid.
 
 - **Baguette recipe and shop.** Craft Tetos Baguette from 67 Hay at a Furnace, or buy it from the Traveling Merchant for 50 silver.
 
-- **Sky bakery.** In new worlds, the sky island with a lake is replaced by a floating bakery with bread in its chests and a baker you can trade with.
 
 Each part has its own switch in the settings. Textures apply the next time you enter a world.
 
 ## Credits
-- Textures by **Gameplay**.
-- Original resource pack by **Dark Nugget**: https://steamcommunity.com/sharedfiles/filedetails/?id=3671208495
+- Sprites by **Gameplay**.
+- Mod by **Gerhman**.
