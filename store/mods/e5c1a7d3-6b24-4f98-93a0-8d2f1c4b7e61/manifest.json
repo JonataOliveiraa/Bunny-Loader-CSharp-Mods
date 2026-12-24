@@ -1,0 +1,30 @@
+{
+  "uid": "e5c1a7d3-6b24-4f98-93a0-8d2f1c4b7e61",
+  "id": "ZenithLeveling",
+  "name": "Zenith Leveling",
+  "localizedSummaries": {
+    "en-US": "The Zenith starts weak and grows stronger as you defeat bosses. One is hidden on a sky island in every world."
+  },
+  "version": "0.3.0",
+  "authors": [
+    {
+      "name": "Callytails",
+      "role": "Author"
+    },
+    {
+      "name": "kanevoid20",
+      "role": "Contributor"
+    }
+  ],
+  "category": "Itens",
+  "summary": "The Zenith starts weak and grows stronger as you defeat bosses. One is hidden on a sky island in every world.",
+  "license": "MIT",
+  "updated": "2026-12-24",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": [],
+  "links": []
+}

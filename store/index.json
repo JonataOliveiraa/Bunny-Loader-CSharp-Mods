@@ -6379,6 +6379,53 @@
       "publishedAt": "2026-11-16T09:00:56Z"
     },
     {
+      "uid": "e5c1a7d3-6b24-4f98-93a0-8d2f1c4b7e61",
+      "version": "0.3.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ZenithLeveling-v0.3.0/ZenithLeveling.bl",
+        "sha256": "c04fce35fb4e675736cec3c31778a44510d299c7baf56b41c859c72208d10a00",
+        "size": 11964
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "license.md"
+      ],
+      "manifest": {
+        "uid": "e5c1a7d3-6b24-4f98-93a0-8d2f1c4b7e61",
+        "id": "ZenithLeveling",
+        "name": "Zenith Leveling",
+        "localizedSummaries": {
+          "en-US": "The Zenith starts weak and grows stronger as you defeat bosses. One is hidden on a sky island in every world."
+        },
+        "version": "0.3.0",
+        "authors": [
+          {
+            "name": "Callytails",
+            "role": "Author"
+          },
+          {
+            "name": "kanevoid20",
+            "role": "Contributor"
+          }
+        ],
+        "category": "Itens",
+        "summary": "The Zenith starts weak and grows stronger as you defeat bosses. One is hidden on a sky island in every world.",
+        "license": "MIT",
+        "updated": "2026-12-24",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": [],
+        "links": []
+      },
+      "publishedAt": "2026-12-24T05:30:41Z"
+    },
+    {
       "uid": "67770d24-4d80-41b4-bde9-9a1840caf2c8",
       "version": "2.0.3",
       "download": {
