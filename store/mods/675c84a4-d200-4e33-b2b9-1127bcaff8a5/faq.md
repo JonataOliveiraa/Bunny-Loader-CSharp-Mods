@@ -53,7 +53,7 @@ Aperte X (ou o botão **Reversa** do painel) para ligar. Ela cura sozinha e gast
 - Com a Evolução no máximo (+262%, com 27 adaptações): cerca de 380.
 - Com o Reforço Corporal no máximo (+50%): cerca de 570.
 
-Valores aproximados, sem contar buffs, acessórios e críticos. A partir de 3 adaptações completas a espada também solta cortes de luz.
+Valores aproximados, sem contar buffs, acessórios e críticos. A partir de 4 adaptações completas a espada também solta cortes de luz.
 
 ## O que é o domínio de combate?
 Um medidor de experiência (níveis 0 a 10) independente das adaptações. Ele cresce com ameaças diferentes, lutas longas e adaptações concluídas em combate, e dá bônus pequenos de defesa, ataque, energia e dano da Espada. Levar dano repetido de uma fonte inofensiva não faz ele subir. Veja o Guia.

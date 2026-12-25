@@ -1,6 +1,6 @@
 # Licença — Mahoraga: Adaptation System
 
-Versão 0.15.2 · Copyright © 2026 Umgallego. Todos os direitos reservados.
+Versão 0.15.3 · Copyright © 2026 Umgallego. Todos os direitos reservados.
 
 Este mod é distribuído sob uma **licença limitada, pessoal, revogável e não exclusiva**. Nada aqui transfere a propriedade do mod, do código, dos sprites, dos sons ou dos textos. Tudo o que não é expressamente permitido abaixo é **proibido**. Ao baixar, instalar ou usar o mod, você aceita estes termos.
 

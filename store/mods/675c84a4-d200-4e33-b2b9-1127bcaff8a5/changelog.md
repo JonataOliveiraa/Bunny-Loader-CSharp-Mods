@@ -2,6 +2,14 @@
 
 Format: versions from newest to oldest. Dates use the YYYY-MM-DD format.
 
+0.15.3 — 2026-12-24
+
+- New sprites for the Sword of Extermination and its wave.
+- Wave rework: it grows as it leaves, steers slightly toward the nearest enemy (about 16 tiles), slows down over a target to hit several times (up to 5 hits, every 10 ticks per enemy) and fades out at the end. Each later hit by the same wave deals 12% less damage (max -48%), so total power stays controlled.
+- Visuals: blue energy trail, glow and sparkles on the wave, hit burst, and a blue trail on the blade while swinging.
+- Guide and FAQ fixed: the waves start at 4 completed adaptations.
+
+
 0.15.2 — 2026-12-23
 
 - Balancing: combined damage bonuses from Evolution and Reinforcement are capped at ×4.5. At high Evolution levels, Reinforcement still provides at least +15% damage (nothing changes during the early and mid-game). The combined defense from all mod bonuses (Adaptive Guard, Reinforcement, Evolution, and Mastery) is capped at +170.

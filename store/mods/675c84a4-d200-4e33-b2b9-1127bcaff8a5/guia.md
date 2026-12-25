@@ -112,7 +112,7 @@ Um segundo medidor, **independente** do progresso de cada adaptação: mostra a 
 ## Espada do Extermínio
 
 - Arma corpo a corpo de **21 de dano base**, que cresce **20% por adaptação completa** (até ×5, com 20 adaptações).
-- Com **3 adaptações completas**, cada golpe também libera **cortes de luz** que atravessam até 3 inimigos.
+- Com **4 adaptações completas**, cada golpe também libera **cortes de luz** em meia-lua. Eles crescem ao sair, guinam de leve para o inimigo mais próximo, desaceleram em cima dele acertando até 5 vezes e somem aos poucos. Cada acerto seguinte do mesmo corte causa 12% menos dano (até -48%).
 - A cada adaptação acima da terceira, os cortes ficam maiores (até 2×) e mais rápidos (até 1,8×). A cada 4 adaptações extras, sai um corte a mais (até 4 em leque).
 
 **Receita:** Roda da Adaptação + 12 Barras de Hellstone + 6 Barras de Ouro, na Bigorna de Mithril.

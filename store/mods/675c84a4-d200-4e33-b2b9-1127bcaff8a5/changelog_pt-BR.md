@@ -2,6 +2,14 @@
 
 Formato: versões do mais recente para o mais antigo. Datas no formato AAAA-MM-DD.
 
+## 0.15.3 — 2026-12-24
+
+- Novos sprites da Espada do Extermínio e da onda.
+- **Onda reformulada**: cresce ao sair, guina de leve para o inimigo mais próximo (cerca de 16 blocos), desacelera sobre o alvo para acertar várias vezes (até 5 acertos, a cada 10 ticks por inimigo) e some aos poucos. Cada acerto seguinte do mesmo corte causa 12% menos dano (máx. -48%), mantendo o poder total controlado.
+- **Visual**: rastro de energia azul, brilho e faíscas na onda, explosão ao acertar e rastro azul na lâmina durante o golpe.
+- Guia e FAQ corrigidos: as ondas começam com 4 adaptações completas.
+
+
 ## 0.15.2 — 2026-12-23 
 
 - **Balanceamento**: o dano somado de Evolução e Reforço tem teto de ×4,5. Com a Evolução alta, o Reforço ainda dá no mínimo +15% de dano (no início e no meio do jogo nada muda). A defesa somada de todos os bônus do mod (guarda adaptativa, Reforço, Evolução e domínio) tem teto de +170.
