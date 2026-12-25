@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.8 - 2026-12-25
+
+- Fixed Genoshi's Exchange giving the wrong item (for example a Shadow Key turning into wood): the reward is now created fresh instead of read from a stale sample
+- Fixed Menace's swords stuck in the ground being invisible: they now draw in the normal projectile layer
+
 ## 1.3.7 - 2026-12-24
 
 - Photography posters now show their photo: in the inventory, hotbar and album icons, on the dropped item, and on the poster placed on the wall

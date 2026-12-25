@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 1.3.8 - 2026-12-25
+
+- Corregido el intercambio de Genoshi que daba el objeto equivocado (por ejemplo una Llave sombría convertida en madera): la recompensa ahora se crea al momento en vez de leerse de una muestra obsoleta
+- Corregidas las espadas de Menace clavadas en el suelo invisibles: ahora se dibujan en la capa normal de proyectiles
+
 ## 1.3.7 - 2026-12-24
 
 - Los pósteres de fotografía ahora muestran su foto: en el icono del inventario, la barra rápida y el álbum, en el objeto en el suelo y en el póster colocado en la pared

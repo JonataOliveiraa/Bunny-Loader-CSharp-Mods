@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.8 - 2026-12-25
+
+- Corrigida a troca do Genoshi dando o item errado (por exemplo Chave Sombria virando madeira): a recompensa agora é criada na hora em vez de lida de um sample obsoleto
+- Corrigidas as espadas da Menace presas no chão invisíveis: agora desenham na camada normal de projéteis
+
 ## 1.3.7 - 2026-12-24
 
 - Pôsteres de fotografia agora mostram a foto: no ícone do inventário, da hotbar e do álbum, no item no chão e no pôster colocado na parede
