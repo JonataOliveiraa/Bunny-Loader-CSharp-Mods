@@ -1177,6 +1177,63 @@
       "publishedAt": "2026-12-12T03:19:38Z"
     },
     {
+      "uid": "67c92e61-9814-4e1e-baef-07af1e7118bb",
+      "version": "1.8.5",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-CyberwareCyberpunk-v1.8.5/CyberwareCyberpunk.bl",
+        "sha256": "d4672277fd2c3ad55b8fc6afbd9ef5c913f28a2b911bdad9961830284c6b3137",
+        "size": 18821094
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "description_pt-BR.md",
+        "authors/mary.png",
+        "authors/mracula.png"
+      ],
+      "manifest": {
+        "uid": "67c92e61-9814-4e1e-baef-07af1e7118bb",
+        "id": "CyberwareCyberpunk",
+        "name": "Cyberware Cyberpunk",
+        "localizedSummaries": {
+          "en-US": "Cyberware, Sandevistan, Maxtac and cyberpunk guns (C# port).",
+          "pt-BR": "Cyberware, Sandevistan, Maxtac e armas cyberpunk (port em C#). Conteúdo de fã não oficial inspirado em Cyberpunk 2077 (CD Projekt Red).",
+          "vi-VN": "Cyberware, Sandevistan, Maxtac và súng cyberpunk (bản C#). Nội dung fan không chính thức lấy cảm hứng từ Cyberpunk 2077 (CD Projekt Red)."
+        },
+        "version": "1.8.5",
+        "authors": [
+          {
+            "name": "Mary",
+            "role": "Dev",
+            "avatar": "mary.png",
+            "color": "#00F0FF"
+          },
+          {
+            "name": "Mracula",
+            "role": "Dev",
+            "avatar": "mracula.png",
+            "color": "#FF3C3C"
+          }
+        ],
+        "category": "Content",
+        "summary": "Reinforced Muscles (+3 def, +40 max HP, 36-block jump, no fall damage, dash every 0.5s, 0.2%/5s cyber psychosis); Nano Plating (+7 def, +40 max HP, -25% damage taken, 20 HP/s regen, 0.25%/5s cyber psychosis); BioDyne Berserk MK1 (+7 def, berserk skill); Spring Joints (+16 max HP, +1 def per 50 max HP x1.1); Apogee Sandevistan +120 max HP, speed-coloured afterimage trail; idle psychosis 0.5%/5s. Cyberdeck Militech Canto Mk.6 (+5 def, +90% magic damage, Blackwall Gateway: stun up to 200 enemies within 50 blocks until the particle effect ends); Maxtac Netrunner (hostile NPC: 25k HP, keeps 30 blocks away, hack stun), Maxtac Ranger (hostile NPC: 50k HP, 50 bullets / 2 s), Maxtac Tanker (hostile NPC: 75k HP, keeps 20 blocks away, gold beam gun) and Maxtac Mantis (hostile NPC: 30k HP, 50 def, 50 dmg, resists Sandevistan, dashes, Sandevistan-style trail); crafting recipes for all cyberware. Maxtac Summoner (consumable: red line under your feet drawn in dust + Maxtac Siren, dropship descends 50 to 20 blocks, then Mantis/Tanker/Ranger/Netrunner deploy with Maxtac Theme looping until all are dead; 30% Cyberware drop each). Apparition (ammo-free pistol: 90-damage blue dust beam, every 3 shots a charged explosive round 200 dmg + 3 s electricity 50 dmg/0.7 s; 9-round magazine, 2 s reload). Liberty (ammo-free pistol: 60-damage blue dust beam that ricochets, 9-round magazine, 2 s reload). Nue Maiko (ammo-free pistol: 10 rounds, 1 shot/s, 5% max HP per round; at 40% HP or less the target is poisoned for 10% max HP every 2 s; dark purple dust). All gun bullets trigger the Microgenerator shock. Tamayura (Liberty-style pistol with 10% headshots dealing 20% max HP, yellow numbers). Quasar (Apparition-style pistol, 20-round mag, deep-yellow bullets, explosion = 10% max HP). Unity (Liberty-style pistol, 30 dmg, bullets pierce walls and enemies). HMG Heavy Machine Gun (1 round per 0.2 s, 5 dmg, 20% jam per reload). Defender Light Machine Gun (yellow bullets, 30 dmg, 2 s reload, no jam, ricochet + pierce). MA70 and MA70 Collection (HMG-style rifles: 30-round mag, 60 dmg, green explosive bullets). Butcher's Knife (melee, 60 dmg, 20 Iron/Tin Bar). Chainsword (melee, 70 dmg: raised until an enemy is in reach, then rapid slashing; 20 Chain, 15 Wire, 20 Platinum/Gold Bar). Machete, Machete Default, Kukri and Sword Witcher (melee blades; Witcher has 20% stun). Burya Revolver (4-round yellow explosive revolver; costs 50 HP per shot without cyberware). Overture Cassidy (300 dmg) and Overture Kerry (100 dmg) revolvers. Silverhand Revolver (red tracer rounds dealing % of max HP, charged volley, spinning model). Carnage Default and Carnage Mox (ammo-free shotguns: 4-pellet spread, 100 dmg per pellet, 0.7 s between shots, 4-shot magazine, 2 s reload). Igla Sovereign (ammo-free shotgun-sniper: 10-pellet spread, 50 dmg per pellet, 1-shot magazine, 2 s reload). Nekomata Breakthrough (ammo-free sniper: wall-piercing blue beam that splits into 10 homing wall-piercing bullets on hit, 200 dmg each, 3 s reload). Tactician (ammo-free gun: one dark-gold beam, 200 dmg, 1-shot magazine, 3 s reload). Erebus (ammo-free gun: straight red beam, 20 shots/s, 2% max HP each, 40-round magazine, enemies at 20% HP get Blackwall Gateway, talks in chat every 20 s while held). Umbra Default, Masamune Default, Masamune Rogue and Masamune Arasaka 2077 (ammo-free automatic rifle line, each needs the previous one: tracer x3 / pierce 2 / ricochet 3 / homing + pierce 3; 20 / 45 / 90 / 160 dmg). Kyubi Myers (9-round fan every 9th shot), Umbra Legendary (x5 tracer every 6th shot) and Crusher Amazon (+2% max HP per round) join the rifle line. Ashura (ammo-free sniper: 200 dmg bullet that explodes for 400 dmg in 6 blocks, 2 s reload). Grad Buck (pre-Hardmode bolt-action sniper, pierces 2 enemies) and Grad AirDrop (pre-Hardmode sniper: hit enemies get a crate dropped on them that explodes).",
+        "license": "MIT",
+        "updated": "2026-12-22",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": [],
+        "links": []
+      },
+      "publishedAt": "2026-12-25T12:11:45Z"
+    },
+    {
       "uid": "1fcf28d1-a7a5-4915-9541-741da5ebc497",
       "version": "2.7.6",
       "download": {
