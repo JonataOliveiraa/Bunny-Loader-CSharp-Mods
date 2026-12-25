@@ -6377,11 +6377,11 @@
     },
     {
       "uid": "e5c1a7d3-6b24-4f98-93a0-8d2f1c4b7e61",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ZenithLeveling-v0.3.0/ZenithLeveling.bl",
-        "sha256": "c04fce35fb4e675736cec3c31778a44510d299c7baf56b41c859c72208d10a00",
-        "size": 11964
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ZenithLeveling-v0.3.1/ZenithLeveling.bl",
+        "sha256": "07e942c5099bd9c3995e69163c8dbff4d2a39e9dcec4d45a293ebedff94a0a98",
+        "size": 11734
       },
       "files": [
         "manifest.json",
@@ -6397,7 +6397,7 @@
         "localizedSummaries": {
           "en-US": "The Zenith starts weak and grows stronger as you defeat bosses. One is hidden on a sky island in every world."
         },
-        "version": "0.3.0",
+        "version": "0.3.1",
         "authors": [
           {
             "name": "Callytails",

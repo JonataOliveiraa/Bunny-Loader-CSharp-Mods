@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+
+- Balance: starting damage lowered (about 28 to 18). Later stages are unchanged.
+
 ## 0.3.0
 
 - The swing is no longer cut short at long range. The full swing plays at every distance, slower early on.
