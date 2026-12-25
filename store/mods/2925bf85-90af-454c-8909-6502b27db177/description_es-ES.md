@@ -8,8 +8,10 @@ Las conversiones del [c/D8EBEA:Shimmer] aparecen como recetas, incluso de objeto
 
 **Filtros:** [c/D8EBEA:Terraria], un botón para [c/D8EBEA:cada mod activo] (con el icono del propio mod), [c/D8EBEA:Daño], [c/D8EBEA:Bloques] y [c/D8EBEA:Materiales]. Sin nada seleccionado, la ventana muestra el [c/D8EBEA:historial] de los últimos objetos que abriste.
 
+La pestaña [c/D8EBEA:Se usa en] muestra todas las recetas que usan el objeto ("cualquier madera" incluida). Toca un icono para ver su descripción y tócalo otra vez para abrir ese objeto, con [c/D8EBEA:< Volver] para regresar. Los ingredientes que te faltan se ven [c/E64650:rojos], y los nombres usan el [c/D8EBEA:color de su rareza].
+
 Funciona con [c/D8EBEA:objetos de otros mods], se abre con su propio botón táctil con la lupa, y la ventana se puede arrastrar a donde quieras.
 
 Todo se lee una sola vez durante la carga, sin trabajo extra durante el juego.
 
-[c/D9A066:La escala, el ancho, el alto y el arrastre se pueden ajustar en la configuración, para que la ventana quepa en cualquier pantalla.]
+[c/D9A066:La escala, el ancho, el alto, el estilo en lista o bloques y el arrastre se pueden ajustar en la configuración, para que la ventana quepa en cualquier pantalla.]

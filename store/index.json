@@ -2495,15 +2495,16 @@
     },
     {
       "uid": "2925bf85-90af-454c-8909-6502b27db177",
-      "version": "1.0.1",
+      "version": "1.2.0",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ItemSearch-v1.0.1/ItemSearch.bl",
-        "sha256": "69e3a7dc734e5015791cc0a4e56dd2f8054d0d3c7a88a892b8388a4a655a485f",
-        "size": 61131
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-ItemSearch-v1.2.0/ItemSearch.bl",
+        "sha256": "efba3b24a1a2bbd3509fdb89390eb4df0c48b3425090db7390802df2acdc9182",
+        "size": 81995
       },
       "files": [
         "manifest.json",
         "icon.png",
+        "banner.png",
         "description.md",
         "license.md",
         "description_es-ES.md",
@@ -2513,7 +2514,7 @@
         "uid": "2925bf85-90af-454c-8909-6502b27db177",
         "id": "ItemSearch",
         "name": "Item Search",
-        "version": "1.0.1",
+        "version": "1.2.0",
         "localizedSummaries": {
           "en-US": "Find out how to get any item",
           "pt-BR": "Descubra como conseguir qualquer item",
