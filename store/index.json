@@ -1234,6 +1234,53 @@
       "publishedAt": "2026-12-25T12:11:45Z"
     },
     {
+      "uid": "4e47bc90-0c01-4d0a-afe6-eed9189f1960",
+      "version": "1.1.7",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-CiclopeProyectado-v1.1.7/CiclopeProyectado.bl",
+        "sha256": "b5f70d4bd8e23870baba2f9159323794174125328f9933449a1532c7afa3be3e",
+        "size": 4853773
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "description_en-US.md",
+        "description_pt-BR.md"
+      ],
+      "manifest": {
+        "uid": "4e47bc90-0c01-4d0a-afe6-eed9189f1960",
+        "id": "CiclopeProyectado",
+        "name": "Cíclope Proyectado",
+        "version": "1.1.7",
+        "authors": [
+          {
+            "name": "chopilas",
+            "role": "Autor",
+            "link": "https://www.tiktok.com/@chopilas_"
+          }
+        ],
+        "type": "mod",
+        "category": "Armas",
+        "summary": "Visor, rayos, armaduras, núcleos emocionales y la historia de La Ex.",
+        "localizedSummaries": {
+          "en-US": "Visor, beams, armor, emotional cores and the story of La Ex.",
+          "pt-BR": "Visor, raios, armaduras, núcleos emocionais e a história da Ex."
+        },
+        "updated": "2026-12-24",
+        "blVersion": 3,
+        "dependencies": [],
+        "links": [
+          {
+            "title": "TikTok",
+            "url": "https://www.tiktok.com/@chopilas_"
+          }
+        ]
+      },
+      "publishedAt": "2026-12-25T12:31:38Z"
+    },
+    {
       "uid": "1fcf28d1-a7a5-4915-9541-741da5ebc497",
       "version": "2.7.6",
       "download": {
