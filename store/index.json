@@ -5568,6 +5568,69 @@
       "publishedAt": "2026-12-12T03:20:05Z"
     },
     {
+      "uid": "d46dba4c-f8d2-4484-8321-1beaed72800a",
+      "version": "0.5.1",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-tool_facts-v0.5.1/tool_facts.bl",
+        "sha256": "f5dda2370e63836eb20a610a8b6b26036d332416906136ff3a6bb315dc8b5622",
+        "size": 31384
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.png",
+        "description.md",
+        "description_es-ES.md",
+        "description_es.md",
+        "description_pt-BR.md",
+        "description_pt.md"
+      ],
+      "manifest": {
+        "uid": "d46dba4c-f8d2-4484-8321-1beaed72800a",
+        "id": "tool_facts",
+        "type": "mod",
+        "name": "Tool Facts",
+        "localizedNames": {
+          "en-US": "Tool Facts",
+          "es-ES": "Datos de Herramientas",
+          "pt-BR": "Dados de Ferramentas",
+          "en": "Tool Facts",
+          "es": "Datos de Herramientas",
+          "pt": "Dados de Ferramentas"
+        },
+        "localizedSummaries": {
+          "es-ES": "Muestra en picos, cañas y algunos accesorios el bloque máximo que pican, los golpes por segundo reales y el tiempo medio de pesca según tu cebo, el estanque, el clima y la luna.",
+          "en-US": "Shows on pickaxes, fishing rods and some accessories the highest block they mine, the real hits per second and the average fishing time by your bait, the pond, the weather and the moon.",
+          "pt-BR": "Mostra nas picaretas, varas e alguns acessórios o bloco mais duro que minera, os golpes por segundo reais e o tempo médio de pesca conforme a isca, o lago, o clima e a lua.",
+          "es": "Muestra en picos, cañas y algunos accesorios el bloque máximo que pican, los golpes por segundo reales y el tiempo medio de pesca según tu cebo, el estanque, el clima y la luna.",
+          "en": "Shows on pickaxes, fishing rods and some accessories the highest block they mine, the real hits per second and the average fishing time by your bait, the pond, the weather and the moon.",
+          "pt": "Mostra nas picaretas, varas e alguns acessórios o bloco mais duro que minera, os golpes por segundo reais e o tempo médio de pesca conforme a isca, o lago, o clima e a lua."
+        },
+        "version": "0.5.1",
+        "authors": [
+          {
+            "name": "JonhLC",
+            "role": "Owner, idea y pruebas",
+            "color": "#E8C170"
+          }
+        ],
+        "category": "QoL",
+        "summary": "Muestra en picos, cañas, armas y cebos el bloque máximo, los golpes por segundo reales, el tiempo medio de pesca y el gasto del cebo.",
+        "license": "MIT",
+        "featured": false,
+        "updated": "2026-12-19",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": [],
+        "links": [],
+        "pages": []
+      },
+      "publishedAt": "2026-12-25T11:51:50Z"
+    },
+    {
       "uid": "5f0b0d15-6ee8-4e03-aafb-825d9ba5ca19",
       "version": "2.0.2",
       "download": {

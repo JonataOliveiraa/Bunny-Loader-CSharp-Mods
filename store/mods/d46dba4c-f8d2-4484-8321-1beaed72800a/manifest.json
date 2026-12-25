@@ -1,0 +1,43 @@
+{
+  "uid": "d46dba4c-f8d2-4484-8321-1beaed72800a",
+  "id": "tool_facts",
+  "type": "mod",
+  "name": "Tool Facts",
+  "localizedNames": {
+    "en-US": "Tool Facts",
+    "es-ES": "Datos de Herramientas",
+    "pt-BR": "Dados de Ferramentas",
+    "en": "Tool Facts",
+    "es": "Datos de Herramientas",
+    "pt": "Dados de Ferramentas"
+  },
+  "localizedSummaries": {
+    "es-ES": "Muestra en picos, cañas y algunos accesorios el bloque máximo que pican, los golpes por segundo reales y el tiempo medio de pesca según tu cebo, el estanque, el clima y la luna.",
+    "en-US": "Shows on pickaxes, fishing rods and some accessories the highest block they mine, the real hits per second and the average fishing time by your bait, the pond, the weather and the moon.",
+    "pt-BR": "Mostra nas picaretas, varas e alguns acessórios o bloco mais duro que minera, os golpes por segundo reais e o tempo médio de pesca conforme a isca, o lago, o clima e a lua.",
+    "es": "Muestra en picos, cañas y algunos accesorios el bloque máximo que pican, los golpes por segundo reales y el tiempo medio de pesca según tu cebo, el estanque, el clima y la luna.",
+    "en": "Shows on pickaxes, fishing rods and some accessories the highest block they mine, the real hits per second and the average fishing time by your bait, the pond, the weather and the moon.",
+    "pt": "Mostra nas picaretas, varas e alguns acessórios o bloco mais duro que minera, os golpes por segundo reais e o tempo médio de pesca conforme a isca, o lago, o clima e a lua."
+  },
+  "version": "0.5.1",
+  "authors": [
+    {
+      "name": "JonhLC",
+      "role": "Owner, idea y pruebas",
+      "color": "#E8C170"
+    }
+  ],
+  "category": "QoL",
+  "summary": "Muestra en picos, cañas, armas y cebos el bloque máximo, los golpes por segundo reales, el tiempo medio de pesca y el gasto del cebo.",
+  "license": "MIT",
+  "featured": false,
+  "updated": "2026-12-19",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": [],
+  "links": [],
+  "pages": []
+}
