@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.7 - 2026-12-24
+
+- Photography posters now show their photo: in the inventory, hotbar and album icons, on the dropped item, and on the poster placed on the wall
+- Photography poster name fixed: it no longer shows the raw localization key; each poster now shows "Poster: <NPC>" in your language (the same format was fixed in a few buff and projectile names, and three Seth projectile names that were missing were added)
+- Big warning at the top of the mod description: bugs and anything else must be reported on the Bunny Loader Discord server, to Mantovani
+
 ## 1.3.6 - 2026-12-13
 
 - New 'Vampire's Rage' touch button: it appears while the Scarlet Staff's vampire is summoned and unleashes her rage (the old Shift + double-tap down combo still works)

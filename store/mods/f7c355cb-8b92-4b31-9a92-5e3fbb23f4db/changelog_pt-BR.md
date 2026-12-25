@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.7 - 2026-12-24
+
+- Pôsteres de fotografia agora mostram a foto: no ícone do inventário, da hotbar e do álbum, no item no chão e no pôster colocado na parede
+- Nome do pôster de fotografia corrigido: não mostra mais a chave crua de localização; cada pôster agora mostra "Pôster: <NPC>" no seu idioma (o mesmo formato foi corrigido em alguns nomes de buffs e projéteis, e três nomes de projéteis do Seth que faltavam foram adicionados)
+- Aviso gigante no topo da descrição do mod: bugs e qualquer outra coisa devem ser reportados no servidor do Bunny Loader no Discord, para o Mantovani
+
 ## 1.3.6 - 2026-12-13
 
 - Novo botão touch 'Fúria da Vampira': aparece com a vampira do Cajado Escarlate invocada e libera a fúria dela (o combo antigo de Shift + toque duplo para baixo continua funcionando)

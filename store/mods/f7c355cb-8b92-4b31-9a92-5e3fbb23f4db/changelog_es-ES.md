@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 1.3.7 - 2026-12-24
+
+- Los pósteres de fotografía ahora muestran su foto: en el icono del inventario, la barra rápida y el álbum, en el objeto en el suelo y en el póster colocado en la pared
+- Nombre del póster de fotografía corregido: ya no muestra la clave cruda de localización; cada póster ahora muestra "Póster: <NPC>" en tu idioma (el mismo formato se corrigió en algunos nombres de buffs y proyectiles, y se añadieron tres nombres de proyectiles de Seth que faltaban)
+- Aviso gigante en la parte superior de la descripción del mod: los bugs y cualquier otra cosa deben reportarse en el servidor de Bunny Loader en Discord, a Mantovani
+
 ## 1.3.6 - 2026-12-13
 
 - Nuevo botón táctil 'Furia del Vampiro': aparece con el vampiro del Báculo Escarlata invocado y desata su furia (el combo antiguo de Mayús + doble toque abajo sigue funcionando)
