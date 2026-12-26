@@ -194,3 +194,11 @@
 - RipperDoc: dùng AnimationType = Guide (spritesheet 25 khung chuẩn town NPC) nên đi/nhảy/đứng do game tự chọn; chỉ giao tranh mới ghi đè khung lao/bắn.
 - Lướt: khóa hướng + quãng đường khi bắt đầu, trúng hoặc hết quãng thì dừng hẳn 0,2 giây rồi mới lướt tiếp (không bám quái).
 - Giới hạn tầm: bỏ giao tranh khi xa người chơi quá 60 block, đưa NPC lại gần người chơi nếu lạc xa hơn 70 block.
+
+## 1.8.6
+
+- RipperDoc không còn đi theo / dịch chuyển tới người chơi; chỉ đánh địch trong 45 block quanh chỗ đứng.
+- Khung Scan và mũi tên ngắm vẽ trong lớp thế giới để đúng vị trí mục tiêu.
+- Quickhack: dùng xong mờ đi rồi hồi chiêu (Shortcircuit 3 giây, Suicide 8 giây).
+- Mũi tên xanh chỉ hiện khi đã khóa mục tiêu, bung ra nhanh.
+- Nút Scan dùng sprite mới, ở cạnh phải màn hình.
