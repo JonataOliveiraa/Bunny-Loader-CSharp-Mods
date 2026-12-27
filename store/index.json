@@ -43,39 +43,49 @@
     },
     {
       "uid": "7d2e5b90-3a14-4c8f-9e61-b5a0c4d7f213",
-      "version": "1.2.0",
+      "version": "1.3.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-aimbotmod-v1.2.0/aimbotmod.bl",
-        "sha256": "11a32518a3837283ecb957bed7a1885b28ba5c20b12a9ccbce77214677457ee7",
-        "size": 83729
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-aimbotmod-v1.3.1/aimbotmod.bl",
+        "sha256": "e82f18fd2e5d3dc70122c0b2682e1d6b666fc60164ff0b0404dec7e234a523b7",
+        "size": 102917
       },
       "files": [
         "manifest.json",
         "icon.png",
         "description.md",
+        "changelog.md",
         "license.md",
-        "authors/rayan.png"
+        "description_pt-BR.md",
+        "authors/Sweft.png",
+        "authors/mantovani.png"
       ],
       "manifest": {
         "uid": "7d2e5b90-3a14-4c8f-9e61-b5a0c4d7f213",
         "id": "aimbotmod",
         "name": "Aimbot",
         "type": "mod",
-        "version": "1.2.0",
+        "version": "1.3.1",
         "authors": [
           {
-            "name": "Rayan",
+            "name": "SWEFT",
             "role": "Creator & Developer",
-            "avatar": "rayan.png",
+            "avatar": "Sweft.png",
             "color": "#46ff78",
             "link": "https://youtube.com/@moon_r19"
+          },
+          {
+            "name": "Mantovani",
+            "role": "Publisher & 1.3.1 fixes",
+            "avatar": "mantovani.png",
+            "color": "#AF66DE",
+            "link": "https://github.com/MantovaniDevTrue"
           }
         ],
         "category": "Content",
-        "summary": "A touch-button toggle that redirects eligible friendly projectiles toward valid enemies, with configurable range, priority, line-of-sight, prediction, and soft homing.",
+        "summary": "A touch-button toggle that redirects eligible friendly projectiles toward valid enemies, with configurable range, priority, class filter, target indicator, line-of-sight, prediction, and soft homing. English and Brazilian Portuguese.",
         "description": "Aimbot for Terraria Mobile using Bunny Loader 3. Tap the in-game touch button to toggle aiming ON or OFF, and customize options in Mod Configuration.",
         "license": "All Rights Reserved",
-        "updated": "2026-12-09",
+        "updated": "2026-12-27",
         "blVersion": 3,
         "gameVersion": [
           301720,

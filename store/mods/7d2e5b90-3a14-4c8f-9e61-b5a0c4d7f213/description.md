@@ -1,11 +1,11 @@
 Never miss a shot in the heat of battle. **Aimbot** brings smart, customizable projectile targeting to **Terraria Mobile**, letting you toggle auto-aim on or off with a single tap and tailor every rule to your playstyle.
 
 > [!IMPORTANT]
-> **Aimbot v1.2.0** — Built in C# for Bunny Loader 3 and tuned for mobile play.
-> Includes full **Mod Configuration** support with adjustable range, target priority, line-of-sight checks, movement prediction, and optional soft homing. Open **Pause > Mod Configuration** to customize it anytime.
+> **Aimbot v1.3.1** — Built in C# for Bunny Loader 3 and tuned for mobile play.
+> Includes full **Mod Configuration** support with adjustable range, target priority, weapon class filter, target indicator with glow control, line-of-sight checks, movement prediction, and optional soft homing. Open **Pause > Mod Configuration** to customize it anytime.
 
 > [!TIP]
-> Add **AimbotToggle** to your **Custom** touch layout so you can switch aiming ON or OFF instantly during boss fights or farming.
+> Add **AimbotToggle** to your **Custom** touch layout so you can switch aiming ON or OFF instantly during boss fights or farming. Aimbot always starts **OFF** whenever you enter a world.
 
 ## Controls
 
@@ -24,11 +24,15 @@ Never miss a shot in the heat of battle. **Aimbot** brings smart, customizable p
 All options can be adjusted live from **Pause > Mod Configuration**:
 
 - **Target Range** — Adjust lock-on distance from `300` to `2500` pixels (default: `1100`).
-- **Line of Sight** — Ignores enemies behind solid blocks for non-piercing projectiles so shots aren't wasted on walls.
-- **Lead Target** — Predicts enemy velocity to intercept fast-moving targets and bosses.
+- **Weapon Class Filter** — Apply Aimbot to **All** weapons, or restrict it to **Ranged Only**, **Magic Only**, or **Melee Only**.
+- **Line of Sight** — Ignores enemies behind solid blocks, for projectiles that collide with tiles, so shots aren't wasted on walls. Projectiles that pass through tiles ignore this check.
+- **Lead Target** — Improved predictive aiming for fast-moving bosses (kept **OFF** by default for balanced gameplay).
 - **Ignore Critters** — Skips harmless critters such as bunnies and birds.
-- **Soft Homing** — Smoothly curves projectiles toward the target over time instead of a single instant redirect, with adjustable **Turn Speed**.
+- **Ignore Target Dummy** — Avoids locking onto training Target Dummies.
+- **Soft Homing** — Smoothly curves projectiles toward the target over time instead of a single instant redirect, with adjustable **Turn Speed** (`5` to `40`).
+- **Target Indicator & Glow** — Shows three orbiting green arrows around the currently locked enemy, with an **Indicator Glow** slider (`0` to `100`).
 - **Floating Toggle Text** — Displays **ON / OFF** text above your character instead of flooding chat.
+- **Toggle Sound** — Plays a subtle click sound when switching Aimbot ON or OFF.
 
 ## Setup Guide
 
@@ -44,4 +48,4 @@ Minions, sentries, and special projectiles (yoyos, boomerangs, and held weapons)
 
 ## Credits
 
-**Aimbot** is created by **Rayan** for Bunny Loader (Terraria Mobile).
+**Aimbot** was created by **SWEFT** (credited as **Rayan** in the license) for Bunny Loader (Terraria Mobile). The 1.3.1 update — fixes and Brazilian Portuguese translation — is by **Mantovani**, who publishes it with the author's permission.
