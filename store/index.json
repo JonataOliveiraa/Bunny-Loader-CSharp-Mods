@@ -5321,11 +5321,11 @@
     },
     {
       "uid": "f7c355cb-8b92-4b31-9a92-5e3fbb23f4db",
-      "version": "1.3.8",
+      "version": "1.3.9",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-Split-v1.3.8/Split.bl",
-        "sha256": "0ee74afb0957174575a70c4f733b6b8c0dc5884deaa0a25b62f40b56742a4532",
-        "size": 56206472
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-Split-v1.3.9/Split.bl",
+        "sha256": "2e8ffbe1d8a11b713e58abf748acff67ff52a1d5b5fbd8bcbdc6896cc0360c7c",
+        "size": 56149392
       },
       "files": [
         "manifest.json",
@@ -5377,10 +5377,10 @@
         "uid": "f7c355cb-8b92-4b31-9a92-5e3fbb23f4db",
         "id": "Split",
         "name": "Split",
-        "version": "1.3.8",
+        "version": "1.3.9",
         "category": "Jogabilidade",
         "summary": "Split C# para o Bunny Loader",
-        "updated": "2026-12-25",
+        "updated": "2026-12-27",
         "blVersion": 3,
         "gameVersion": [
           301720,

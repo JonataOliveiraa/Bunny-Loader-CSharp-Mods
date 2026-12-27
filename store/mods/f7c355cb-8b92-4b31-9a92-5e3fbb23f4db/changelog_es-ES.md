@@ -1,9 +1,17 @@
 # Registro de cambios
 
-## 1.3.8 - 2026-12-25
+## 1.3.9 - 2026-12-27
 
-- Corregido el intercambio de Genoshi que daba el objeto equivocado (por ejemplo una Llave sombría convertida en madera): la recompensa ahora se crea al momento en vez de leerse de una muestra obsoleta
+- Corregido el intercambio de Genoshi que daba el objeto equivocado (por ejemplo una Llave sombría convertida en madera)
 - Corregidas las espadas de Menace clavadas en el suelo invisibles: ahora se dibujan en la capa normal de proyectiles
+- Optimización de rendimiento sin cambiar el comportamiento: eliminados escaneos que corrían cada tick sin que pasara nada (parado en la ciudad, el mod hacía miles de consultas inútiles al juego por tick)
+- Peleas de jefe más ligeras: los proyectiles de jefe ya no escanean los 255 espacios de jugador cada tick, y la búsqueda de objetivo prueba la distancia antes de las comprobaciones caras
+- Minions, centinelas y mascotas buscan objetivo nuevo cada pocos ticks en vez de cada tick (la adquisición puede tardar hasta ~0,1s); el polvo y las partículas fuera de pantalla ya no se procesan
+- Los encuentros cinematográficos y las comprobaciones de mundo corren en intervalos en vez de cada tick (pueden tardar hasta 0,5s)
+- Interfaz más ligera por frame y cachés de tipos/texturas en los caminos calientes
+- Color del rayo Dragon de Seth corregido: el haz estaba lavado a blanco con franjas arcoíris y con más del doble del ancho de PC; ahora se dibuja con la textura de llamas del propio rayo teñida por el color de llama de Seth, en la escala original de PC. La misma corrección cubre el pilar Lunarflare, el rastro del Hummer y la transformación Skull
+- Colores de rastro corregidos en la polilla del Gravekeeper, Void Bolt, Paraffin Flaming Bolt, Constellation Bolt y Baseball: ahora dibujan con su propia textura en vez del rastro dibujado antes. La cadena del Vinemonger y la llama de la mascota Master Paraffin ahora usan su recorte de frame en vez de comprimir la hoja de frames entera
+- El sprite de la espada pesada ya no desaparece al golpear un enemigo, maniquí o jefe: la hoja ahora permanece visible durante la congelación de impacto, como en PC
 
 ## 1.3.7 - 2026-12-24
 

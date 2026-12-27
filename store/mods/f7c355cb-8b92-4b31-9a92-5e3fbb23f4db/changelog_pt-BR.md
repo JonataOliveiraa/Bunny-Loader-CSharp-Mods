@@ -1,9 +1,17 @@
 # Changelog
 
-## 1.3.8 - 2026-12-25
+## 1.3.9 - 2026-12-27
 
-- Corrigida a troca do Genoshi dando o item errado (por exemplo Chave Sombria virando madeira): a recompensa agora é criada na hora em vez de lida de um sample obsoleto
+- Corrigida a troca do Genoshi dando o item errado (por exemplo Chave Sombria virando madeira)
 - Corrigidas as espadas da Menace presas no chão invisíveis: agora desenham na camada normal de projéteis
+- Otimização de desempenho sem mudar comportamento: removidos scans que rodavam todo tick sem nada acontecendo (parado na cidade, o mod fazia milhares de consultas ao jogo por tick à toa)
+- Lutas de chefe mais leves: projéteis de chefe não varrem mais os 255 slots de jogador todo tick, e a busca de alvo testa distância antes das checagens caras
+- Minions, sentries e pets procuram alvo novo a cada poucos ticks em vez de todo tick (aquisição pode atrasar até ~0,1s); poeira e partículas fora da tela não são mais processadas
+- Encontros cinematográficos e checagens de mundo rodam em intervalos em vez de todo tick (podem atrasar até 0,5s)
+- Interface mais leve por frame e caches de tipos/texturas nos caminhos quentes
+- Cor do raio do Dragon do Seth corrigida: o feixe estava lavado pra branco com franjas arco-íris e mais que o dobro da largura do PC; agora desenha com a textura de chamas do próprio raio tingida pela cor de chama do Seth, na escala original do PC. O mesmo conserto cobre o pilar Lunarflare, a trilha do Hummer e a transformação Skull
+- Cores de trilha corrigidas na mariposa do Gravekeeper, Void Bolt, Paraffin Flaming Bolt, Constellation Bolt e Baseball: agora desenham com a própria textura em vez da trilha desenhada antes. A corrente do Vinemonger e a chama do pet Master Paraffin agora usam o recorte de frame em vez de espremer a folha de frames inteira
+- Sprite da espada pesada não some mais ao acertar inimigo, boneco ou chefe: a lâmina agora fica visível durante o congelamento de impacto, como no PC
 
 ## 1.3.7 - 2026-12-24
 

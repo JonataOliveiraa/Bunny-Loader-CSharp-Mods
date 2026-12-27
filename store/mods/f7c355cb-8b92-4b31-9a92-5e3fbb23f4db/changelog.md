@@ -1,9 +1,17 @@
 # Changelog
 
-## 1.3.8 - 2026-12-25
+## 1.3.9 - 2026-12-27
 
-- Fixed Genoshi's Exchange giving the wrong item (for example a Shadow Key turning into wood): the reward is now created fresh instead of read from a stale sample
+- Fixed Genoshi's Exchange giving the wrong item (for example a Shadow Key turning into wood)
 - Fixed Menace's swords stuck in the ground being invisible: they now draw in the normal projectile layer
+- Performance optimization with no behavior change: removed scans that ran every tick with nothing happening (standing in town, the mod made thousands of pointless game queries per tick)
+- Lighter boss fights: boss projectiles no longer scan all 255 player slots every tick, and target search tests distance before the expensive checks
+- Minions, sentries and pets look for a new target every few ticks instead of every tick (acquisition may lag up to ~0.1s); dust and particles off screen are no longer processed
+- Cinematic encounters and world checks run on intervals instead of every tick (may lag up to 0.5s)
+- Lighter interface per frame and type/texture caches on hot paths
+- Seth's Dragon ray color fixed: the beam was washed out to white with rainbow fringes and more than double the PC width; it now draws with the ray's own flame texture tinted by Seth's flame color, at the original PC scale. The same fix covers the Lunarflare pillar, the Hummer trail and the Skull transformation
+- Trail colors fixed on the Gravekeeper moth, Void Bolt, Paraffin Flaming Bolt, Constellation Bolt and Baseball: they now draw with their own texture instead of whatever trail was drawn before them. The Vinemonger chain and the Master Paraffin pet flame now use their frame crop instead of squeezing the whole frame sheet
+- Heavy sword sprite no longer disappears when hitting an enemy, dummy or boss: the blade now stays visible through the impact freeze, like on PC
 
 ## 1.3.7 - 2026-12-24
 
