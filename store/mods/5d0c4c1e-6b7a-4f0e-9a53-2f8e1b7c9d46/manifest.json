@@ -1,0 +1,24 @@
+{
+  "uid": "5d0c4c1e-6b7a-4f0e-9a53-2f8e1b7c9d46",
+  "id": "MutantStations",
+  "name": "Mutant Stations",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Zayah",
+      "role": "Developer",
+      "color": "#800FFF"
+    },
+    {
+      "name": "Fargo Team",
+      "role": "Original stations and sprites (Fargo's Mutant Mod)",
+      "color": "#FF8C3C",
+      "link": "https://github.com/Fargowilta/Fargowiltas"
+    }
+  ],
+  "type": "mod",
+  "category": "Content",
+  "license": "MIT",
+  "blVersion": 3,
+  "description": "The Multitask Center and the Elemental Assembler from Fargo's Mutant Mod."
+}
