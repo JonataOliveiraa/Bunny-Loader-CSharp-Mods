@@ -2,6 +2,18 @@
 
 Format: versions from newest to oldest. Dates use the YYYY-MM-DD format.
 
+0.15.5 — 2026-12-27
+
+- Descriptions, guide, FAQ and item tooltips corrected to the real numbers: sword +23% per completed adaptation (up to +150%), light cuts from 6 adaptations (up to 8), 500 HP healed on completion, Evolution up to +275% damage and +155 defense.
+- Touch buttons named as they work on the phone in every language; no keyboard keys in player text.
+- Lighter and smoother: two duplicated sound files removed (same sound, kept once), wave target search staggered between waves, wave trail drawing limited to its real trail, dead dedicated-server guards removed.
+- Published by Mantovani with the author's permission; Umgallego remains the author.
+
+0.15.4 — 2026-12-27
+
+- Optimization: the wave no longer scans every NPC each tick; it searches every 6 ticks and just revalidates its stored target in between. Fewer trail particles per wave, and the sword reads the player data once per damage calculation.
+
+
 0.15.3 — 2026-12-24
 
 - New sprites for the Sword of Extermination and its wave.

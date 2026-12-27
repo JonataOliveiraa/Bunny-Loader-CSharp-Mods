@@ -3,8 +3,8 @@
   "id": "Mahoraga",
   "type": "mod",
   "name": "Mahoraga: Adaptation System",
-  "version": "0.15.3",
-  "updated": "2026-12-24",
+  "version": "0.15.5",
+  "updated": "2026-12-27",
   "blVersion": 3,
   "gameVersion": [
     301720,
@@ -17,6 +17,10 @@
       "role": "Autor",
       "color": "#E8C170",
       "avatar": "Umgallego.png"
+    },
+    {
+      "name": "Mantovani",
+      "role": "Publicador"
     }
   ],
   "summary": "Aprende com o que te fere e transforma o dano em resistência. Ganha Energia Amaldiçoada, com reforço corporal e energia reversa. Inclui a Roda da Adaptação e a Espada do Extermínio.",

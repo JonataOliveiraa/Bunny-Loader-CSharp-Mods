@@ -26,7 +26,7 @@ Você ganha pontos ao:
 - Derrotar um chefe: +8
 - Repetir a mesma fonte várias vezes em até 10 segundos: bônus de até +2 por evento
 
-Debuffs e eventos ambientais rendem pontos enquanto você está sob o efeito. Enquanto aprende, o dano daquela fonte vai diminuindo (até 50% para inimigos e projéteis). Ao completar, você fica imune àquela fonte e recupera 520 de vida.
+Debuffs e eventos ambientais rendem pontos enquanto você está sob o efeito. Enquanto aprende, o dano daquela fonte vai diminuindo (até 50% para inimigos e projéteis). Ao completar, você fica imune àquela fonte e recupera 500 de vida.
 
 Os pontos necessários dependem da dificuldade (padrão: 125%). Exemplo: uma família de inimigos pede 20 pontos, ou seja, cerca de 10 abates.
 
@@ -40,20 +40,20 @@ Chefes são sempre individuais. Inimigos de outros mods também podem entrar em 
 - Enche quando você toma dano (60% do dano recebido, até 40 por golpe), regenera aos poucos e devolve um pouco a cada golpe que você acerta.
 - Máximo base 100, +15 por adaptação completa, até 500 (ajustável nas configurações).
 - Serve para duas habilidades:
-  - **Reforço Corporal (Z)**: aumenta dano e defesa enquanto estiver ativo.
-  - **Energia Reversa (X)**: cura contínua que gasta energia, deixa você 15% mais lento e rouba vida dos seus golpes.
+  - **Reforço Corporal (botão de toque)**: aumenta dano e defesa enquanto estiver ativo.
+  - **Energia Reversa (botão de toque)**: cura contínua que gasta energia, deixa você 15% mais lento e rouba vida dos seus golpes.
 - As adaptações completas deixam tudo mais barato, mais rápido e mais forte (veja *Maestria da energia* no Guia). Com 8 adaptações o Reforço mantém parte da regeneração; com 10 a Reversa remove debuffs.
 
 ## 9. Como uso a Energia Reversa?
-Aperte X (ou o botão **Reversa** do painel) para ligar. Ela cura sozinha e gasta energia até a vida encher, a energia acabar ou você apertar de novo. Não liga com a vida cheia. Depois de desligar, há uma recarga de 1,5 segundo.
+Toque no botão **Reversa** (painel da HUD ou botão de toque) para ligar. Ela cura sozinha e gasta energia até a vida encher, a energia acabar ou você tocar de novo. Não liga com a vida cheia. Depois de desligar, há uma recarga de 1,5 segundo.
 
 ## 9. Qual o dano máximo da Espada do Extermínio?
 - Base: 21.
-- Crescimento próprio da espada: +20% por adaptação completa, até ×5 (105 de dano, com 20 adaptações).
-- Com a Evolução no máximo (+262%, com 27 adaptações): cerca de 380.
-- Com o Reforço Corporal no máximo (+50%): cerca de 570.
+- Crescimento próprio da espada: +23% por adaptação completa, até +150% (×2,5, cerca de 53 de dano, teto com 7 adaptações).
+- Com a Evolução no máximo (+275%, teto com 34 adaptações): cerca de 197.
+- Com o Reforço Corporal junto, o teto somado de Evolução + Reforço é ×4,5: cerca de 236.
 
-Valores aproximados, sem contar buffs, acessórios e críticos. A partir de 4 adaptações completas a espada também solta cortes de luz.
+Valores aproximados, sem contar buffs, acessórios e críticos. A partir de 6 adaptações completas a espada também solta cortes de luz.
 
 ## O que é o domínio de combate?
 Um medidor de experiência (níveis 0 a 10) independente das adaptações. Ele cresce com ameaças diferentes, lutas longas e adaptações concluídas em combate, e dá bônus pequenos de defesa, ataque, energia e dano da Espada. Levar dano repetido de uma fonte inofensiva não faz ele subir. Veja o Guia.
@@ -64,7 +64,7 @@ Um medidor de experiência (níveis 0 a 10) independente das adaptações. Ele c
 - `/mahoraga reforco`: liga ou desliga o Reforço Corporal.
 - `/mahoraga reversa`: liga ou desliga a Energia Reversa.
 
-Os dois últimos servem para quem joga no celular, onde as teclas Z e X podem não existir.
+Os dois últimos são uma alternativa aos botões de toque.
 
 ## 11. O progresso salva?
 Sim. O progresso fica no personagem e não some se você tirar a Roda. Nas configurações de Jogabilidade dá para desligar o salvamento (**Salvar adaptações**) ou apagar tudo ao morrer (**Reiniciar ao morrer**).

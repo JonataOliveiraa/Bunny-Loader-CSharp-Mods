@@ -2,6 +2,17 @@
 
 Formato: versões do mais recente para o mais antigo. Datas no formato AAAA-MM-DD.
 
+## 0.15.5 — 2026-12-27
+
+- Descrições, guia, FAQ e dicas dos itens corrigidos para os números reais: espada +23% por adaptação completa (até +150%), cortes de luz a partir de 6 adaptações (até 8), 500 de vida curados ao completar, Evolução até +275% de dano e +155 de defesa.
+- Botões de toque nomeados como funcionam no celular em todos os idiomas; nenhuma tecla de teclado no texto do jogador.
+- Mais leve e suave: dois arquivos de som duplicados removidos (o mesmo som, mantido uma vez), busca de alvo das ondas escalonada entre elas, desenho do rastro limitado ao rastro real, guardas mortos de servidor dedicado removidos.
+- Publicado por Mantovani com permissão do autor; Umgallego continua sendo o autor.
+
+## 0.15.4 — 2026-12-27
+
+- Otimização: a onda não percorre mais todos os NPCs a cada tick; ela procura a cada 6 ticks e só revalida o alvo guardado entre as buscas. Menos partículas de rastro por onda, e a espada lê os dados do jogador uma vez por cálculo de dano!
+
 ## 0.15.3 — 2026-12-24
 
 - Novos sprites da Espada do Extermínio e da onda.

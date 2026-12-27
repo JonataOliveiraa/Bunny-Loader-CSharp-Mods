@@ -68,13 +68,13 @@ Variações do mesmo inimigo dividem uma adaptação. Todos os slimes (azul, ver
 - Máximo de **100**, +15 para cada adaptação completa, até **500**. Nas configurações dá para ajustar a energia máxima e a velocidade de regeneração.
 - A regeneração acompanha a energia máxima, então os custos continuam leves no fim do jogo.
 
-### Reforço Corporal (tecla Z)
+### Reforço Corporal (botão de toque)
 
 - Liga e desliga. Precisa de pelo menos 10 de energia e desliga sozinho quando ela acaba.
 - Aumenta o **dano em 15%** e a **defesa em 6**, e os bônus crescem com as adaptações (até +50% de dano e +20 de defesa).
 - Gasta cerca de 24 de energia por segundo (menos com a maestria) e **a energia não regenera enquanto ele está ligado**, até você completar 8 adaptações. Use nos momentos decisivos.
 
-### Energia Reversa (tecla X)
+### Energia Reversa (botão de toque)
 
 - **Cura contínua**: liga e desliga. Precisa de pelo menos 15 de energia e não liga com a vida cheia.
 - Enquanto está ligada, cura de **1,5% a 6% da vida máxima por segundo** (cresce com as adaptações), gasta cerca de 18 de energia por segundo e **a energia não regenera**.
@@ -94,7 +94,7 @@ Cada adaptação completa melhora tudo isso:
 
 Marcos: **8 adaptações**, o Reforço mantém 25% da regeneração. **10 adaptações**, a Reversa passa a remover debuffs.
 
-**No celular:** use os botões do painel da HUD, os botões flutuantes Z e X, ou digite `/mahoraga reforco` e `/mahoraga reversa` no chat.
+**No celular:** use os botões do painel da HUD, os botões de toque de Reforço e de Reversa, ou digite `/mahoraga reforco` e `/mahoraga reversa` no chat.
 
 ## Domínio de combate
 
@@ -111,9 +111,9 @@ Um segundo medidor, **independente** do progresso de cada adaptação: mostra a 
 
 ## Espada do Extermínio
 
-- Arma corpo a corpo de **21 de dano base**, que cresce **20% por adaptação completa** (até ×5, com 20 adaptações).
-- Com **4 adaptações completas**, cada golpe também libera **cortes de luz** em meia-lua. Eles crescem ao sair, guinam de leve para o inimigo mais próximo, desaceleram em cima dele acertando até 5 vezes e somem aos poucos. Cada acerto seguinte do mesmo corte causa 12% menos dano (até -48%).
-- A cada adaptação acima da terceira, os cortes ficam maiores (até 2×) e mais rápidos (até 1,8×). A cada 4 adaptações extras, sai um corte a mais (até 4 em leque).
+- Arma corpo a corpo de **21 de dano base**, que cresce **23% por adaptação completa** (até +150%, ×2,5, com 7 adaptações).
+- Com **6 adaptações completas**, cada golpe também libera **cortes de luz** em meia-lua. Eles crescem ao sair, guinam de leve para o inimigo mais próximo, desaceleram em cima dele acertando até 5 vezes e somem aos poucos. Cada acerto seguinte do mesmo corte causa 12% menos dano (até -48%).
+- A cada adaptação acima da sexta, os cortes ficam maiores (até 2×) e mais rápidos (até 1,8×). A cada 6 adaptações extras, sai um corte a mais (até 8 em leque).
 
 **Receita:** Roda da Adaptação + 12 Barras de Hellstone + 6 Barras de Ouro, na Bigorna de Mithril.
 
@@ -121,14 +121,14 @@ Um segundo medidor, **independente** do progresso de cada adaptação: mostra a 
 
 Cada adaptação completa, de qualquer tipo, também deixa você mais forte:
 
-- **Dano**: cresce 5% de forma composta por adaptação, até **+262%** (com 27 adaptações).
-- **Defesa**: cresce junto, até **+137** (com 52 adaptações).
+- **Dano**: cresce 4% de forma composta por adaptação, até **+275%** (teto com 34 adaptações).
+- **Defesa**: cresce junto, até **+155** (teto com 68 adaptações).
 
 Por isso vale a pena completar o máximo possível. A Evolução pode ser desligada ou ajustada nas configurações.
 
 ## Lendo a HUD
 
-A HUD é **um único painel** que você pode arrastar com o mouse ou com o dedo. A posição fica salva no personagem; para restaurar a posição padrão, mude X ou Y nas configurações. O painel tem até três linhas:
+A HUD é **um único painel** que você pode arrastar com o dedo. A posição fica salva no personagem; para restaurar a posição padrão, mude X ou Y nas configurações. O painel tem até três linhas:
 
 - **Adaptação**: o efeito atual, o progresso e a porcentagem.
 - **Inimigo**: o inimigo ou a família atual e o progresso.

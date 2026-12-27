@@ -1,14 +1,14 @@
 O **Mahoraga: Adaptation System** traz a roda do general divino para o Terraria: **quanto mais uma coisa te fere, mais você se adapta a ela** — até aquilo não te machucar mais. Equipe a ![](Content/Items/AdaptationWheel.png) **Roda da Adaptação**, apanhe, aprenda, e veja a roda girar sobre a sua cabeça a cada estágio vencido.
 
 > [!IMPORTANT]
-> **Versão 0.12.0.** A Energia Reversa agora é uma cura contínua (liga e desliga), a maestria da energia cresce com as adaptações, há botões de energia clicáveis, opções de energia no menu e a posição da HUD fica salva no personagem. Também: adaptação a explosões, famílias de inimigos, imunidade total ao completar e a roda girando sobre a cabeça.
+> **Versão 0.15.5.** Descrições, guia, FAQ e dicas corrigidos para bater com o mod: espada +23% por adaptação (até +150%), cortes de luz a partir de 6 adaptações, 500 de vida ao completar. Pacote mais leve, ondas mais suaves e botões de toque nomeados como funcionam no celular.
 
 > [!TIP]
 > Ao entrar no mundo você já recebe a Roda e a Espada. Equipe a roda, deixe um slime te bater algumas vezes e acompanhe o painel: quando a adaptação completar, aquele dano some de vez.
 
 ## A Roda da Adaptação
 
-A roda aprende com **uma fonte de cada vez**: cada categoria de dano, cada família de inimigos, cada projétil, quedas, afogamento e lava. Enquanto aprende, aquela fonte causa **até 50% menos dano**; ao completar, você fica **imune** a ela e recupera **520 de vida**. Derrotar inimigos também ensina, e repetir a mesma fonte várias vezes seguidas acelera o aprendizado. O progresso fica salvo no personagem, mesmo tirando a roda.
+A roda aprende com **uma fonte de cada vez**: cada categoria de dano, cada família de inimigos, cada projétil, quedas, afogamento e lava. Enquanto aprende, aquela fonte causa **até 50% menos dano**; ao completar, você fica **imune** a ela e recupera **500 de vida**. Derrotar inimigos também ensina, e repetir a mesma fonte várias vezes seguidas acelera o aprendizado. O progresso fica salvo no personagem, mesmo tirando a roda.
 
 ## Categorias de adaptação
 
@@ -27,15 +27,15 @@ Além das categorias, a roda aprende com **empurrão**, **explosões**, **quedas
 
 ## Energia Amaldiçoada
 
-Apanhar enche a sua **Energia Amaldiçoada**. Gaste com o ![](Assets/TouchButtons/ReinforcementButton.png) **Reforço Corporal** (tecla Z ou botão de toque), que aumenta dano e defesa enquanto estiver ligado, ou com a ![](Assets/TouchButtons/ReverseButton.png) **Energia Reversa** (tecla X), uma cura contínua que liga e desliga, gasta energia, deixa você mais lento e rouba vida dos seus golpes. A energia também volta um pouco a cada golpe que você acerta e, quanto mais adaptações completas, mais barato, rápido e forte tudo fica. No celular, use os botões do painel da HUD ou os comandos `/mahoraga reforco` e `/mahoraga reversa`.
+Apanhar enche a sua **Energia Amaldiçoada**. Gaste com o ![](Assets/TouchButtons/ReinforcementButton.png) **Reforço Corporal** (botão de toque), que aumenta dano e defesa enquanto estiver ligado, ou com a ![](Assets/TouchButtons/ReverseButton.png) **Energia Reversa** (botão de toque), uma cura contínua que liga e desliga, gasta energia, deixa você mais lento e rouba vida dos seus golpes. A energia também volta um pouco a cada golpe que você acerta e, quanto mais adaptações completas, mais barato, rápido e forte tudo fica. No celular, use os botões do painel da HUD ou os comandos `/mahoraga reforco` e `/mahoraga reversa`.
 
 ## Espada do Extermínio
 
-A ![](Content/Items/ExterminationSword.png) **Espada do Extermínio** começa com 21 de dano e cresce **20% a cada adaptação completa**, até +400%. A partir de 3 adaptações, cada golpe libera **cortes de luz** ![](Content/Projectiles/ExterminationWave.png) que ficam mais numerosos, maiores e rápidos conforme você evolui. Receita: Roda da Adaptação + 12 Barras de Hellstone + 6 Barras de Ouro, na Bigorna de Mithril.
+A ![](Content/Items/ExterminationSword.png) **Espada do Extermínio** começa com 21 de dano e cresce **23% a cada adaptação completa**, até +150%. A partir de 6 adaptações, cada golpe libera **cortes de luz** ![](Content/Projectiles/ExterminationWave.png) que ficam mais numerosos, maiores e rápidos conforme você evolui. Receita: Roda da Adaptação + 12 Barras de Hellstone + 6 Barras de Ouro, na Bigorna de Mithril.
 
 ## Evolução
 
-Cada adaptação completa também fortalece o personagem para sempre: **dano até +262%**, **defesa até +137** e uma **regeneração de vida passiva** pequena que cresce com cada adaptação, de forma gradual. Golpes contra alvos já aprendidos causam dano extra.
+Cada adaptação completa também fortalece o personagem para sempre: **dano até +275%**, **defesa até +155** e uma **regeneração de vida passiva** pequena que cresce com cada adaptação, de forma gradual. Golpes contra alvos já aprendidos causam dano extra.
 
 ## HUD e comandos
 
@@ -47,4 +47,4 @@ Dificuldade do aprendizado, categorias ligadas ou desligadas, bônus ofensivo, p
 
 ## Créditos
 
-Mod de **Umgallego**, inspirado no Mahoraga de Jujutsu Kaisen. Esta versão reúne as novidades do autor com sprites refeitos no padrão do jogo, HUD arrastável e a roda animada sobre a cabeça. Veja `license.md` para as condições de uso.
+Mod de **Umgallego** (autor), publicado por **Mantovani**, inspirado no Mahoraga de Jujutsu Kaisen. Esta versão reúne as novidades do autor com sprites refeitos no padrão do jogo, HUD arrastável e a roda animada sobre a cabeça. Veja `license.md` para as condições de uso.
