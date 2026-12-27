@@ -1,11 +1,27 @@
-# DawnMod: Rising Days（黎明:初升）
+# DawnMod: Rising Days
 
-- **原版作者**：Devil_Slime（Bilibili 同名，原版版本 0.4.4.3）
-- **原版致谢**：感谢旅人归途模组作者 Pan 提供的图像处理；借鉴了 1.3 FKBossHealthBar 的部分 Boss 血条代码
-- **移动端移植与维护**：小x移动端移植与维护
-- **适配环境**：Bunny Loader Beta（Terraria 1.4.5.8.6 / 301720）
+Build a home, take on hunting commissions and turn the materials you find into new ways to fight. DawnMod expands Terraria’s progression from early exploration to battles beyond the Celestial Pillars. This mobile edition is based on Devil_Slime’s DawnMod v0.4.4.3.
 
-## 移植内容
-- 除子世界（SubworldLibrary）外全量保留原版内容：750+ 物品、大量原版武器重制、20 个 Boss、17 个小 Boss、自定义 Boss 血条、委托与饰品系统。
-- 完整保留原版全部 21 份 FXC 着色器字节码，并基于 Bunny Loader Beta 图形接口实现单次 GPU Draw 弯弧条带与法阵渲染。
-- 针对移动端完成热路径性能优化与存档兼容。
+## Starting a world
+
+Create a new world with DDmod enabled to get the full set of generated structures. Look for the Guide’s cottage and its supply chest, visit the Hunter Slime in the snow biome, and explore the Greenstone Laboratory. Bring tools for farming, keep an eye out for merchants and check which enemies your current commission requires. An existing world can use new items and combat systems, but it may lack structures placed during world generation.
+
+## Weapons, equipment and companions
+
+The mod adds over 750 items and reworks a selection of vanilla weapons. Try alternating sword swings, thrown blades, charged ranged weapons, magic staves and summoning lanterns. Some weapons have a secondary attack. Use the mobile secondary action where available. Bring materials to the strengthening bench to improve equipment, experiment with accessory combinations, or take a battle pet with you. The Life Pendant grants extra health and regeneration and calls a crystal that can fire at up to five enemies in a volley.
+
+## Boss progression
+
+The original content includes 20 bosses and 17 minibosses, with encounters that span several stages. Challenge the Life and Mana Guardians, awaken Greenstone Vision, and face the four Celestial Guardians. Several fights involve independently moving segments or destructible parts. Custom health bars, attack telegraphs and weapon trails help you follow the action.
+
+## Mobile settings and optional add-ons
+
+- Use the client settings to adjust particle lighting, screen shake and weapon effects. The performance panel offers trail rendering modes, offscreen resolution, GPU batching and single-player distance checks. Start with the defaults. If a trail looks wrong on your device, try Full FXC Shaders.
+- Enable Boss Checklist separately for progression entries, summon information and defeat tracking. Its book groups some encounters and lists individual stages separately.
+- Enable DDMusicMod separately for the soundtrack and music boxes. Neither add-on is required to load DDmod.
+
+## Compatibility and credits
+
+Designed for Bunny Loader 0.5.15 and Terraria Mobile 1.4.5.8.6 (build 301720). Subworlds are excluded from this port. Back up players and worlds before changing a mod list. For a performance report, include your device, weapon, boss phase and active add-ons.
+
+Original mod by Devil_Slime. Mobile port and maintenance by 小x. Image processing by Pan（旅人归途）. The boss health bars draw on work from the Terraria 1.3 FKBossHealthBar mod. Catalog publishing by Mantovani. All rights reserved.
