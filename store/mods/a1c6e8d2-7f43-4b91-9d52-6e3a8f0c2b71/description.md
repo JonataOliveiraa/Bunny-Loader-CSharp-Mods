@@ -4,7 +4,9 @@
 
 Weapon Level adds individual progression to weapons. Every weapon earns experience by helping defeat hostile NPCs and gains levels that improve its combat attributes.
 
-Progress is tracked separately for each weapon ID in each world. This means the same weapon can have a different level and amount of experience in another world. Your weapons' progress is saved with the world.
+Progress is tracked separately for each weapon ID in each world. This means the same weapon can have a different level and amount of experience in another world. Your weapons' progress is saved with your character.
+
+In multiplayer, every player has their own levels, experience, and gems. Each player who damages an enemy earns experience for the weapon they are holding. Everyone must use the same version of the mod.
 
 Summon and sentry weapons can also progress as support equipment: when a player involved in defeating an NPC has summon or sentry weapons in their inventory, those weapons receive the kill's experience as well. The amount gained appears as cyan combat text.
 

@@ -4,7 +4,9 @@
 
 Weapon Level adiciona progressão individual às armas. Cada arma ganha experiência ao participar da derrota de NPCs hostis e evolui de nível, melhorando seus atributos de combate.
 
-A progressão é registrada separadamente para cada ID de arma em cada mundo. Isso significa que a mesma arma pode ter níveis e quantidades de experiência diferentes em outros mundos. O progresso das armas é salvo junto com o mundo.
+A progressão é registrada separadamente para cada ID de arma em cada mundo. Isso significa que a mesma arma pode ter níveis e quantidades de experiência diferentes em outros mundos. O progresso das armas é salvo junto com o seu personagem.
+
+No multijogador, cada jogador tem seus próprios níveis, experiência e gemas. Cada jogador que causa dano a um inimigo ganha experiência para a arma que está segurando. Todos precisam usar a mesma versão do mod.
 
 Armas de invocação (Summon) e sentinelas (Sentry) também podem evoluir como equipamento de suporte: quando um jogador envolvido na derrota de um NPC possui armas Summon ou Sentry no inventário, elas também recebem a experiência daquela eliminação. A quantidade recebida aparece em um texto flutuante ciano.
 

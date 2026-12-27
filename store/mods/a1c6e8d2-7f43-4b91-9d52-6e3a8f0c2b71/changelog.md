@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.4.0
+
+# New
+• Multiplayer: every player has their own weapon levels, experience and gems
+
+# Changes
+• Progress is now saved with your character, separately for each world
+
+• Old worlds: the first character of the world's owner to enter keeps the old levels
+
+# Fixes
+• Experience and levels not reaching other players when the host was also playing
+
+• Gems lost when another player used the Forge Hammer
+
 ## 1.2.3
 
 # New
