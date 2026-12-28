@@ -24,4 +24,4 @@ O conteúdo original inclui 20 chefes e 17 minichefes, com encontros de várias 
 
 Feito para o Bunny Loader 0.5.15 e o Terraria Mobile 1.4.5.8.6 (build 301720). Submundos estão excluídos deste port. Faça backup de personagens e mundos antes de mudar a lista de mods. Para relatar desempenho, informe seu aparelho, arma, fase do chefe e complementos ativos.
 
-Mod original de Devil_Slime. Port móvel e manutenção de 小x. Processamento de imagens de Pan（旅人归途）. As barras de vida de chefes aproveitam trabalho do mod FKBossHealthBar, do Terraria 1.3. Publicação no catálogo por Mantovani. Todos os direitos reservados.
+Mod original de Devil_Slime. Port móvel e manutenção de 小x. Processamento de imagens de Pan（旅人归途）. As barras de vida de chefes aproveitam trabalho do mod FKBossHealthBar, do Terraria 1.3. Todos os direitos reservados.

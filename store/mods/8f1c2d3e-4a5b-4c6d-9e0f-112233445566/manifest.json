@@ -2,7 +2,7 @@
   "uid": "8f1c2d3e-4a5b-4c6d-9e0f-112233445566",
   "id": "DDmod",
   "name": "DawnMod: Rising Days（黎明:初升）",
-  "version": "1.1.15",
+  "version": "1.1.16",
   "type": "mod",
   "authors": [
     {
@@ -20,11 +20,6 @@
       "name": "Pan（旅人归途）",
       "role": "原版图像处理致谢",
       "color": "#9AE6B4"
-    },
-    {
-      "name": "Mantovani",
-      "role": "Publicação no catálogo / Catalog publishing",
-      "color": "#FFD166"
     }
   ],
   "category": "Conteúdo",

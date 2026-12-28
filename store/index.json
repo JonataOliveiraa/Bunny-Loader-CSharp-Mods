@@ -1437,11 +1437,11 @@
     },
     {
       "uid": "8f1c2d3e-4a5b-4c6d-9e0f-112233445566",
-      "version": "1.1.15",
+      "version": "1.1.16",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-DDmod-v1.1.15/DDmod.bl",
-        "sha256": "f5f1475a013a037a4a4f12c68f30e5b1891c17b674b397c8bead3bebac8f83be",
-        "size": 28873539
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-DDmod-v1.1.16/DDmod.bl",
+        "sha256": "e2239348a2b3c02da9d9b462f7f12abf6a269b6eef475673cbed4aa22982bb5b",
+        "size": 30236336
       },
       "files": [
         "manifest.json",
@@ -1449,7 +1449,6 @@
         "description.md",
         "changelog.md",
         "license.md",
-        "changelog_pt-BR.md",
         "description_pt-BR.md",
         "authors/xiaox.jpg"
       ],
@@ -1457,7 +1456,7 @@
         "uid": "8f1c2d3e-4a5b-4c6d-9e0f-112233445566",
         "id": "DDmod",
         "name": "DawnMod: Rising Days（黎明:初升）",
-        "version": "1.1.15",
+        "version": "1.1.16",
         "type": "mod",
         "authors": [
           {
@@ -1475,11 +1474,6 @@
             "name": "Pan（旅人归途）",
             "role": "原版图像处理致谢",
             "color": "#9AE6B4"
-          },
-          {
-            "name": "Mantovani",
-            "role": "Publicação no catálogo / Catalog publishing",
-            "color": "#FFD166"
           }
         ],
         "category": "Conteúdo",

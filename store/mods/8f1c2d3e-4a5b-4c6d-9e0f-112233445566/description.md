@@ -24,4 +24,4 @@ The original content includes 20 bosses and 17 minibosses, with encounters that 
 
 Designed for Bunny Loader 0.5.15 and Terraria Mobile 1.4.5.8.6 (build 301720). Subworlds are excluded from this port. Back up players and worlds before changing a mod list. For a performance report, include your device, weapon, boss phase and active add-ons.
 
-Original mod by Devil_Slime. Mobile port and maintenance by 小x. Image processing by Pan（旅人归途）. The boss health bars draw on work from the Terraria 1.3 FKBossHealthBar mod. Catalog publishing by Mantovani. All rights reserved.
+Original mod by Devil_Slime. Mobile port and maintenance by 小x. Image processing by Pan（旅人归途）. The boss health bars draw on work from the Terraria 1.3 FKBossHealthBar mod. All rights reserved.
