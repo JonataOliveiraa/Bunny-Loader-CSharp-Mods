@@ -1,0 +1,62 @@
+{
+  "uid": "ab5f8fea-3e10-5e6e-83c8-ff7149b1d755",
+  "id": "Stellamod",
+  "name": "Lunar Veil Legacy",
+  "localizedSummaries": {
+    "ru-RU": "Исследуй небесную столицу, открой второй класс оружия и встреться с Верлией. В бете 695 предметов, 4 босса и 7 мини-боссов до Стены плоти.",
+    "en-US": "Explore the floating capital, change weapon classes and face Verlia. This pre-Hardmode beta includes 695 items, 4 bosses and 7 minibosses."
+  },
+  "version": "1.2.10",
+  "authors": [
+    {
+      "name": "Zenovia",
+      "role": "Автор оригинального мода Lunar Veil",
+      "color": "#C9A0FF",
+      "link": "https://github.com/Zenoviaa/LunarVielmod"
+    },
+    {
+      "name": "Scolon",
+      "role": "Разработчик Lunar Veil",
+      "color": "#C9A0FF",
+      "link": "https://steamcommunity.com/profiles/76561198043904498"
+    },
+    {
+      "name": "Lunziestella",
+      "role": "Разработчик Lunar Veil",
+      "color": "#C9A0FF",
+      "link": "https://steamcommunity.com/profiles/76561199201439007"
+    },
+    {
+      "name": "redswan",
+      "role": "lead dev of port",
+      "color": "#C9A0FF",
+      "avatar": "redswan.png"
+    },
+    {
+      "name": "dust",
+      "role": "co-dev of port",
+      "color": "#C9A0FF",
+      "avatar": "dust.png"
+    }
+  ],
+  "category": "Content",
+  "summary": "Исследуй небесную столицу, открой второй класс оружия и встреться с Верлией. В бете 695 предметов, 4 босса и 7 мини-боссов до Стены плоти.",
+  "license": "MIT",
+  "updated": "2026-12-29",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": [],
+  "links": [
+    {
+      "title": "Lunar Veil (original)",
+      "url": "https://github.com/Zenoviaa/LunarVielmod"
+    },
+    {
+      "title": "Bunny Loader",
+      "url": "https://github.com/JonataOliveiraa/Bunny-Loader"
+    }
+  ]
+}
