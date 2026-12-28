@@ -1,11 +1,3 @@
-## 1.2.4
-
-- Todos os caminhos de arquivo renomeados para ASCII (o catálogo recusava caminhos em chinês, ex.: `Music/Biome/农场.ogg` virou `Music/Biome/Farm.ogg`); referências no código e na localização atualizadas. Os nomes internos das caixas de música também viraram inglês, então caixas da versão anterior no inventário/mundo precisam ser recolocadas.
-- As 24 faixas re-encodadas para ~128 kbps estéreo (formato mantido: ogg continua ogg, mp3 continua mp3), pacote bem menor para baixar e carregar no celular.
-- Código-fonte reorganizado e legível (antes só a DLL), localização em português brasileiro adicionada, nomes em inglês corrigidos. Comportamento igual ao da 1.2.3.
-- All file paths renamed to ASCII (the catalog rejected Chinese paths); the 24 tracks re-encoded to ~128 kbps stereo, format kept; readable source code shipped instead of DLL-only; pt-BR localization added. Same behavior as 1.2.3.
-- 全部文件路径改为 ASCII 名称（目录拒绝中文路径）；24 首音乐重编码为约 128 kbps 立体声，格式不变；附带可读源代码；新增巴西葡萄牙语本地化。行为与 1.2.3 相同。
-
 ## 1.2.3
 
 - Compact edition under 100 MB. Re-encoded 11 high-bitrate tracks directly from 1.2.1 in stereo Vorbis. All 24 tracks and 20 music boxes are included.

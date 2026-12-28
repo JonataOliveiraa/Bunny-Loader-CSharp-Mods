@@ -2,7 +2,7 @@
   "uid": "9a2d3e4f-5b6c-4d7e-8f1a-223344556677",
   "id": "DDMusicMod",
   "name": "DawnMod: Rising Days Music（黎明:初升 音乐包）",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "type": "mod",
   "authors": [
     {
@@ -20,19 +20,14 @@
       "name": "Pan（旅人归途）",
       "role": "原版图像处理致谢",
       "color": "#9AE6B4"
-    },
-    {
-      "name": "Gustavo Mantovani",
-      "role": "Revisão e publicação no catálogo",
-      "color": "#B388FF"
     }
   ],
   "category": "Conteúdo",
-  "summary": "Pacote de músicas oficial do DawnMod: Rising Days (DDmod) para o Bunny Loader: as 24 faixas de ambiente e de chefes (pré-Hardmode e Hardmode) e 20 caixas de música. Autor original: Devil_Slime. Port mobile: 小x. Ative junto com o DDmod.",
+  "summary": "DawnMod: Rising Days（黎明:初升）官方附属音乐包移动端移植版：含全部 24 首环境、肉前与肉后 Boss 原声音乐及 20 个音乐盒。原作者 Devil_Slime，小x移动端移植与维护。",
   "localizedSummaries": {
-    "pt-BR": "Pacote de músicas oficial do DawnMod: Rising Days (DDmod) para o Bunny Loader: as 24 faixas de ambiente e de chefes (pré-Hardmode e Hardmode) e 20 caixas de música. Autor original: Devil_Slime. Port mobile: 小x. Ative junto com o DDmod.",
     "zh-Hans": "DawnMod: Rising Days（黎明:初升）官方附属音乐包移动端移植版：含全部 24 首环境、肉前与肉后 Boss 原声音乐及 20 个音乐盒。原作者 Devil_Slime，小x移动端移植与维护。",
-    "en-US": "Official music addon for DawnMod: Rising Days (DDmod) on Bunny Loader: all 24 biome and boss tracks (pre-Hardmode and Hardmode) and 20 music boxes. Original author: Devil_Slime. Mobile port by 小x. Enable it together with DDmod."
+    "en-US": "Official music addon for DawnMod: Rising Days on Bunny Loader Beta: all 24 biome & Boss tracks and 20 music boxes. Original author: Devil_Slime. Mobile port & maintenance by 小x.",
+    "pt-BR": "Pacote de músicas oficial do DawnMod: Rising Days (DDmod) para o Bunny Loader: as 24 faixas de ambiente e de chefes (pré-Hardmode e Hardmode) e 20 caixas de música. Autor original: Devil_Slime. Port mobile: 小x. Ative junto com o DDmod."
   },
   "updated": "2026-12-27",
   "blVersion": 3,
@@ -40,6 +35,7 @@
     301720,
     301720
   ],
+  "entry": "DDMusicMod.dll",
   "dependencies": [],
   "license": "All rights reserved"
 }
