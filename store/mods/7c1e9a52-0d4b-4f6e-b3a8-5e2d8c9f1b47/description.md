@@ -43,6 +43,15 @@ If the water or the screen looks jittery, open the regular game Settings and tur
 
 The rain and lens-droplet shader passes are based on the creator's LumiWorld v1.41.21 implementation and integrated into BunnyShine.
 
+### Cinematic and camera
+- **Filmic tone mapping:** bright areas roll off softly into white instead of clipping.
+- **Eye adaptation:** the picture over-exposes briefly when you step into light and settles back.
+- **Boss moments:** a darker, more contrasty look during boss fights, with a flash when a boss appears or is gone. Works with modded bosses.
+- **Rain establishing shot:** stand still in the rain and a short TV-style shot plays once, with cinema bars, a hidden interface, a camera glide, rack focus and faint puddle reflections. Any movement ends it.
+- **Light bounce and deeper contact shadows:** coloured light tints nearby dark surfaces, and crevices get darker.
+- **Look presets:** soft, vivid and cinematic, on top of low, normal, high, max and off.
+- **Experimental radiance cascades:** light spreads into dark surfaces and caves and dark walls block it. Off by default, heavy, and the effect is subtle.
+
 ### Player feedback
 - **Health pulse:** a red screen-edge pulse when health is low and a brief flash when the player is hit.
 
@@ -80,3 +89,7 @@ The `/shine max` preset is intended for screenshots and may be demanding on lowe
 - Lights and Shadows: https://steamcommunity.com/sharedfiles/filedetails/?id=2670628346
 - Fancy Lighting: https://steamcommunity.com/sharedfiles/filedetails/?id=2822950837
 - Rain Overhaul: https://steamcommunity.com/sharedfiles/filedetails/?id=2981525206
+
+## Credits
+
+Built with AI assistance (Claude), reviewed and tested by Callytails.
