@@ -17,10 +17,8 @@
  ],
  "blVersion": 3,
  "category": "Conteudo",
- "dependencies": [
-  "InnoVault"
- ],
- "description": "Port nao oficial do Call of Void para celular, com permissao da equipe original. Pre-hardmode completo: 212 itens, chefes Apsychos e Hell Acropolis Machine, cartas, prefixos e livros, sem Calamity. Hardmode em andamento. Original de Serrat Antler, HoCha113 e equipe: github.com/hocha113/CalamityEntropy. Port e suporte: Mantovani. Requer a biblioteca InnoVault instalada junto.",
+ "dependencies": [],
+ "description": "Port nao oficial do Call of Void para celular, com permissao da equipe original. Pre-hardmode e hardmode completos: 448 itens, chefes Apsychos, Hell Acropolis Machine, Luminaris, The Prophet e Sandsea Netherdragon, cartas, prefixos e livros, sem Calamity. Original de Serrat Antler, HoCha113 e equipe: github.com/hocha113/CalamityEntropy. Port e suporte: Mantovani. A biblioteca InnoVault ja vem embutida no pacote.",
  "gameVersion": [
   301720,
   301720
@@ -34,24 +32,24 @@
   }
  ],
  "localizedSummaries": {
-  "de-DE": "Call of Void auf dem Handy: komplettes Pre-Hardmode, 212 Gegenstände. InnoVault erforderlich.",
-  "en-US": "Call of Void on mobile: complete pre-hardmode, 212 items. Requires InnoVault.",
-  "es-ES": "Call of Void en el móvil: pre-hardmode completo, 212 objetos. Requiere InnoVault.",
-  "fr-FR": "Call of Void sur mobile : pré-Hardmode complet, 212 objets. InnoVault requis.",
-  "id-ID": "Call of Void di ponsel: pra-hardmode lengkap, 212 item. Membutuhkan InnoVault.",
-  "it-IT": "Call of Void su mobile: pre-Hardmode completo, 212 oggetti. Richiede InnoVault.",
-  "ja-JP": "スマホ版Call of Void：ハードモード前を完全収録、アイテム212種。InnoVaultが必要です。",
-  "ko-KR": "모바일 Call of Void: 하드모드 이전 완전 수록, 아이템 212종. InnoVault 필요.",
-  "pl-PL": "Call of Void na telefonie: kompletny pre-hardmode, 212 przedmiotów. Wymaga InnoVault.",
-  "pt-BR": "Call of Void no celular: pré-hardmode completo, 212 itens. Requer InnoVault.",
-  "ru-RU": "Call of Void на телефоне: полный пре-хардмод, 212 предметов. Требуется InnoVault.",
-  "th-TH": "Call of Void บนมือถือ: ช่วงก่อนฮาร์ดโหมดครบถ้วน 212 ไอเทม ต้องใช้ InnoVault",
-  "vi-VN": "Call of Void trên điện thoại: tiền Hardmode đầy đủ, 212 vật phẩm. Cần InnoVault.",
-  "zh-Hans": "手机版 Call of Void：完整的前困难模式，212 件物品。需要 InnoVault。",
-  "zh-Hant": "手機版 Call of Void：完整的前困難模式，212 件物品。需要 InnoVault。"
+  "de-DE": "Call of Void auf dem Handy: komplettes Pre-Hardmode und Hardmode, Prophet + Sandsea Netherdragon, 448 Gegenstände.",
+  "en-US": "Call of Void on mobile: complete pre-hardmode and hardmode, The Prophet + Sandsea Netherdragon, 448 items.",
+  "es-ES": "Call of Void en el móvil: pre-hardmode y hardmode completos, The Prophet + Sandsea Netherdragon, 448 objetos.",
+  "fr-FR": "Call of Void sur mobile : pré-Hardmode et Hardmode complets, The Prophet + Sandsea Netherdragon, 448 objets.",
+  "id-ID": "Call of Void di ponsel: pra-hardmode dan hardmode lengkap, The Prophet + Sandsea Netherdragon, 448 item.",
+  "it-IT": "Call of Void su mobile: pre-Hardmode e Hardmode completi, The Prophet + Sandsea Netherdragon, 448 oggetti.",
+  "ja-JP": "スマホ版Call of Void：ハードモード前とハードモード完全収録、預言者＋砂海冥竜、アイテム448種。",
+  "ko-KR": "모바일 Call of Void: 하드모드 이전과 하드모드 완전 수록, 예언자 + 모래 바다 명룡, 아이템 448종.",
+  "pl-PL": "Call of Void na telefonie: kompletny pre-hardmode i hardmode, The Prophet + Sandsea Netherdragon, 448 przedmiotów.",
+  "pt-BR": "Call of Void no celular: pré-hardmode e hardmode completos, The Prophet + Sandsea Netherdragon, 448 itens.",
+  "ru-RU": "Call of Void на телефоне: полный пре-хардмод и хардмод, Пророк + Песчаный морской дракон, 448 предметов.",
+  "th-TH": "Call of Void บนมือถือ: ช่วงก่อนฮาร์ดโหมดและฮาร์ดโหมดครบถ้วน ศาสดาพยากรณ์ + มังกรทะเลทราย 448 ไอเทม",
+  "vi-VN": "Call of Void trên điện thoại: tiền Hardmode và Hardmode đầy đủ, The Prophet + Sandsea Netherdragon, 448 vật phẩm.",
+  "zh-Hans": "手机版 Call of Void：完整的前困难模式与困难模式，预言者 + 沙海冥龙，448 件物品。",
+  "zh-Hant": "手機版 Call of Void：完整的前困難模式與困難模式，預言者 + 沙海冥龍，448 件物品。"
  },
  "name": "Call of Void",
- "summary": "Call of Void no celular: pre-hardmode completo, 212 itens. Requer InnoVault.",
+ "summary": "Call of Void no celular: pre-hardmode e hardmode completos, Prophet + Sandsea Netherdragon, 448 itens.",
  "theme": {
   "accent": "#C86BFF",
   "background": "#12071F",
@@ -62,6 +60,6 @@
   "text": "#EDE3FF"
  },
  "uid": "639cddec-e7a5-45b9-87ac-65be79c0751b",
- "updated": "2026-12-23",
- "version": "0.1.0"
+ "updated": "2026-12-30",
+ "version": "0.2.0"
 }
