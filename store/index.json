@@ -3134,11 +3134,11 @@
     },
     {
       "uid": "ab5f8fea-3e10-5e6e-83c8-ff7149b1d755",
-      "version": "1.2.10",
+      "version": "1.3",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-Stellamod-v1.2.10/Stellamod.bl",
-        "sha256": "aa9f74aa697eef1c60ed4dadcc1a030e50fed182acffee2c6a61d6c3f3613783",
-        "size": 105152088
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-Stellamod-v1.3/Stellamod.bl",
+        "sha256": "f70901cd90208745a14f08989f661270817a336d5a9f1e9c2a673afc3f17cb17",
+        "size": 104872286
       },
       "files": [
         "manifest.json",
@@ -3147,6 +3147,20 @@
         "description.md",
         "changelog.md",
         "license.md",
+        "changelog_en-US.md",
+        "changelog_es-ES.md",
+        "changelog_pt-BR.md",
+        "changelog_ru-RU.md",
+        "changelog_th-TH.md",
+        "changelog_vi-VN.md",
+        "changelog_zh-Hans.md",
+        "description_en-US.md",
+        "description_es-ES.md",
+        "description_pt-BR.md",
+        "description_ru-RU.md",
+        "description_th-TH.md",
+        "description_vi-VN.md",
+        "description_zh-Hans.md",
         "authors/Lunziestella.md",
         "authors/Scolon.md",
         "authors/Zenovia.md",
@@ -3160,10 +3174,15 @@
         "id": "Stellamod",
         "name": "Lunar Veil Legacy",
         "localizedSummaries": {
-          "ru-RU": "Исследуй небесную столицу, открой второй класс оружия и встреться с Верлией. В бете 695 предметов, 4 босса и 7 мини-боссов до Стены плоти.",
-          "en-US": "Explore the floating capital, change weapon classes and face Verlia. This pre-Hardmode beta includes 695 items, 4 bosses and 7 minibosses."
+          "ru-RU": "Исследуй небесную столицу, меняй класс оружия и сразись с Верлией.",
+          "en-US": "Explore a city in the clouds, switch weapon classes and challenge Verlia.",
+          "es-ES": "Explora la capital celeste, cambia la clase de tus armas y desafía a Verlia.",
+          "pt-BR": "Explore a capital nas nuvens, mude a classe das armas e enfrente Verlia.",
+          "zh-Hans": "探索云端王城，切换武器职业，挑战维尔莉娅。",
+          "vi-VN": "Khám phá kinh đô trên mây, đổi hệ vũ khí và thách đấu Verlia.",
+          "th-TH": "สำรวจเมืองลอยฟ้า เปลี่ยนสายอาวุธ แล้วท้าสู้กับเวอร์เลีย"
         },
-        "version": "1.2.10",
+        "version": "1.3",
         "authors": [
           {
             "name": "Zenovia",
@@ -3197,9 +3216,9 @@
           }
         ],
         "category": "Content",
-        "summary": "Исследуй небесную столицу, открой второй класс оружия и встреться с Верлией. В бете 695 предметов, 4 босса и 7 мини-боссов до Стены плоти.",
+        "summary": "Explore a city in the clouds, switch weapon classes and challenge Verlia.",
         "license": "MIT",
-        "updated": "2026-12-29",
+        "updated": "2026-12-31",
         "blVersion": 3,
         "gameVersion": [
           301720,

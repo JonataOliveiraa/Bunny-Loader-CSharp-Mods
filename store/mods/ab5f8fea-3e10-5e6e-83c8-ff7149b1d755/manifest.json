@@ -3,10 +3,15 @@
   "id": "Stellamod",
   "name": "Lunar Veil Legacy",
   "localizedSummaries": {
-    "ru-RU": "Исследуй небесную столицу, открой второй класс оружия и встреться с Верлией. В бете 695 предметов, 4 босса и 7 мини-боссов до Стены плоти.",
-    "en-US": "Explore the floating capital, change weapon classes and face Verlia. This pre-Hardmode beta includes 695 items, 4 bosses and 7 minibosses."
+    "ru-RU": "Исследуй небесную столицу, меняй класс оружия и сразись с Верлией.",
+    "en-US": "Explore a city in the clouds, switch weapon classes and challenge Verlia.",
+    "es-ES": "Explora la capital celeste, cambia la clase de tus armas y desafía a Verlia.",
+    "pt-BR": "Explore a capital nas nuvens, mude a classe das armas e enfrente Verlia.",
+    "zh-Hans": "探索云端王城，切换武器职业，挑战维尔莉娅。",
+    "vi-VN": "Khám phá kinh đô trên mây, đổi hệ vũ khí và thách đấu Verlia.",
+    "th-TH": "สำรวจเมืองลอยฟ้า เปลี่ยนสายอาวุธ แล้วท้าสู้กับเวอร์เลีย"
   },
-  "version": "1.2.10",
+  "version": "1.3",
   "authors": [
     {
       "name": "Zenovia",
@@ -40,9 +45,9 @@
     }
   ],
   "category": "Content",
-  "summary": "Исследуй небесную столицу, открой второй класс оружия и встреться с Верлией. В бете 695 предметов, 4 босса и 7 мини-боссов до Стены плоти.",
+  "summary": "Explore a city in the clouds, switch weapon classes and challenge Verlia.",
   "license": "MIT",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "blVersion": 3,
   "gameVersion": [
     301720,

@@ -1,21 +1,17 @@
-# Добро пожаловать в Lunar Veil!
+# Welcome to Lunar Veil Legacy
 
-Забрось удочку у океана, и однажды на другом конце лески окажется гигантская медуза. Возьми лунный фонарь и спустись ночью к алтарю в глубине собора. На его свет откликнется Верлия.
+Ordin’s manor lies deep in the caves. The towers of Alcadiz float above the clouds. Visit Zui in the witch village and look for Merena in the sky capital.
 
-**Lunar Veil Legacy** — мобильный порт приключенческого мода для Terraria. В этой бета-версии можно исследовать новые земли, выполнять задания жителей и сражаться с боссами ещё до победы над Стеной плоти.
+## One weapon, two classes
 
-## От корней Иллюрии до небесной столицы
+Hold a weapon marked with a second class and talk to the Cell Converter in Delgrim’s workshop. One Sirestias Token unlocks that weapon’s alternate class permanently. Switch back at the machine for free. Scrap Tokens are for spare parts.
 
-Среди ветвей огромного дерева Иллюрии мерцают подвесные фонари. Высоко над землёй парят башни Алькадзии, а в глубине пещер скрывается поместье Ордина. Расспроси его о прошлом Сигфрида, познакомься с ведьмой Зуи и узнай, что ищет Мерена в летающей столице.
+## Before the Wall of Flesh
 
-## Оружие со вторым классом
+The beta includes 695 items, 4 bosses and 7 minibosses. Two rare enemies can turn up while fishing. To challenge Verlia, take the Moonflame Lantern to her shrine in the underground cathedral at night.
 
-Любимое оружие можно взять с собой даже при смене класса. В поселении механиков есть преобразователь, который раскрывает вторую форму оружия с особой меткой. Так винтовка Venatici может стать магическим оружием, а посох Imperfection Staff — оружием призывателя.
+Want to track your progress? Enable Boss Checklist to see summon conditions, drops and victories for this world.
 
-## Что уже есть в бете
+## A few tips
 
-- **695 предметов**, от магических посохов и хлыстов до брошей и редких материалов
-- **4 босса и 7 мини-боссов**, включая двух редких противников, которых можно встретить на рыбалке
-- Новые биомы, поселения, подземелья и задания жителей
-
-Остальной контент Lunar Veil Legacy будем добавлять постепенно в следующих обновлениях.
+Stand close and tap the altar. Tap the dialogue box to read the next page. One arrow powers a crossbow volley. If fights slow down, lower effect quality in the mod settings.
