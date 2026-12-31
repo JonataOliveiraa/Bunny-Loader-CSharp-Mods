@@ -1,11 +1,11 @@
-# Changelog
+## Changelog
 
-## 1.3.0
+## 1.4.0
 # New
-- Separate projectile effect settings for bosses and the player
-- Option to reduce projectile brightness
-- Rain density control and optimized lighting
+- Added visual optimization options (DisableDust, DisableGore, SimpleSky, HideRain, HideStars)
+- Added LightBrightnessPercent slider (-50% to +50%) to adjust projectile and local lighting brightness
+- Included current brightness value in diagnostic logs
 
 # Fixes
-- Fixed player projectiles disappearing or causing extra overhead when the option is disabled
-- Improved particle trimming and compilation stability
+- Fixed HideStars handling for Main.star structs and added safe guard against uninitialized star arrays
+- Preserved user brightness adjustments alongside projectile dimming and FX reduction
