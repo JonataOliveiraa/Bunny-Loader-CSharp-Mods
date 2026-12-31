@@ -1,3 +1,14 @@
+## 2.18.1
+- Settings: removed the "?" tooltips and grouped the options into Look, Talking, Speech bubble and Voice. The four skins now have proper names in the Skin list.
+- New: a sound plays when she appears (settings: Spawn sound and Spawn sound volume).
+- The description now says Kasane Teto is from UTAU.
+- Fix: "Pearto" and "Hairy Fruit" only show when the Pearto pictures are on (Teto textures switched on).
+
+## 2.18.0
+- New skin: Pearto (setting: Skin). Teto as a pear. The pet, the buff and the item all change: the buff is "Pearto" ("pear") and the Birdie Rattle becomes "Hairy Fruit".
+- Pearto shows a green "!" next to her only while she talks or reacts.
+- Sprites for Pearto by Gameplay.
+
 ## 2.17.0
 - One "Skin" setting now holds all three looks: Birdteto (default), Teto and Maid. It replaces "Pet picture" and "Maid skin".
 - Skins change right away when you save the settings. No need to re-enter the world.

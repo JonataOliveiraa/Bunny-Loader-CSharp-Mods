@@ -2,7 +2,7 @@
   "uid": "47386150-fe64-4a9e-8202-6dae667a24f5",
   "id": "KasaneTetoPet",
   "name": "Kasane Teto Pet",
-  "version": "2.17.0",
+  "version": "2.18.1",
   "authors": [
     {
       "name": "Gameplay",
@@ -19,5 +19,5 @@
   "category": "Textura",
   "summary": "The Baby Harpy pet becomes Kasane Teto and the Birdie Rattle becomes a baguette, with the new names and tooltips.",
   "blVersion": 3,
-  "updated": "2026-12-24"
+  "updated": "2026-12-30"
 }

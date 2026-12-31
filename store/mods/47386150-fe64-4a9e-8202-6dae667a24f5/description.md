@@ -1,6 +1,6 @@
 # Kasane Teto Pet
 
-Kasane Teto from Vocaloid.
+Kasane Teto from UTAU.
 
 - **Teto textures.** The Baby Harpy pet becomes Kasane Teto, and the Birdie Rattle becomes a baguette, with a new buff icon.
 - **Teto names and tooltips.** The Birdie Rattle is called "Tetos Baguette" and the pet buff "Kasane Teto".

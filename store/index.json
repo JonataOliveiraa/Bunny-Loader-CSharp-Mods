@@ -2730,11 +2730,11 @@
     },
     {
       "uid": "47386150-fe64-4a9e-8202-6dae667a24f5",
-      "version": "2.17.0",
+      "version": "2.18.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-KasaneTetoPet-v2.17.0/KasaneTetoPet.bl",
-        "sha256": "aef2ae40dddd9b68dc6ba6dcfd85afcfc5a0ba0cda964debe19e886c18fd4c39",
-        "size": 306988
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-KasaneTetoPet-v2.18.1/KasaneTetoPet.bl",
+        "sha256": "f108fe1a3bfbdd8581794ef88872f90ea7544cb39decd828b74d1ea05c88733b",
+        "size": 620150
       },
       "files": [
         "manifest.json",
@@ -2748,7 +2748,7 @@
         "uid": "47386150-fe64-4a9e-8202-6dae667a24f5",
         "id": "KasaneTetoPet",
         "name": "Kasane Teto Pet",
-        "version": "2.17.0",
+        "version": "2.18.1",
         "authors": [
           {
             "name": "Gameplay",
@@ -2765,7 +2765,7 @@
         "category": "Textura",
         "summary": "The Baby Harpy pet becomes Kasane Teto and the Birdie Rattle becomes a baguette, with the new names and tooltips.",
         "blVersion": 3,
-        "updated": "2026-12-24"
+        "updated": "2026-12-30"
       },
       "publishedAt": "2026-12-18T11:56:22Z"
     },
