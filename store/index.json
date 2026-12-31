@@ -539,6 +539,70 @@
       "publishedAt": "2026-12-20T11:14:53Z"
     },
     {
+      "uid": "2e8a1f16-7cc7-4435-9bd8-ad17702293ba",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-BetterZoom-v1.0.0/BetterZoom.bl",
+        "sha256": "3e6a97a9016e360858f3b3e5b60d6f574bcdf978fb28c9e6fde9cb9ac3bd6e3d",
+        "size": 31215
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "changelog_pt-BR.md",
+        "description_es-ES.md",
+        "description_pt-BR.md",
+        "description_ru-RU.md",
+        "description_th-TH.md",
+        "description_zh-CN.md",
+        "authors/mantovani.png"
+      ],
+      "manifest": {
+        "uid": "2e8a1f16-7cc7-4435-9bd8-ad17702293ba",
+        "id": "BetterZoom",
+        "name": "BetterZoom",
+        "version": "1.0.0",
+        "authors": [
+          {
+            "name": "Mantovani",
+            "role": "Author",
+            "avatar": "mantovani.png",
+            "color": "#AF66DE",
+            "link": "https://github.com/MantovaniDevTrue"
+          }
+        ],
+        "category": "Utility",
+        "summary": "Aumenta o campo de visão do jogo: entra em uns 47% de zoom e os botões ou a pinça afastam até uns 30%. Só isso.",
+        "localizedSummaries": {
+          "en-US": "Widens the game field of view: settles at about 47% zoom on world entry, and the zoom buttons or pinch pull back to about 30%. That is all it does.",
+          "pt-BR": "Aumenta o campo de visão do jogo: entra em uns 47% de zoom e os botões ou a pinça afastam até uns 30%. Só isso.",
+          "es-ES": "Amplía el campo de visión: cuanto menor es el porcentaje, más mundo se ve. Se ajusta a un 47% al entrar en el mundo, y los botones o juntar dos dedos alejan hasta un 30%. Solo eso.",
+          "ru-RU": "Расширяет поле зрения: чем меньше процент, тем больше мира видно. При входе в мир масштаб около 47%, а кнопки или сведение пальцев отдаляют примерно до 30%. Только это.",
+          "th-TH": "ขยายมุมมองของเกม: เปอร์เซ็นต์ยิ่งน้อย ยิ่งเห็นโลกมากขึ้น เข้าโลกแล้วซูมประมาณ 47% ปุ่มซูมหรือการจีบนิ้วถอยออกได้ถึงประมาณ 30% แค่นั้นเอง",
+          "zh-CN": "扩大游戏视野：百分比越小，看到的世界越多。进入世界时缩放约 47%，缩放按钮或双指捏合可把缩放调到约 30%。仅此而已。"
+        },
+        "license": "MIT",
+        "blVersion": 3,
+        "type": "mod",
+        "dependencies": [],
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "links": [
+          {
+            "title": "GitHub",
+            "url": "https://github.com/MantovaniDevTrue"
+          }
+        ],
+        "updated": "2026-12-31"
+      },
+      "publishedAt": "2026-12-31T19:56:54Z"
+    },
+    {
       "uid": "d26a2932-c28a-4a4c-bdca-95c5f50b9deb",
       "version": "1.0.0",
       "download": {
