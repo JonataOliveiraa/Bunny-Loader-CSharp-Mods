@@ -1,0 +1,27 @@
+{
+  "uid": "3bb240fd-f889-4429-9977-fb09c46fb976",
+  "id": "LumiworldReborn",
+  "name": "Lumiworld Reborn",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "kamevoid20"
+    },
+    {
+      "name": "yiyang233 (inspiration)",
+      "role": "Lights and Shadows"
+    },
+    {
+      "name": "supchyan (inspiration)",
+      "role": "Rain Overhaul"
+    },
+    {
+      "name": "Rex Berry (code used)",
+      "role": "Fancy Lighting, MIT license"
+    }
+  ],
+  "type": "mod",
+  "category": "Shader",
+  "summary": "A visual shader: block shadows, warm light, biome moods, water reflections and heavy rain.",
+  "blVersion": 3
+}
