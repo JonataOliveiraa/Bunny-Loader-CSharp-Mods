@@ -5787,6 +5787,30 @@
       "publishedAt": "2026-11-16T09:00:11Z"
     },
     {
+      "uid": "0f962f31-5c7c-4623-9843-f4f7569a0edd",
+      "version": "1.2.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-terrariaqol-v1.2.0/terrariaqol.bl",
+        "sha256": "19f6eb404d43737abe533dd4d210a24cb02bee386a41c8e0cd998b3fac971a3a",
+        "size": 50656
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md"
+      ],
+      "manifest": {
+        "uid": "0f962f31-5c7c-4623-9843-f4f7569a0edd",
+        "id": "terrariaqol",
+        "name": "Terraria QOL+",
+        "version": "1.2.0",
+        "author": "Kat",
+        "type": "mod",
+        "blVersion": 3
+      },
+      "publishedAt": "2027-01-01T13:59:16Z"
+    },
+    {
       "uid": "b1d9c3f7-2e4a-4c8b-9a51-6f0d7e2c4a13",
       "version": "1.4.3",
       "download": {
