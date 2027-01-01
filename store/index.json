@@ -4775,27 +4775,26 @@
     },
     {
       "uid": "2b04a710-c085-4984-bb33-21d060fe8346",
-      "version": "1.2.1",
+      "version": "1.3.9",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-prism_light-v1.2.1/prism_light.bl",
-        "sha256": "eb380fb7640b75e0cbe8b1066b313dd239491232e2d5b199e26794e7cf938dda",
-        "size": 689073
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-prism_light-v1.3.9/prism_light.bl",
+        "sha256": "f04270130b414b59198d0fdf96a1f069853db7f714f0fcf36f1c6eca2b9db19f",
+        "size": 134574
       },
       "files": [
         "manifest.json",
         "icon.png",
-        "banner.png",
+        "banner.jpg",
         "description.md",
         "changelog.md",
         "license.md",
-        "authors/ovx.png",
-        "preview.jpg"
+        "authors/ovx.png"
       ],
       "manifest": {
         "uid": "2b04a710-c085-4984-bb33-21d060fe8346",
         "id": "prism_light",
         "name": "Prism Light",
-        "version": "1.2.1",
+        "version": "1.3.9",
         "authors": [
           {
             "name": "OVX",
