@@ -202,3 +202,12 @@
 - Quickhack: dùng xong mờ đi rồi hồi chiêu (Shortcircuit 3 giây, Suicide 8 giây).
 - Mũi tên xanh chỉ hiện khi đã khóa mục tiêu, bung ra nhanh.
 - Nút Scan dùng sprite mới, ở cạnh phải màn hình.
+
+## 1.8.7
+
+- Gorilla Arm: đang ở trên không mà có từ 3 địch bay tụ lại (trong 10 block) thì lao vào đấm nổ (700 sát thương, bán kính 14 block) thay cho đấm liên hoàn.
+- Làm lại hiệu ứng dust của Gorilla Arm và Blackwall Gateway; Blackwall tự giảm mật độ khi đông địch, thêm nhiễu và chớp đỏ khi tung.
+
+## 1.8.8
+
+- Cập nhật số phiên bản.
