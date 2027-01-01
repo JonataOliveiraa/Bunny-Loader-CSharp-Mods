@@ -1,4 +1,4 @@
-# Ciclope Projetado 1.1.7
+# Ciclope Projetado 1.1.8
 
 Compilado para o Bunny Loader 0.5.15.
 

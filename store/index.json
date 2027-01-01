@@ -1310,11 +1310,11 @@
     },
     {
       "uid": "4e47bc90-0c01-4d0a-afe6-eed9189f1960",
-      "version": "1.1.7",
+      "version": "1.1.8",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-CiclopeProyectado-v1.1.7/CiclopeProyectado.bl",
-        "sha256": "b5f70d4bd8e23870baba2f9159323794174125328f9933449a1532c7afa3be3e",
-        "size": 4853773
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-CiclopeProyectado-v1.1.8/CiclopeProyectado.bl",
+        "sha256": "cf2d59b286a3ee8ba6f78bf9cc9f481a07ade2f220e0ff26e4119fcf76f2b005",
+        "size": 4854843
       },
       "files": [
         "manifest.json",
@@ -1328,7 +1328,7 @@
         "uid": "4e47bc90-0c01-4d0a-afe6-eed9189f1960",
         "id": "CiclopeProyectado",
         "name": "Cíclope Proyectado",
-        "version": "1.1.7",
+        "version": "1.1.8",
         "authors": [
           {
             "name": "chopilas",
@@ -1343,7 +1343,7 @@
           "en-US": "Visor, beams, armor, emotional cores and the story of La Ex.",
           "pt-BR": "Visor, raios, armaduras, núcleos emocionais e a história da Ex."
         },
-        "updated": "2026-12-24",
+        "updated": "2026-12-26",
         "blVersion": 3,
         "dependencies": [],
         "links": [

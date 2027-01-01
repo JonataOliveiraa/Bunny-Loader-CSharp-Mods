@@ -1,4 +1,4 @@
-# Projected Cyclops 1.1.7
+# Projected Cyclops 1.1.8
 
 Compiled for Bunny Loader 0.5.15.
 
