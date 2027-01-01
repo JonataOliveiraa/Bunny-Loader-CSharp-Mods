@@ -5352,6 +5352,30 @@
       "publishedAt": "2026-11-16T09:00:04Z"
     },
     {
+      "uid": "7226b6fb-cc8e-45aa-9a1c-e51e2bde04c4",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-shadowclone-v1.0.0/shadowclone.bl",
+        "sha256": "9fbf07dcbbc3c220732d15b01d35e40387fe3eef69ca33773edd5780cb7fbbb9",
+        "size": 45196
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md"
+      ],
+      "manifest": {
+        "uid": "7226b6fb-cc8e-45aa-9a1c-e51e2bde04c4",
+        "id": "shadowclone",
+        "name": "SHADOWCLONE",
+        "version": "1.0.0",
+        "author": "Mt. Fisch",
+        "type": "mod",
+        "blVersion": 3
+      },
+      "publishedAt": "2027-01-01T13:57:38Z"
+    },
+    {
       "uid": "493b4b83-a423-49fa-add3-12b86ffadf9e",
       "version": "0.1.6",
       "download": {
