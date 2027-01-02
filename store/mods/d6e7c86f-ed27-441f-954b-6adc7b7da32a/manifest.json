@@ -2,7 +2,7 @@
   "uid": "d6e7c86f-ed27-441f-954b-6adc7b7da32a",
   "id": "quality_of_life",
   "name": "Quality Of Life",
-  "version": "0.2.1",
+  "version": "0.2.5",
   "authors": [
       {
       "name": "ovx",
@@ -11,6 +11,7 @@
       }
   ],
   "type": "mod",
+  "catagory": "Qol",
       "theme": {
         "accent": "",
         "panel": "#1C1F29",
@@ -28,6 +29,12 @@
       "title": "Boss Dealer Api",
       "file": "BossTraderAPI.md"
     }
+  ],
+    "links": [
+      {
+      "title": "Discord Server (ovx studio)",
+      "url": "https://discord.gg/9NysNeuRm9"
+      }
   ],
   "blVersion": 3
 }

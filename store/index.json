@@ -4932,11 +4932,11 @@
     },
     {
       "uid": "d6e7c86f-ed27-441f-954b-6adc7b7da32a",
-      "version": "0.2.1",
+      "version": "0.2.5",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-quality_of_life-v0.2.1/quality_of_life.bl",
-        "sha256": "f05b3078dffe01b80cedf7a8accbfcabb03c96816b6ca5a8946db6c763847f3d",
-        "size": 39004
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-quality_of_life-v0.2.5/quality_of_life.bl",
+        "sha256": "6978ccc90713bdc1f1dcfefd1b7e3cc8bfcecc8aa2099757cc89f46b45f3134d",
+        "size": 73444
       },
       "files": [
         "manifest.json",
@@ -4948,7 +4948,7 @@
         "uid": "d6e7c86f-ed27-441f-954b-6adc7b7da32a",
         "id": "quality_of_life",
         "name": "Quality Of Life",
-        "version": "0.2.1",
+        "version": "0.2.5",
         "authors": [
           {
             "name": "ovx",
@@ -4957,6 +4957,7 @@
           }
         ],
         "type": "mod",
+        "catagory": "Qol",
         "theme": {
           "accent": "",
           "panel": "#1C1F29",
@@ -4973,6 +4974,12 @@
           {
             "title": "Boss Dealer Api",
             "file": "BossTraderAPI.md"
+          }
+        ],
+        "links": [
+          {
+            "title": "Discord Server (ovx studio)",
+            "url": "https://discord.gg/9NysNeuRm9"
           }
         ],
         "blVersion": 3

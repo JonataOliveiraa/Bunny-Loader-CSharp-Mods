@@ -20,6 +20,7 @@
 - Disable Furniture Climbing
 - Portable Workbench
 - Vein Miner
+- Auto Heal (10-100%)
 
 **Buttons**
 
@@ -33,3 +34,4 @@
 **Items**
 
 - Death Recall
+- Adventurer's bundles (20)
