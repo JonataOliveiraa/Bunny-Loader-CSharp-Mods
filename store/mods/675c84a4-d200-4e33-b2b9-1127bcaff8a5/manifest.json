@@ -3,44 +3,44 @@
   "id": "Mahoraga",
   "type": "mod",
   "name": "Mahoraga: Adaptation System",
-  "version": "0.15.5",
-  "updated": "2026-12-27",
+  "version": "1.9.2",
+  "updated": "2027-01-02",
   "blVersion": 3,
   "gameVersion": [
     301720,
     301720
   ],
-  "category": "Itens",
+  "category": "Gameplay",
   "authors": [
     {
       "name": "Umgallego",
       "role": "Autor",
       "color": "#E8C170",
       "avatar": "Umgallego.png"
-    },
-    {
-      "name": "Mantovani",
-      "role": "Publicador"
     }
   ],
-  "summary": "Aprende com o que te fere e transforma o dano em resistência. Ganha Energia Amaldiçoada, com reforço corporal e energia reversa. Inclui a Roda da Adaptação e a Espada do Extermínio.",
+  "summary": "Aprende com as ameaças e transforma a exposição em resistência. Inclui Energia Amaldiçoada, reforço corporal, energia reversa e uma Espada do Extermínio com cortes evolutivos, ataque carregado e Corte Dimensional.",
   "localizedSummaries": {
-    "en-US": "Learns from what hurts you and turns damage into resistance. Adds Cursed Energy with body reinforcement and reverse energy. Includes the Wheel of Adaptation and the Sword of Extermination.",
-    "pt-BR": "Aprende com o que te fere e transforma o dano em resistência. Adiciona Energia Amaldiçoada, com reforço corporal e energia reversa. Inclui a Roda da Adaptação e a Espada do Extermínio.",
-    "es-ES": "Aprende de lo que te daña y convierte el daño en resistencia. Añade energía maldita, con refuerzo corporal y energía inversa. Incluye la Rueda de Adaptación y la Espada del Exterminio.",
-    "ru-RU": "Учится на том, что вам вредит, и превращает урон в сопротивление. Добавляет проклятую энергию, телесное укрепление и обратную энергию. Включает Колесо Адаптации и Меч Истребления.",
-    "zh-Hans": "从伤害你的事物中学习，并把伤害转化为抗性。新增咒力、身体强化与反转咒力。包含适应之轮与灭杀之剑。"
+    "en-US": "Learn from threats and turn exposure into resistance. Includes Cursed Energy, Body Reinforcement, Reverse Energy, and a Sword of Extermination with evolving slashes, a charged attack, and Dimensional Slash.",
+    "pt-BR": "Aprenda com as ameaças e transforme a exposição em resistência. Inclui Energia Amaldiçoada, reforço corporal, energia reversa e uma Espada do Extermínio com cortes evolutivos, ataque carregado e Corte Dimensional.",
+    "es-ES": "Aprende de las amenazas y convierte la exposición en resistencia. Incluye Energía Maldita, Refuerzo Corporal, Energía Inversa y una Espada del Exterminio con cortes evolutivos, ataque cargado y Corte Dimensional.",
+    "ru-RU": "Учитесь на угрозах и превращайте воздействие в сопротивление. В моде есть Проклятая энергия, Телесное укрепление, Обратная энергия и Меч Истребления с развивающимися разрезами, заряженной атакой и Пространственным разрезом.",
+    "zh-Hans": "从威胁中学习并将受到的攻击转化为抗性。包含咒力、身体强化、反转咒力，以及拥有进化斩击、蓄力攻击和空间斩击的灭杀之剑。"
   },
   "license": "Uso pessoal permitido; redistribuição restrita. Ver license.md.",
   "dependencies": [],
   "pages": [
     {
+      "title": "Guia",
+      "file": "guia.md"
+    },
+    {
       "title": "FAQ",
       "file": "faq.md"
     },
     {
-      "title": "Guia",
-      "file": "guia.md"
+      "title": "Agradecimentos",
+      "file": "agradecimentos.md"
     }
   ],
   "theme": {

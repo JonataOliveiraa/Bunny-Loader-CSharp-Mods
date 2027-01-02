@@ -33,7 +33,7 @@ Quantos pontos cada fonte exige (na dificuldade padrão, 125%):
 - **Chefes**: 30 pontos
 - **Projéteis**: 15 pontos
 - **Queda, afogamento e lava**: 20 pontos cada
-- **Fogo** 45 · **Veneno** 40 · **Gelo** 40 · **Choque** 35 · **Controle** 35 · **Maldição** 40 · **Sangramento** 30 · **Corrosão** 35
+- **Fogo** 45 · **Veneno** 40 · **Gelo** 40 · **Choque** 35 · **Controle** 35 · **Maldição** 40 · **Sangramento** 30 · **Corrosão** 35 · **Fome** 30 · **Oleado** 20 · **Sufocamento** 25
 - **Empurrão**: 30 pontos
 - **Explosão**: 25 pontos (bombas, granadas, foguetes e outros projéteis explosivos hostis)
 
@@ -54,7 +54,7 @@ Variações do mesmo inimigo dividem uma adaptação. Todos os slimes (azul, ver
 
 ### Efeitos de cada categoria
 
-- **Debuffs** (fogo, veneno, gelo, choque, controle, maldição, sangramento, corrosão): completos, você fica imune a eles enquanto a Roda estiver equipada. Fedor conta como veneno.
+- **Debuffs** (fogo, veneno, gelo, choque, controle, maldição, sangramento, corrosão, fome, oleado, sufocamento): completos, você fica imune a eles enquanto a Roda estiver equipada. Fedor conta como veneno. Também contam: Esporos (veneno); Estado do Caos, Atordoado, Distorcido, Vento Forte, Melecado e Choque Criativo (controle); Mordida da Lua (maldição). Efeitos que também ajudam ou são auto-impostos (Doença da Poção, Doença de Mana, Embriagado, Molhado, Brilho do Shimmer, entre outros) nunca viram adaptação.
 - **Empurrão**: o empurrão diminui conforme você aprende e some quando completo.
 - **Queda e lava**: completas, você não sofre mais esse dano.
 - **Afogamento**: completo, você ganha respiração infinita debaixo d'água (buff Guelras).
@@ -68,13 +68,13 @@ Variações do mesmo inimigo dividem uma adaptação. Todos os slimes (azul, ver
 - Máximo de **100**, +15 para cada adaptação completa, até **500**. Nas configurações dá para ajustar a energia máxima e a velocidade de regeneração.
 - A regeneração acompanha a energia máxima, então os custos continuam leves no fim do jogo.
 
-### Reforço Corporal (botão de toque)
+### Reforço Corporal (tecla Z)
 
 - Liga e desliga. Precisa de pelo menos 10 de energia e desliga sozinho quando ela acaba.
 - Aumenta o **dano em 15%** e a **defesa em 6**, e os bônus crescem com as adaptações (até +50% de dano e +20 de defesa).
 - Gasta cerca de 24 de energia por segundo (menos com a maestria) e **a energia não regenera enquanto ele está ligado**, até você completar 8 adaptações. Use nos momentos decisivos.
 
-### Energia Reversa (botão de toque)
+### Energia Reversa (tecla X)
 
 - **Cura contínua**: liga e desliga. Precisa de pelo menos 15 de energia e não liga com a vida cheia.
 - Enquanto está ligada, cura de **1,5% a 6% da vida máxima por segundo** (cresce com as adaptações), gasta cerca de 18 de energia por segundo e **a energia não regenera**.
@@ -94,7 +94,7 @@ Cada adaptação completa melhora tudo isso:
 
 Marcos: **8 adaptações**, o Reforço mantém 25% da regeneração. **10 adaptações**, a Reversa passa a remover debuffs.
 
-**No celular:** use os botões do painel da HUD, os botões de toque de Reforço e de Reversa, ou digite `/mahoraga reforco` e `/mahoraga reversa` no chat.
+**No celular:** use os botões do painel da HUD, os botões flutuantes Z e X, ou digite `/mahoraga reforco` e `/mahoraga reversa` no chat.
 
 ## Domínio de combate
 
@@ -111,9 +111,46 @@ Um segundo medidor, **independente** do progresso de cada adaptação: mostra a 
 
 ## Espada do Extermínio
 
-- Arma corpo a corpo de **21 de dano base**, que cresce **23% por adaptação completa** (até +150%, ×2,5, com 7 adaptações).
-- Com **6 adaptações completas**, cada golpe também libera **cortes de luz** em meia-lua. Eles crescem ao sair, guinam de leve para o inimigo mais próximo, desaceleram em cima dele acertando até 5 vezes e somem aos poucos. Cada acerto seguinte do mesmo corte causa 12% menos dano (até -48%).
-- A cada adaptação acima da sexta, os cortes ficam maiores (até 2×) e mais rápidos (até 1,8×). A cada 6 adaptações extras, sai um corte a mais (até 8 em leque).
+A espada começa com **21 de dano base**. Seu crescimento próprio é de **23% por adaptação completa**, limitado a **+150%**. O Domínio de Combate pode acrescentar até **+10%** separadamente. Outros bônus gerais do mod e do jogo continuam sujeitos aos seus próprios limites.
+
+### Cortes de luz
+
+- São desbloqueados com **6 adaptações completas**.
+- A quantidade começa em 1 e aumenta em 1 a cada 6 adaptações adicionais, até **8 cortes**.
+- Escala e velocidade aumentam conforme as adaptações, com limites de **2×** e **1,8×**, respectivamente.
+- A aparência evolui em quatro níveis: 0–11 adaptações, corte simples; 12–19, corte intermediário; 20–29, energia concentrada e rastro; 30 ou mais, ecos e brilho violeta.
+- A evolução visual não altera o dano, o alcance, a velocidade ou a mira por si só.
+- Os cortes podem ajustar levemente sua trajetória em direção a inimigos próximos, desaceleram na parte final e podem atingir até 5 vezes. Cada acerto adicional do mesmo corte sofre redução de 12% no dano, até 48%.
+
+### Sinergia adaptativa
+
+Contra inimigos cuja adaptação individual ou de família esteja **concluída**, a espada e seus cortes recebem **+8% de dano**, podendo chegar a **+12%** com Domínio de Combate no nível 10. A sinergia não funciona contra ameaças ainda em aprendizado e respeita a configuração de bônus ofensivo.
+
+### Ataque carregado
+
+Com **6 ou mais adaptações completas**, segure o botão de ataque com a espada equipada. Os ataques normais continuam acontecendo enquanto a energia se reúne ao redor do personagem.
+
+- Carga máxima: **2 segundos**.
+- Carga mínima para liberar o corte especial: **0,75 segundo**.
+- Na carga máxima: até **+60% de dano**, **+40% de largura**, **+25% de velocidade** e **20 ticks adicionais de duração**.
+- Cada liberação produz apenas um corte carregado.
+- Há uma recarga de **1,5 segundo** antes de iniciar outra carga.
+
+### Corte Dimensional
+
+Com **20 adaptações completas**, a habilidade fica disponível. Com a Espada do Extermínio na mão, use a tecla **C** ou o botão de toque configurado.
+
+- Preparação breve antes do disparo.
+- Custo base: **60 de Energia Amaldiçoada**, sujeito aos redutores de custo do personagem.
+- Dano: **3× o dano atual da espada**.
+- Alcance aproximado: **1200 pixels (cerca de 75 blocos)**.
+- Cada inimigo no caminho pode ser atingido uma vez.
+- Recarga: **25 segundos**.
+- O corte é uma linha fina branca e prateada sobre uma ruptura escura; após o avanço ele se fecha gradualmente, sem continuar causando dano.
+
+### Impacto visual
+
+Acertos reais geram partículas e um anel de impacto. Chefes e acertos críticos recebem efeitos mais intensos. Os efeitos são limitados por alvo para evitar excesso de partículas e **não alteram o dano**.
 
 **Receita:** Roda da Adaptação + 12 Barras de Hellstone + 6 Barras de Ouro, na Bigorna de Mithril.
 
@@ -121,14 +158,14 @@ Um segundo medidor, **independente** do progresso de cada adaptação: mostra a 
 
 Cada adaptação completa, de qualquer tipo, também deixa você mais forte:
 
-- **Dano**: cresce 4% de forma composta por adaptação, até **+275%** (teto com 34 adaptações).
-- **Defesa**: cresce junto, até **+155** (teto com 68 adaptações).
+- **Dano**: cresce 2,5% de forma composta por adaptação, até **+275%** (com 54 adaptações).
+- **Defesa**: cresce junto, até **+155** (com 107 adaptações).
 
 Por isso vale a pena completar o máximo possível. A Evolução pode ser desligada ou ajustada nas configurações.
 
 ## Lendo a HUD
 
-A HUD é **um único painel** que você pode arrastar com o dedo. A posição fica salva no personagem; para restaurar a posição padrão, mude X ou Y nas configurações. O painel tem até três linhas:
+A HUD é **um único painel** que você pode arrastar com o mouse ou com o dedo. A posição fica salva no personagem; para restaurar a posição padrão, mude X ou Y nas configurações. O painel tem até três linhas:
 
 - **Adaptação**: o efeito atual, o progresso e a porcentagem.
 - **Inimigo**: o inimigo ou a família atual e o progresso.
@@ -176,3 +213,7 @@ Abra as configurações do mod para ajustar o ritmo ao seu estilo de jogo:
 - Ainda não há som próprio para afogamento.
 
 "O que não me mata, só me deixa mais forte".
+
+## Emergência
+
+Quando a sua vida cai para 20% ou menos e você recebe um golpe, a roda pode reagir. Ela só age se houver uma adaptação relevante em andamento (progresso de pelo menos 50% no inimigo ou efeito atual) e se você tiver 30 de Energia Amaldiçoada. Nesse caso, o golpe causa 40% menos dano. A habilidade entra em recarga de 3 minutos.

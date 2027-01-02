@@ -13,7 +13,7 @@ Ao entrar em um mundo, o mod também entrega os dois itens se você não tiver n
 A Roda só aprende, protege e gera energia enquanto está **equipada em um slot de acessório**. Fora dele, o progresso já ganho fica guardado, mas nada novo é aprendido.
 
 ## 4. A que a Roda consegue se adaptar?
-- **Debuffs**: Fogo, Veneno (inclui Fedor), Gelo, Choque, Controle, Maldição, Sangramento e Corrosão.
+- **Debuffs**: Fogo, Veneno (inclui Fedor), Gelo, Choque, Controle, Maldição, Sangramento, Corrosão, Fome e Oleado.
 - **Empurrão** (knockback), inclusive de aliados e outros jogadores.
 - **Explosões** (bombas, granadas e foguetes hostis).
 - **Eventos ambientais**: queda, afogamento e lava.
@@ -40,20 +40,25 @@ Chefes são sempre individuais. Inimigos de outros mods também podem entrar em 
 - Enche quando você toma dano (60% do dano recebido, até 40 por golpe), regenera aos poucos e devolve um pouco a cada golpe que você acerta.
 - Máximo base 100, +15 por adaptação completa, até 500 (ajustável nas configurações).
 - Serve para duas habilidades:
-  - **Reforço Corporal (botão de toque)**: aumenta dano e defesa enquanto estiver ativo.
-  - **Energia Reversa (botão de toque)**: cura contínua que gasta energia, deixa você 15% mais lento e rouba vida dos seus golpes.
+  - **Reforço Corporal (Z)**: aumenta dano e defesa enquanto estiver ativo.
+  - **Energia Reversa (X)**: cura contínua que gasta energia, deixa você 15% mais lento e rouba vida dos seus golpes.
 - As adaptações completas deixam tudo mais barato, mais rápido e mais forte (veja *Maestria da energia* no Guia). Com 8 adaptações o Reforço mantém parte da regeneração; com 10 a Reversa remove debuffs.
 
 ## 9. Como uso a Energia Reversa?
-Toque no botão **Reversa** (painel da HUD ou botão de toque) para ligar. Ela cura sozinha e gasta energia até a vida encher, a energia acabar ou você tocar de novo. Não liga com a vida cheia. Depois de desligar, há uma recarga de 1,5 segundo.
+Aperte X (ou o botão **Reversa** do painel) para ligar. Ela cura sozinha e gasta energia até a vida encher, a energia acabar ou você apertar de novo. Não liga com a vida cheia. Depois de desligar, há uma recarga de 1,5 segundo.
 
-## 9. Qual o dano máximo da Espada do Extermínio?
-- Base: 21.
-- Crescimento próprio da espada: +23% por adaptação completa, até +150% (×2,5, cerca de 53 de dano, teto com 7 adaptações).
-- Com a Evolução no máximo (+275%, teto com 34 adaptações): cerca de 197.
-- Com o Reforço Corporal junto, o teto somado de Evolução + Reforço é ×4,5: cerca de 236.
+## 9. Como funciona a Espada do Extermínio?
 
-Valores aproximados, sem contar buffs, acessórios e críticos. A partir de 6 adaptações completas a espada também solta cortes de luz.
+- **Dano base:** 21.
+- **Crescimento próprio:** +23% por adaptação completa, limitado a +150%.
+- **Domínio de Combate:** pode acrescentar até +10% separadamente.
+- **Cortes de luz:** desbloqueados com 6 adaptações completas. A quantidade aumenta a cada 6 adaptações adicionais, até 8 cortes.
+- **Cortes evolutivos:** a aparência melhora em quatro níveis (0–11, 12–19, 20–29 e 30+ adaptações), sem alterar automaticamente o dano.
+- **Sinergia adaptativa:** +8% de dano contra inimigos com adaptação concluída, podendo chegar a +12% com Domínio de Combate no nível 10. Respeita a configuração de bônus ofensivo.
+- **Ataque carregado:** disponível com 6 adaptações. Segure o ataque; a carga máxima é de 2 s e a mínima para liberar o corte é de 0,75 s. Na carga máxima, concede até +60% de dano, +40% de largura, +25% de velocidade e 20 ticks extras de duração. Um corte por liberação e recarga de 1,5 s.
+- **Corte Dimensional:** desbloqueado com 20 adaptações completas. Exige a espada na mão, custa 60 de Energia Amaldiçoada antes dos redutores, causa 3× o dano atual da espada, percorre cerca de 1200 pixels (75 blocos), atinge cada inimigo no caminho uma vez e tem recarga de 25 s. Use C ou o botão de toque configurado.
+
+A espada é fabricada na Bigorna de Mithril com Roda da Adaptação + 12 Barras de Hellstone + 6 Barras de Ouro.
 
 ## O que é o domínio de combate?
 Um medidor de experiência (níveis 0 a 10) independente das adaptações. Ele cresce com ameaças diferentes, lutas longas e adaptações concluídas em combate, e dá bônus pequenos de defesa, ataque, energia e dano da Espada. Levar dano repetido de uma fonte inofensiva não faz ele subir. Veja o Guia.
@@ -64,7 +69,7 @@ Um medidor de experiência (níveis 0 a 10) independente das adaptações. Ele c
 - `/mahoraga reforco`: liga ou desliga o Reforço Corporal.
 - `/mahoraga reversa`: liga ou desliga a Energia Reversa.
 
-Os dois últimos são uma alternativa aos botões de toque.
+Os dois últimos servem para quem joga no celular, onde as teclas Z e X podem não existir.
 
 ## 11. O progresso salva?
 Sim. O progresso fica no personagem e não some se você tirar a Roda. Nas configurações de Jogabilidade dá para desligar o salvamento (**Salvar adaptações**) ou apagar tudo ao morrer (**Reiniciar ao morrer**).
@@ -78,3 +83,23 @@ Pela HUD (linhas de adaptação, inimigo e energia) ou pelo comando `/mahoraga s
 ## 14. A IA foi usada no desenvolvimento?
 Sim, de forma pontual.
 A IA foi usada como ferramenta de apoio no desenvolvimento de algumas mecânicas deste mod. Ela ajudou em partes pontuais do processo, mas não define nem representa o projeto como um todo. O conceito, a estrutura e a identidade do mod continuam sendo trabalho humano.
+
+## A roda reage ao combate?
+
+Sim. Ela gira ao encontrar uma ameaça nova, oscila enquanto aprende, dá uma volta extra ao completar uma adaptação e reage com força aos golpes de chefes. Esses efeitos são só visuais.
+
+## Como vejo as ameaças que a roda reconheceu?
+
+Use o comando `/mahoraga historico` no chat. Ele lista as ameaças agrupadas por tipo, com progresso e resistência de cada uma.
+
+## A roda fica mais forte conforme evolui?
+
+Visualmente, sim. Ela ganha brilho em quatro estágios, conforme o número de adaptações completas. Esses estágios não dão bônus de combate.
+
+## Posso reduzir os efeitos visuais da roda?
+
+Sim. Em Configurações do mod, na aba Visual, ative *Efeitos reduzidos* para um brilho mais suave e menos faíscas. Também é possível desligar as reações da roda em *Roda reativa*.
+
+## O que é a defesa de emergência?
+
+Com a vida em 20% ou menos, ao receber um golpe, a roda reduz o dano em 40%, desde que haja uma adaptação relevante em andamento e 30 de Energia Amaldiçoada. Depois de usada, ela entra em recarga de 3 minutos. Ela reduz o dano, mas não impede a morte.

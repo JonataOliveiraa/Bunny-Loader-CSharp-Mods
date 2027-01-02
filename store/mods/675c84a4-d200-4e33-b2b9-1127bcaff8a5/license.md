@@ -1,12 +1,12 @@
 # Licença — Mahoraga: Adaptation System
 
-Versão 0.15.5 · Copyright © 2026 Umgallego. Todos os direitos reservados.
+Versão 1.9.2 · Copyright © 2026 Umgallego. Todos os direitos reservados.
 
 Este mod é distribuído sob uma **licença limitada, pessoal, revogável e não exclusiva**. Nada aqui transfere a propriedade do mod, do código, dos sprites, dos sons ou dos textos. Tudo o que não é expressamente permitido abaixo é **proibido**. Ao baixar, instalar ou usar o mod, você aceita estes termos.
 
 ## 1. O que é permitido
 
-- Baixar o mod **da página oficial de publicação do autor**, instalá-lo e jogá-lo gratuitamente, sozinho ou em multiplayer.
+- Baixar o mod **da página oficial de publicação do autor**, instalá-lo e jogá-lo gratuitamente, sozinho ou com amigos.
 - Fazer **uma cópia de segurança pessoal** do arquivo `.bl`, para uso próprio.
 - Gravar, transmitir e publicar vídeos, lives e capturas de tela do mod em funcionamento, inclusive em canais monetizados, desde que o crédito ao autor (**Umgallego**) e o link da página oficial estejam na descrição.
 - Compartilhar o **link da página oficial** do mod.

@@ -1,50 +1,43 @@
-**Mahoraga: Adaptation System** trae la rueda del general divino a Terraria: **cuanto más te daña algo, más te adaptas a ello**, hasta que deja de dañarte. Equipa la ![](Content/Items/AdaptationWheel.png) **Rueda de Adaptación**, recibe los golpes, aprende y mira la rueda girar sobre tu cabeza en cada etapa.
+**Mahoraga: Adaptation System** lleva la Rueda de Adaptación a Terraria: **cuanto más te enfrentas a una amenaza, más aprendes a resistirla**. Equipa la ![](Content/Items/AdaptationWheel.png) **Rueda de Adaptación**, sobrevive a distintas fuentes de daño y observa cómo gira la rueda sobre tu personaje mientras avanza la adaptación.
 
 > [!IMPORTANT]
-> **Versión 0.15.5.** Descripciones, guía, FAQ y consejos corregidos para coincidir con el mod: espada +23% por adaptación (hasta +150%), cortes de luz desde 6 adaptaciones, 500 de vida al completar. Paquete más ligero, ondas más suaves y botones táctiles nombrados como funcionan en el móvil.
+> **Versión actual: 1.9.2.** Destacados de la 1.0.0: La Espada del Exterminio incorpora cortes con apariencia evolutiva, ataque cargado, sinergia con las adaptaciones, efectos de impacto y la habilidad **Corte Dimensional**. El mod también incluye Energía Maldita, Refuerzo Corporal, Energía Inversa, Dominio de Combate, progreso guardado por personaje y HUD móvil.
 
 > [!TIP]
-> Al entrar en un mundo recibes la Rueda y la Espada. Equipa la rueda, deja que un slime te golpee unas veces y mira el panel: al completar la adaptación, ese daño desaparece.
+> Al entrar en un mundo recibes la Rueda y la Espada si todavía no las tienes. Equipa la Rueda en un espacio de accesorio para aprender de las amenazas. El progreso se guarda en el personaje.
 
 ## La Rueda de Adaptación
 
-La rueda aprende de **una fuente a la vez**: cada categoría de daño, cada familia de enemigos, cada proyectil, caídas, ahogamiento y lava. Mientras aprende, esa fuente causa **hasta 50% menos daño**; al completar, eres **inmune** a ella y recuperas **500 de vida**. Derrotar enemigos también enseña, y repetir la misma fuente acelera el aprendizaje. El progreso se guarda en el personaje.
-
-## Categorías de adaptación
-
-| Categoría | Qué la enseña |
-|:---|:---|
-| ![](Assets/Textures/Icons/fire.png) **Fuego** | Quemaduras y llamas, incluido Fuego del Infierno |
-| ![](Assets/Textures/Icons/poison.png) **Veneno** | Veneno, Ponzoña y Fedor |
-| ![](Assets/Textures/Icons/frost.png) **Escarcha** | Congelación y quemadura gélida |
-| ![](Assets/Textures/Icons/shock.png) **Descarga** | Daño eléctrico |
-| ![](Assets/Textures/Icons/curse.png) **Maldición** | Infierno Maldito, Llama de Sombras y oscuridad |
-| ![](Assets/Textures/Icons/bleed.png) **Sangrado** | Efectos de sangrado |
-| ![](Assets/Textures/Icons/corrosion.png) **Corrosión** | Icor, armadura rota y debilidad |
-| ![](Assets/Textures/Icons/control.png) **Control** | Confusión, lentitud, telaraña y petrificación |
-
-Además, la rueda aprende del **empuje**, las **caídas**, el **ahogamiento** (al completar, branquias infinitas), la **lava**, las **familias de enemigos** y los **proyectiles** individuales. Los jefes son siempre individuales.
+La Rueda aprende de categorías de daño, familias de enemigos, proyectiles individuales, empuje y amenazas ambientales como caídas, ahogamiento y lava. Durante el aprendizaje, el daño de la fuente se reduce según el progreso de adaptación. Al completarse, la fuente correspondiente queda resistida o anulada según el tipo de adaptación.
 
 ## Energía Maldita
 
-Recibir daño llena tu **Energía Maldita**. Úsala en el ![](Assets/TouchButtons/ReinforcementButton.png) **Refuerzo Corporal** (botón táctil) o en la ![](Assets/TouchButtons/ReverseButton.png) **Energía Inversa** (botón táctil), una curación continua que gasta energía, te ralentiza y roba vida con tus golpes. Cuantas más adaptaciones completes, más barato, rápido y fuerte es todo. También hay botones en el panel del HUD. Comandos: `/mahoraga reforco` y `/mahoraga reversa`.
+Recibir daño ayuda a generar **Energía Maldita**. Gástala en el ![](Assets/TouchButtons/ReinforcementButton.png) **Refuerzo Corporal** para mejorar ataque y defensa, o en la ![](Assets/TouchButtons/ReverseButton.png) **Energía Inversa** para obtener curación continua a cambio de energía y movilidad. Usa Z y X, los botones del HUD o `/mahoraga reforco` y `/mahoraga reversa`.
 
 ## Espada del Exterminio
 
-La ![](Content/Items/ExterminationSword.png) **Espada del Exterminio** empieza con 21 de daño y crece **23% por adaptación completa**, hasta +150%. Con 6 adaptaciones, cada golpe libera **cortes de luz** ![](Content/Projectiles/ExterminationWave.png). Receta: Rueda + 12 Barras de Hellstone + 6 de Oro, en Yunque de Mithril.
+La ![](Content/Items/ExterminationSword.png) **Espada del Exterminio** tiene 21 de daño base y gana un 23% por adaptación completada, hasta un +150% de crecimiento propio. El Dominio de Combate puede añadir hasta un +10% por separado.
 
-## Evolución
+- **Cortes de luz:** se desbloquean con 6 adaptaciones completas. La cantidad aumenta cada 6 adaptaciones adicionales, hasta 8 cortes.
+- **Aspecto evolutivo:** mejora al alcanzar 12, 20 y 30 adaptaciones, sin cambiar por sí solo el daño ni el comportamiento de los cortes.
+- **Sinergia adaptativa:** +8% de daño contra enemigos cuya adaptación esté completada, hasta +12% con Dominio de Combate en nivel 10.
+- **Ataque cargado:** se desbloquea con 6 adaptaciones. Mantén pulsado el ataque hasta 2 segundos. Al soltar tras al menos 0,75 segundos, dispara un corte potenciado con hasta +60% de daño, +40% de anchura, +25% de velocidad y 20 ticks adicionales de duración. Recarga: 1,5 segundos.
+- **Corte Dimensional:** se desbloquea con 20 adaptaciones. Con la espada en la mano, usa C o el botón táctil configurado. Cuesta 60 de Energía Maldita antes de las reducciones, causa 3× el daño actual de la espada, recorre unos 1200 píxeles (75 bloques), golpea una vez a cada enemigo en su trayectoria y tiene 25 segundos de recarga.
 
-Cada adaptación completa fortalece al personaje: **daño hasta +275%** y **defensa hasta +155**. Los golpes contra objetivos aprendidos causan daño extra.
+Receta: Rueda de Adaptación + 12 lingotes de Hellstone + 6 lingotes de oro, en un Yunque de Mithril.
 
-## HUD y comandos
+## Dominio de Combate, Evolución y HUD
 
-Tres paneles muestran la adaptación actual, el enemigo y la energía: **arrástralos con el dedo** a donde quieras. Comandos: `/mahoraga status`, `/mahoraga reset`, `/mahoraga reforco` y `/mahoraga reversa`.
+El Dominio de Combate (niveles 0–10) es independiente del progreso de adaptación y concede bonificaciones limitadas. La Evolución fortalece al personaje al completar adaptaciones. El HUD muestra la adaptación, el objetivo y la energía, y se puede arrastrar.
 
-## Configuración
+## Ajustes y comandos
 
-Dificultad, categorías activas, bono ofensivo, posiciones de la HUD, sonidos y efectos, todo ajustable.
+Puedes configurar la dificultad de aprendizaje, las categorías, los bonos ofensivos, la energía, la evolución, el Dominio de Combate, la visibilidad del HUD y los efectos visuales. Usa `/mahoraga status` para consultar el progreso y `/mahoraga reset` para reiniciarlo.
 
 ## Créditos
 
-Mod de **Umgallego** (autor), publicado por **Mantovani**, inspirado en Mahoraga de Jujutsu Kaisen. Ver `license.md` para las condiciones de uso.
+Mod de **Umgallego**, inspirado en Mahoraga de Jujutsu Kaisen. Consulta `license.md` para las condiciones de uso.
+
+## Rueda reactiva
+
+La rueda reacciona al combate: gira al encontrar una amenaza nueva, oscila mientras aprende, da una vuelta extra al completar una adaptación y reacciona con fuerza a los golpes de jefes.
