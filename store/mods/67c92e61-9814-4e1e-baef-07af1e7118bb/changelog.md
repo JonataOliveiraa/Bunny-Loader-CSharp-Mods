@@ -211,3 +211,130 @@
 ## 1.8.8
 
 - Cập nhật số phiên bản.
+
+## 1.8.9
+
+- Thêm Monowire: vũ khí cận chiến quật dây neon, thiêu đốt kẻ địch.
+
+## 1.9.0
+
+- Monowire thành cyberware trang bị, dùng bằng nút kỹ năng; hiệu ứng chỉ còn dust nối nhau.
+
+## 1.9.1
+
+- Monowire: tầm 70 block, vung chậm hơn (40 tick/nhát), vẽ bằng shader; nội tại Thiêu Đốt cộng dồn 5 tầng và Quá Nhiệt; có âm thanh mỗi lần trúng.
+
+## 1.9.2
+
+- Monowire: dây ngắn lại 20% (56 block), vung nhanh gấp đôi (20 tick/nhát), mỗi lần vung chỉ còn một sợi dây.
+- Thêm Projectile Launch System: giơ tay nạp, rung màn hình, nã một quả pháo nổ lan.
+- Errata: thêm chiêu giơ kiếm tụ lửa rồi chém đường lửa lớn kèm impact frame.
+- Erebus: gộp thành một công thức.
+
+## 1.9.12
+
+- Black Unicorn: thêm chiêu phóng kiếm ghim địch, chém thoắt ẩn thoắt hiện và xé không gian.
+
+## 1.9.15
+
+- Black Unicorn: bỏ cột lửa tụ ở hai bên, chỉ còn lửa bám kiếm.
+
+## 1.9.16
+
+- Black Unicorn: bỏ hiệu ứng nền khi tụ lực; đánh thường ngẫu nhiên chém, ngang, đâm với vệt kiếm riêng.
+
+## 1.9.17
+
+- Black Unicorn: bỏ impact frame và vòng đốm lửa khi kết thúc chiêu.
+
+## 1.10.0
+
+- Làm lại cách vung và vệt chém của 4 katana và chiêu Black Unicorn.
+
+## 1.10.1
+
+- Vệt chém thường nhoè hơn.
+- Black Unicorn: thay chiêu cũ bằng một đường chém lửa lam lớn.
+
+## 1.10.2
+
+- Black Unicorn: bỏ chiêu; đánh thường chém ra vệt lửa lam lớn.
+
+## 1.10.3
+
+- Black Unicorn: bỏ lửa cháy trên kiếm; vệt chém to và dày hơn.
+
+## 1.10.4
+
+- Black Unicorn: vệt chém và tầm đánh ngắn lại (16 block).
+- Errata: đánh thường dùng vệt lửa lớn màu đỏ, tầm 22 block.
+
+## 1.10.5
+
+- Errata: nội tại mới, địch bị thiêu bốc lửa và nhả đốm lửa hồi máu.
+
+## 1.10.6
+
+- Errata: mỗi đốm lửa hồi 8 máu (trước là 3), 1 địch 12 máu/giây, tối đa 40 máu/giây.
+- Tối ưu hiệu ứng lửa Errata, giữ nguyên hình ảnh.
+
+## 1.10.7
+
+- Katana (Errata, Black Unicorn, Scalpel): bỏ lướt mỗi 10 nhát; hạ mục tiêu sẽ dịch chuyển tới đó.
+- Errata: hạ mục tiêu hồi 30 máu; bất tử trong lúc tung chiêu.
+
+## 1.10.8
+
+- Scalpel: vệt chém lửa xanh đậm (tầm 12 ô), chuỗi dọc, ngang, đánh lên; bật Sandevistan +80% tốc đánh (giữ +50% sát thương).
+
+## 1.10.9
+
+- Errata: cầm kiếm +50% tốc đánh.
+- Black Unicorn: nội tại loạt vết chém (15% khi trúng, hồi 3 giây).
+
+## 1.10.11
+
+- Katana: hạ mục tiêu sẽ lướt tới chém ngang (thay dịch chuyển).
+- Tốc đánh: Errata +20%, Black Unicorn +6% mỗi 50 máu.
+- Black Unicorn: tỉ lệ tung chiêu 35%, hồi 2 giây.
+
+## 1.10.12
+
+- Errata: sát thương +30% (650, chiêu 26000).
+- Black Unicorn: làm lại chém liên hoàn.
+- Katana: quay mặt theo tâm ngắm.
+
+## 1.10.13
+
+- Errata: nhát chém có 25% phóng dải lửa hoặc 10 cầu lửa.
+- Katana: lướt khi hạ mục tiêu dùng đòn chém ngẫu nhiên, hồi 2 giây.
+
+## 1.10.14
+
+- Errata: chém thường có lửa rơi từ vệt chém.
+
+## 1.10.15
+
+- Errata: bỏ cầu lửa và dải lửa khi chém thường.
+
+## 1.10.19
+
+- Black Unicorn: bỏ chiêu nội tại.
+
+## 1.10.20
+
+- Black Unicorn: chém trúng phóng tia điện lan sang kẻ địch gần đó.
+
+## 1.10.21
+
+- Errata: sát thương chém thường 650 -> 1300.
+- Chiêu Errata: 26000 + 1% -> 52000 + 2% máu tối đa, đốt mạnh gấp đôi, tầm tất trúng 80 -> 100 ô, dựng cột lửa dưới địch trúng chiêu.
+- Nội tại mới: chém trượt thì tàn lửa từ vệt chém bay dồn vào địch gần tâm ngắm (trong 60 ô) và đốt 100%.
+
+## 1.10.22
+
+- Errata: mỗi đốm tàn lửa gây sát thương bằng 4% sát thương kiếm (bỏ giáp).
+
+## 1.10.23
+
+- Errata: bỏ hồi chiêu 2 giây của cú lướt khi hạ mục tiêu.
