@@ -5746,6 +5746,70 @@
       "publishedAt": "2026-12-04T09:50:21Z"
     },
     {
+      "uid": "2d105328-8018-4953-9cd5-ac6dacf7fd2c",
+      "version": "1.0.0",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-SuperDummy-v1.0.0/SuperDummy.bl",
+        "sha256": "86cd6a3b8d4441822eebd97502d2b12960e289891101598d7f848e46ad492007",
+        "size": 34355
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "changelog_pt-BR.md",
+        "description_es-ES.md",
+        "description_pt-BR.md",
+        "description_ru-RU.md",
+        "description_th-TH.md",
+        "description_zh-CN.md",
+        "authors/mantovani.png"
+      ],
+      "manifest": {
+        "uid": "2d105328-8018-4953-9cd5-ac6dacf7fd2c",
+        "id": "SuperDummy",
+        "name": "SuperDummy",
+        "version": "1.0.0",
+        "authors": [
+          {
+            "name": "Mantovani",
+            "role": "Author",
+            "avatar": "mantovani.png",
+            "color": "#AF66DE",
+            "link": "https://github.com/MantovaniDevTrue"
+          }
+        ],
+        "category": "Utility",
+        "summary": "Boneco de Treino com contorno vermelho que os minions atacam sozinhos.",
+        "localizedSummaries": {
+          "en-US": "A red-outlined Target Dummy that minions attack on their own.",
+          "pt-BR": "Boneco de Treino com contorno vermelho que os minions atacam sozinhos.",
+          "es-ES": "Un muñeco de entrenamiento con borde rojo que los súbditos atacan solos.",
+          "ru-RU": "Манекен с красной обводкой, который миньоны атакуют сами.",
+          "th-TH": "หุ่นฝึกขอบสีแดงที่มินเนี่ยนจะโจมตีเองโดยอัตโนมัติ",
+          "zh-CN": "带红色描边、召唤物会自动攻击的训练假人。"
+        },
+        "license": "MIT",
+        "blVersion": 3,
+        "type": "mod",
+        "dependencies": [],
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "links": [
+          {
+            "title": "GitHub",
+            "url": "https://github.com/MantovaniDevTrue"
+          }
+        ],
+        "updated": "2027-01-01"
+      },
+      "publishedAt": "2027-01-02T03:26:16Z"
+    },
+    {
       "uid": "8de902a2-3816-4a6b-91f8-ab80a0ce0f57",
       "version": "2.0.3",
       "download": {

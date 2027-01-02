@@ -1,0 +1,40 @@
+{
+  "uid": "2d105328-8018-4953-9cd5-ac6dacf7fd2c",
+  "id": "SuperDummy",
+  "name": "SuperDummy",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Mantovani",
+      "role": "Author",
+      "avatar": "mantovani.png",
+      "color": "#AF66DE",
+      "link": "https://github.com/MantovaniDevTrue"
+    }
+  ],
+  "category": "Utility",
+  "summary": "Boneco de Treino com contorno vermelho que os minions atacam sozinhos.",
+  "localizedSummaries": {
+    "en-US": "A red-outlined Target Dummy that minions attack on their own.",
+    "pt-BR": "Boneco de Treino com contorno vermelho que os minions atacam sozinhos.",
+    "es-ES": "Un muñeco de entrenamiento con borde rojo que los súbditos atacan solos.",
+    "ru-RU": "Манекен с красной обводкой, который миньоны атакуют сами.",
+    "th-TH": "หุ่นฝึกขอบสีแดงที่มินเนี่ยนจะโจมตีเองโดยอัตโนมัติ",
+    "zh-CN": "带红色描边、召唤物会自动攻击的训练假人。"
+  },
+  "license": "MIT",
+  "blVersion": 3,
+  "type": "mod",
+  "dependencies": [],
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "links": [
+    {
+      "title": "GitHub",
+      "url": "https://github.com/MantovaniDevTrue"
+    }
+  ],
+  "updated": "2027-01-01"
+}
