@@ -42,6 +42,62 @@
       "publishedAt": "2026-11-16T09:07:35Z"
     },
     {
+      "uid": "ebbaa43a-93d7-4124-819c-1eb8aa11c18f",
+      "version": "1.0.3",
+      "download": {
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-adventurebag-v1.0.3/adventurebag.bl",
+        "sha256": "a1e7ccd8cc0a43386238c433f27fbe522ff91d8cf7e9a2141eb29b3a2d097617",
+        "size": 1011881
+      },
+      "files": [
+        "manifest.json",
+        "icon.png",
+        "banner.jpg",
+        "description.md",
+        "changelog.md",
+        "license.md",
+        "authors/Cihalova.png"
+      ],
+      "manifest": {
+        "uid": "ebbaa43a-93d7-4124-819c-1eb8aa11c18f",
+        "id": "adventurebag",
+        "name": "Adventure Bag",
+        "type": "mod",
+        "localizedSummaries": {
+          "en-US": "One-screen storage for Terraria mobile. Open Setting > Control, then add the Adventure Bag: Open Storage touch button to your on-screen controls, then tap it from anywhere to open your whole storage on one screen."
+        },
+        "version": "1.0.3",
+        "authors": [
+          {
+            "name": "Cihalova",
+            "avatar": "Cihalova.png",
+            "role": "Author"
+          },
+          {
+            "name": "Naicy",
+            "role": "Helper"
+          }
+        ],
+        "category": "Utility",
+        "summary": "One-screen storage for Terraria mobile. Open Setting > Control, then add the Adventure Bag: Open Storage touch button to your on-screen controls, then tap it from anywhere to open your whole storage on one screen.",
+        "license": "All Rights Reserved",
+        "updated": "2026-12-23",
+        "blVersion": 3,
+        "gameVersion": [
+          301720,
+          301720
+        ],
+        "dependencies": [],
+        "links": [
+          {
+            "title": "Bunny Loader",
+            "url": "https://github.com/JonataOliveiraa/Bunny-Loader"
+          }
+        ]
+      },
+      "publishedAt": "2027-01-02T18:12:50Z"
+    },
+    {
       "uid": "7d2e5b90-3a14-4c8f-9e61-b5a0c4d7f213",
       "version": "1.3.1",
       "download": {

@@ -1,0 +1,37 @@
+{
+  "uid": "ebbaa43a-93d7-4124-819c-1eb8aa11c18f",
+  "id": "adventurebag",
+  "name": "Adventure Bag",
+  "type": "mod",
+  "localizedSummaries": {
+    "en-US": "One-screen storage for Terraria mobile. Open Setting > Control, then add the Adventure Bag: Open Storage touch button to your on-screen controls, then tap it from anywhere to open your whole storage on one screen."
+  },
+  "version": "1.0.3",
+  "authors": [
+    {
+      "name": "Cihalova",
+      "avatar": "Cihalova.png",
+      "role": "Author"
+    },
+    {
+      "name": "Naicy",
+      "role": "Helper"
+    }
+  ],
+  "category": "Utility",
+  "summary": "One-screen storage for Terraria mobile. Open Setting > Control, then add the Adventure Bag: Open Storage touch button to your on-screen controls, then tap it from anywhere to open your whole storage on one screen.",
+  "license": "All Rights Reserved",
+  "updated": "2026-12-23",
+  "blVersion": 3,
+  "gameVersion": [
+    301720,
+    301720
+  ],
+  "dependencies": [],
+  "links": [
+    {
+      "title": "Bunny Loader",
+      "url": "https://github.com/JonataOliveiraa/Bunny-Loader"
+    }
+  ]
+}
