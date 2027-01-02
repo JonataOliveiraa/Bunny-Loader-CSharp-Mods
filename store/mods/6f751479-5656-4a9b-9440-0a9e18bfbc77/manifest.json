@@ -1,0 +1,36 @@
+{
+  "uid": "6f751479-5656-4a9b-9440-0a9e18bfbc77",
+  "id": "Armazenamento",
+  "name": "Magic Storage",
+  "version": "1.4.84",
+  "authors": [
+    {
+      "name": "Hellqne",
+      "role": "Port for Bunny",
+      "color": "#B026B0"
+    },
+    {
+      "name": "linkhunter6453",
+      "role": "Contributor",
+      "color": "#2E7D32"
+    },
+    {
+      "name": "absoluteAquarian",
+      "role": "Textures and concept",
+      "color": "#6A1B9A"
+    }
+  ],
+  "type": "mod",
+  "category": "Utilidade",
+  "summary": "Storage units of 40, 80, 120, 160, 240, 320 and 640 slots that connect to an interface.",
+  "blVersion": 3,
+  "links": [
+    { "title": "absoluteAquarian Official Server", "url": "https://discord.gg/absoluteaquarian-mods-860671977449979914" },
+    { "title": "Bunny Loader Community", "url": "https://discord.gg/bunny-loader" }
+  ],
+  "localizedSummaries": {
+    "pt-BR": "Unidades de armazenamento de 40, 80, 120, 160, 240, 320 e 640 espaços que se ligam a uma interface.",
+    "en-US": "Storage units of 40, 80, 120, 160, 240, 320 and 640 slots that connect to an interface.",
+    "es-ES": "Unidades de almacenamiento de 40, 80, 120, 160, 240, 320 y 640 espacios que se conectan a una interfaz."
+  }
+}
