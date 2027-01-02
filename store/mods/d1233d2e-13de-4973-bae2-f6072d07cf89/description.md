@@ -16,3 +16,7 @@ Depois da primeira casa, use o **joystick direito** para encaixar a próxima em 
 ## Receita
 
 Na **Bancada de Trabalho**: **30 Madeiras** e **2 Tochas**.
+
+## Créditos
+
+Sprites por **_niltz**.

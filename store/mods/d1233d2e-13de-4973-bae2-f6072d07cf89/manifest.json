@@ -2,11 +2,17 @@
   "uid": "d1233d2e-13de-4973-bae2-f6072d07cf89",
   "id": "InstaHouseBunny",
   "name": "Insta House",
-  "version": "1.0.9",
+  "version": "1.1.1",
   "authors": [
     {
       "name": "WillLMSL",
-      "avatar": "WillLMSL.png"
+      "avatar": "WillLMSL.png",
+      "role": "Criador"
+    },
+    {
+      "name": "_niltz",
+      "avatar": "niltz.png",
+      "role": "Sprites"
     }
   ],
   "type": "mod",
@@ -18,7 +24,7 @@
     "en-US": "An NPC-ready house in two taps, without breaking anything around it.",
     "es-ES": "Una casa lista para NPCs en dos toques, sin romper nada alrededor."
   },
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "theme": {
     "accent": "#D9A066",
     "background": "#1E120A",

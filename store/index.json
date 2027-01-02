@@ -2535,11 +2535,11 @@
     },
     {
       "uid": "d1233d2e-13de-4973-bae2-f6072d07cf89",
-      "version": "1.0.9",
+      "version": "1.1.1",
       "download": {
-        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-InstaHouseBunny-v1.0.9/InstaHouseBunny.bl",
-        "sha256": "c7394a7eabe1af60987f74d56429df963a254c023b4b262d1fe098f4e5102d42",
-        "size": 80286
+        "url": "https://github.com/JonataOliveiraa/Bunny-Loader-CSharp-Mods/releases/download/mod-InstaHouseBunny-v1.1.1/InstaHouseBunny.bl",
+        "sha256": "53dc300edb0a8e4636ef46f944392fb778bee02fcd36a70a7fbcdf2dfa727bc1",
+        "size": 169991
       },
       "files": [
         "manifest.json",
@@ -2549,17 +2549,24 @@
         "description_en-US.md",
         "description_es-ES.md",
         "authors/WillLMSL.png",
+        "authors/niltz.png",
         "Content/Items/InstaHouseItem.png"
       ],
       "manifest": {
         "uid": "d1233d2e-13de-4973-bae2-f6072d07cf89",
         "id": "InstaHouseBunny",
         "name": "Insta House",
-        "version": "1.0.9",
+        "version": "1.1.1",
         "authors": [
           {
             "name": "WillLMSL",
-            "avatar": "WillLMSL.png"
+            "avatar": "WillLMSL.png",
+            "role": "Criador"
+          },
+          {
+            "name": "_niltz",
+            "avatar": "niltz.png",
+            "role": "Sprites"
           }
         ],
         "type": "mod",
@@ -2571,7 +2578,7 @@
           "en-US": "An NPC-ready house in two taps, without breaking anything around it.",
           "es-ES": "Una casa lista para NPCs en dos toques, sin romper nada alrededor."
         },
-        "updated": "2026-12-30",
+        "updated": "2027-01-01",
         "theme": {
           "accent": "#D9A066",
           "background": "#1E120A",

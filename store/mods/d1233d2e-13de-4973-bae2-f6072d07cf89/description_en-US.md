@@ -16,3 +16,7 @@ After the first house, use the **right joystick** to fit the next one above, bel
 ## Recipe
 
 At a **Work Bench**: **30 Wood** and **2 Torches**.
+
+## Credits
+
+Sprites by **_niltz**.

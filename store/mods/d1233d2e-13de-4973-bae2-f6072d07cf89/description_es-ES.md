@@ -16,3 +16,7 @@ Después de la primera casa, usa el **joystick derecho** para encajar la siguien
 ## Receta
 
 En un **Banco de Trabajo**: **30 de Madera** y **2 Antorchas**.
+
+## Créditos
+
+Sprites por **_niltz**.
