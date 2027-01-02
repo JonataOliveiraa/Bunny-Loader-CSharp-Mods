@@ -19,7 +19,7 @@
     "en": "Shows on pickaxes, fishing rods and some accessories the highest block they mine, the real hits per second and the average fishing time by your bait, the pond, the weather and the moon.",
     "pt": "Mostra nas picaretas, varas e alguns acessórios o bloco mais duro que minera, os golpes por segundo reais e o tempo médio de pesca conforme a isca, o lago, o clima e a lua."
   },
-  "version": "0.5.1",
+  "version": "0.6.1",
   "authors": [
     {
       "name": "JonhLC",

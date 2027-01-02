@@ -4,7 +4,7 @@ Dados de Ferramentas: adiciona ao texto das picaretas e das varas de pesca os da
 - Varas: o poder de pesca total contando a vara, a isca que você leva, os seus acessórios e poções, e o tempo médio até um peixe morder.
 - Pesca mais precisa: o tempo é calculado para um lago grande e para um lago de 150 blocos, e conta a hora, a chuva, as nuvens e a lua. Ao lançar o anzol, mede o lago real e mostra em um medidor do painel de informações, como o de profundidade.
 - Acessórios de pesca e itens que aceleram a picareta: mostram quanto somam e como muda o tempo com a sua vara, isca ou picareta.
-- Armas: os golpes por segundo de espadas e chicotes com os seus bônus de velocidade, e os golpes por segundo de machados e martelos.
+- Armas: os golpes por segundo de espadas e chicotes com os seus bônus de velocidade, o alcance dos chicotes do jogo com os seus bônus, e os golpes por segundo de machados e martelos.
 - Iscas: a porcentagem de vezes em que ela se gasta, com e sem caixa ou bolsa de apetrechos.
 - Só mostra informação: não muda nenhum valor do jogo.
 - Dá para desligar tudo, ou só a parte das picaretas, das varas ou das armas, nas configurações do mod.
